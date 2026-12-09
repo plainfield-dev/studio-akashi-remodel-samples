@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Layer 1: Design Tokens — 焼きたてシュー菓子 麦と月 (Mugi to Tsuki)
+   Isaac Palette (Warm Off-White #F6F3EC + Carbon Ink + Restrained Accent)
+   × dinggao Weighted Spring Physics & Smooth Pastel Stage Transitions
+   ========================================================================== */
+
+:root {
+  /* 60% — Warm Off-White Canvas & Surfaces (Matched to Studio AKASHI Hub) */
+  --bg-canvas: #F6F3EC;
+  --bg-surface: #EFECE3;
+  --bg-paper: #FBF9F5;
+  --bg-white: #FFFFFF;
+
+  /* 30% — Carbon Ink (High-Contrast, Warm Neutral Grays) */
+  --ink-primary: #24221F;
+  --ink-carbon: #2B1D1A;
+  --ink-secondary: #534A44;
+  --ink-muted: #70665E;
+  --ink-on-dark: #FBF9F5;
+
+  /* 10% — Restrained UI Accent (Warm Caramel / Roasted Crust) */
+  --accent: #8C5622;
+  --accent-hover: #6E4218;
+  --accent-soft: #F3E8D8;
+
+  /* Hairlines & Carbon-Tinted Shadows */
+  --line-subtle: rgba(36, 34, 31, 0.11);
+  --line-medium: rgba(36, 34, 31, 0.20);
+  --shadow-xs: 0 2px 10px rgba(43, 29, 26, 0.05);
+  --shadow-soft: 0 14px 36px rgba(43, 29, 26, 0.08), 0 2px 8px rgba(43, 29, 26, 0.04);
+  --shadow-modal: 0 28px 68px rgba(36, 34, 31, 0.22), 0 6px 18px rgba(36, 34, 31, 0.10);
+
+  /* Active Flavor Stage Tokens (Updated dynamically by JS) */
+  --flavor-bg: #F6E9C8;
+  --flavor-glow: #FDF6E4;
+  --flavor-ink: #6D4612;
+  --flavor-pill-bg: rgba(255, 255, 255, 0.74);
+
+  /* Typography */
+  --font-serif-jp: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-sans-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-en: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+  /* Fluid Type Scale — Legible & Generous */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: clamp(1rem, 0.97rem + 0.14vw, 1.0625rem);
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.2rem);
+  --text-h3: clamp(1.22rem, 1.12rem + 0.45vw, 1.48rem);
+  --text-h2: clamp(1.62rem, 1.32rem + 1.25vw, 2.35rem);
+  --text-h1: clamp(1.95rem, 1.48rem + 2.1vw, 3.25rem);
+
+  /* Layout & Touch Targets */
+  --container-max: 1120px;
+  --gutter: clamp(18px, 4.5vw, 48px);
+  --section-pad-y: clamp(64px, 8.5vw, 116px);
+  --header-height: 56px;
+  --tap-min: 48px;
+
+  /* Radius */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* dinggao Motion Curves & Durations */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --ease-weighted: cubic-bezier(0.19, 1, 0.22, 1);
+  --dur-fast: 260ms;
+  --dur-spring: 640ms;
+  --dur-color: 780ms;
+
+  /* Z-index */
+  --z-base: 1;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 50px;
+  }
+}

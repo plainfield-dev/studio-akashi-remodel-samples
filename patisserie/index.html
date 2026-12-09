@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>焼きたてシュー菓子 麦と月（MUGI TO TSUKI）｜シュークリーム専門店 見本サイト</title>
+  <meta name="description" content="発酵バター香るクッキーシューに、注文ごとにクリームを詰めるシュークリーム専門店「焼きたてシュー菓子 麦と月」（架空店舗）のWebサイト見本（Studio AKASHI 制作）。">
+  <meta property="og:title" content="焼きたてシュー菓子 麦と月｜シュークリーム専門店 見本サイト">
+  <meta property="og:description" content="味ごとに背景色が切り替わるスライダーと、中身の断面アニメーション・原材料レシートを備えた洋菓子店見本サイト（Studio AKASHI）。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body id="top" data-remodel-site="patisserie">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- Header -->
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="焼きたてシュー菓子 麦と月 トップへ">
+        <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text">
+          <span class="brand-name">麦と月</span>
+          <span class="brand-sub">MUGI TO TSUKI</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="#flavors">4つの味</a></li>
+          <li><a class="nav-link" href="#about">お店のこだわり</a></li>
+          <li><a class="nav-link" href="#access">アクセス</a></li>
+          <li><a class="nav-link" href="#hours">営業時間</a></li>
+        </ul>
+        <a class="header-hub-link" href="../index.html">見本一覧へ戻る</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="#flavors"><span>4つの味</span><span class="drawer-link-en">Flavors</span></a></li>
+        <li><a class="drawer-link" href="#about"><span>お店のこだわり</span><span class="drawer-link-en">Philosophy</span></a></li>
+        <li><a class="drawer-link" href="#access"><span>アクセス</span><span class="drawer-link-en">Access</span></a></li>
+        <li><a class="drawer-link" href="#hours"><span>営業時間</span><span class="drawer-link-en">Hours</span></a></li>
+        <li><a class="drawer-link" href="../index.html"><span>Studio AKASHI 見本一覧</span><span class="drawer-link-en">Portfolio</span></a></li>
+      </ul>
+    </nav>
+    <p class="drawer-meta">
+      焼きたてシュー菓子 麦と月（架空店舗）<br>
+      〒000-0000 東京都見本区見本町 1-2-3 並木テラス 1F<br>
+      10:30 – 19:00（水曜・第1木曜定休） ／ TEL 03-0000-0000
+    </p>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Interactive Flavor Slider Stage (First View Centerpiece) -->
+    <section id="flavors" class="flavor-stage" data-flavor-stage aria-label="4つの定番シュークリーム スライダー">
+      <div class="container flavor-stage-inner">
+        <div class="flavor-stage-header">
+          <div>
+            <p class="flavor-stage-kicker">Today's Lineup — 04 Flavors</p>
+            <h1 class="flavor-stage-heading">定番4種のシュークリーム</h1>
+          </div>
+
+          <div class="flavor-tabs" role="tablist" aria-label="味を選択">
+            <button type="button" class="flavor-tab is-active" role="tab" aria-selected="true" data-flavor-index="0">カスタード</button>
+            <button type="button" class="flavor-tab" role="tab" aria-selected="false" data-flavor-index="1">抹茶</button>
+            <button type="button" class="flavor-tab" role="tab" aria-selected="false" data-flavor-index="2">チョコレート</button>
+            <button type="button" class="flavor-tab" role="tab" aria-selected="false" data-flavor-index="3">苺</button>
+          </div>
+        </div>
+
+        <div class="slider-shell">
+          <button type="button" class="slider-arrow" data-slider-prev aria-label="前の味へ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+
+          <div class="slider-viewport" data-slider-viewport tabindex="0" aria-roledescription="carousel" aria-label="シュークリームの味スライダー（左右キーまたはスワイプで切り替え）">
+            <article class="slider-card" data-slider-card aria-live="polite">
+              <button type="button" class="choux-visual-btn" data-open-detail aria-label="選択中のシュークリームの詳細（断面・原材料）を見る">
+                <span class="choux-img-wrap">
+                  <img class="choux-img is-active" data-choux-slide="0" src="./assets/img/choux-custard.png" width="800" height="800" alt="黄金バニラカスタードのシュークリーム">
+                  <img class="choux-img" data-choux-slide="1" src="./assets/img/choux-matcha.png" width="800" height="800" alt="宇治一番茶 濃抹茶のシュークリーム">
+                  <img class="choux-img" data-choux-slide="2" src="./assets/img/choux-chocolate.png" width="800" height="800" alt="深煎りカカオショコラのシュークリーム">
+                  <img class="choux-img" data-choux-slide="3" src="./assets/img/choux-strawberry.png" width="800" height="800" alt="朝摘み苺とミルクのシュークリーム">
+                </span>
+                <span class="choux-shadow" aria-hidden="true"></span>
+                <span class="choux-tap-badge">タップして断面・原材料を見る</span>
+              </button>
+
+              <div class="flavor-info">
+                <div class="flavor-meta-row">
+                  <span class="flavor-num" data-flavor-num>01 / 04</span>
+                  <span class="flavor-en" data-flavor-en>Golden Vanilla Custard</span>
+                </div>
+                <h2 class="flavor-name" data-flavor-name>黄金バニラカスタード</h2>
+                <p class="flavor-tagline" data-flavor-tagline>濃密卵黄と天然バニラが香る、王道の一品。</p>
+                <p class="flavor-desc" data-flavor-desc>
+                  放し飼い卵のコク深いカスタードに、北海道産純生クリームを合わせた2層仕立て。マダガスカル産バニラビーンズの甘い余韻が広がります。
+                </p>
+                <div class="flavor-price-row">
+                  <span class="flavor-price" data-flavor-price>¥380</span>
+                  <span class="flavor-price-tax">（税込）</span>
+                </div>
+                <div class="flavor-actions">
+                  <button type="button" class="btn btn--primary" data-open-detail>
+                    断面・原材料を見る
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="slider-arrow" data-slider-next aria-label="次の味へ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="slider-footer">
+          <div class="slider-dots-row">
+            <button type="button" class="slider-mobile-arrow" data-slider-prev aria-label="前の味へ">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"/>
+              </svg>
+            </button>
+
+            <div class="slider-dots" role="group" aria-label="スライド位置">
+              <button type="button" class="slider-dot is-active" data-flavor-index="0" aria-label="1番目：カスタード" aria-current="true"></button>
+              <button type="button" class="slider-dot" data-flavor-index="1" aria-label="2番目：抹茶" aria-current="false"></button>
+              <button type="button" class="slider-dot" data-flavor-index="2" aria-label="3番目：チョコレート" aria-current="false"></button>
+              <button type="button" class="slider-dot" data-flavor-index="3" aria-label="4番目：苺" aria-current="false"></button>
+            </div>
+
+            <button type="button" class="slider-mobile-arrow" data-slider-next aria-label="次の味へ">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </button>
+          </div>
+
+          <p class="slider-hint">左右スワイプ・矢印ボタン・キーボードの ← / → で味を切り替えられます</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fictional Sample Notice -->
+    <div class="sample-banner" role="note">
+      <strong>架空の見本サイト</strong>：本ページは Studio AKASHI による洋菓子店（シュークリーム専門店）のポートフォリオ見本です。実在の店舗ではありません。
+    </div>
+
+    <!-- 2. Shop Intro (Hero) -->
+    <section class="hero" aria-label="お店の紹介">
+      <div class="container hero-inner">
+        <div>
+          <p class="hero-kicker">Choux à la Crème Atelier — Mugi to Tsuki</p>
+          <h2 class="hero-title">焼きたての香ばしさと、<br>とろける4つの層。</h2>
+        </div>
+        <div class="hero-side">
+          <p class="hero-desc">
+            国産小麦と発酵バターでざっくり焼き上げたクッキーシューに、ご注文をいただいてから濃厚なクリームをたっぷり詰めてお渡しする、小さなシュークリーム専門店です。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#flavors">4つの味を選ぶ</a>
+            <a class="btn btn--outline" href="#access">アクセス・営業時間</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About / Craftsmanship -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-kicker">About Our Choux</span>
+          <h2 id="about-heading" class="section-title">麦と月の3つのこだわり</h2>
+          <p class="section-lead">
+            手土産にも、自分のご褒美にも。ひと口目の「ざくっ」という心地よい音と、あふれるクリームの軽やかな口どけを大切にしています。
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="craft-card" data-reveal>
+            <span class="craft-num">01</span>
+            <h3 class="craft-title">発酵バターのクッキー生地</h3>
+            <p class="craft-body">
+              北海道産小麦と国産発酵バターを合わせたサブレ生地をのせて、高温のオーブンでじっくり焼き上げます。香ばしい焼き色と軽快な歯ざわりが特徴です。
+            </p>
+          </article>
+
+          <article class="craft-card" data-reveal>
+            <span class="craft-num">02</span>
+            <h3 class="craft-title">ご注文ごとに詰める2層クリーム</h3>
+            <p class="craft-body">
+              生地のサクサク感を保つため、クリームは作り置きを詰めず、ご注文を受けてからその場で絞り入れます。濃厚な核と軽やかなホイップの重なりをお楽しみください。
+            </p>
+          </article>
+
+          <article class="craft-card" data-reveal>
+            <span class="craft-num">03</span>
+            <h3 class="craft-title">1日4回の焼きたて便</h3>
+            <p class="craft-body">
+              開店から夕方まで、1日4回に分けて少量ずつ焼き上げています。並木通りに甘い香りが漂う時間に合わせて、いつでもできたての食感を届けます。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Access & Hours -->
+    <section id="access" class="section section--surface" aria-labelledby="access-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-kicker">Access &amp; Hours</span>
+          <h2 id="access-heading" class="section-title">店舗案内・アクセス・営業時間</h2>
+          <p class="section-lead">
+            見本駅北口から並木テラス通りを歩いて4分。テイクアウト専門の小さな路面店です。（※掲載情報はすべて架空の見本データです）
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <div class="map-frame" data-reveal>
+            <img src="./assets/svg/map-access.svg" width="640" height="420" alt="焼きたてシュー菓子 麦と月 アクセスマップ（見本駅北口から徒歩4分・架空地図）" loading="lazy">
+          </div>
+
+          <div id="hours" class="info-card" data-reveal>
+            <dl class="info-dl">
+              <div class="info-row">
+                <dt>店名</dt>
+                <dd>焼きたてシュー菓子 麦と月（MUGI TO TSUKI）</dd>
+              </div>
+              <div class="info-row">
+                <dt>住所</dt>
+                <dd>
+                  〒000-0000 東京都見本区見本町 1-2-3 並木テラス 1F
+                  <span class="info-note">見本駅 北口より徒歩4分（架空住所）</span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>電話番号</dt>
+                <dd>
+                  03-0000-0000
+                  <span class="info-note">お取り置きのご相談は当日10:00より承ります（架空番号）</span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>営業時間</dt>
+                <dd>
+                  10:30 – 19:00
+                  <span class="info-note">※売り切れ次第、早めに閉店する場合がございます</span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>定休日</dt>
+                <dd>毎週水曜日・第1木曜日</dd>
+              </div>
+              <div class="info-row">
+                <dt>お支払い</dt>
+                <dd>現金・クレジットカード・交通系IC・QR決済（見本表記）</dd>
+              </div>
+            </dl>
+
+            <div class="baking-schedule">
+              <p class="baking-schedule-title">本日の焼き上がり目安</p>
+              <div class="baking-times">
+                <span class="baking-pill">10:30</span>
+                <span class="baking-pill">12:30</span>
+                <span class="baking-pill">15:00</span>
+                <span class="baking-pill">17:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-link">
+            <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="38" height="38" alt="">
+            <span class="brand-text">
+              <span class="brand-name">焼きたてシュー菓子 麦と月</span>
+              <span class="brand-sub">MUGI TO TSUKI CHOUX ATELIER</span>
+            </span>
+          </a>
+          <address class="footer-address">
+            〒000-0000 東京都見本区見本町 1-2-3 並木テラス 1F（架空住所）<br>
+            TEL 03-0000-0000 ／ Mail hello@mugitotsuki-sample.example
+          </address>
+        </div>
+
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            営業時間：10:30 – 19:00（売り切れ次第終了）<br>
+            定休日：毎週水曜日・第1木曜日<br>
+            テイクアウト専門（保冷剤 1時間分無料）
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-nav-list">
+            <li><a class="footer-nav-link" href="#flavors">4つの味</a></li>
+            <li><a class="footer-nav-link" href="#about">お店のこだわり</a></li>
+            <li><a class="footer-nav-link" href="#access">アクセス・営業時間</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 MUGI TO TSUKI (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空店舗見本サイトです。実在の店舗・商品名・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Cross-Section Layer Stack + Receipt Ingredient List) -->
+  <div class="modal-backdrop" id="flavor-modal" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog" data-modal-dialog>
+      <div class="modal-topbar">
+        <div class="modal-topbar-meta">
+          <span class="modal-flavor-badge" data-modal-badge>01 / カスタード</span>
+          <h2 id="modal-title" class="modal-heading" data-modal-title>黄金バニラカスタード</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-modal-close aria-label="詳細を閉じる">
+          <span>閉じる</span>
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-grid">
+        <!-- Left: Cross-Section Stacking Animation -->
+        <section class="anatomy-panel" aria-label="中身の断面構造">
+          <div class="anatomy-head">
+            <h3 class="anatomy-title">中身の断面（4層構造）</h3>
+            <button type="button" class="anatomy-replay" data-replay-stack>もう一度積み上げる</button>
+          </div>
+
+          <div class="layer-stage" data-layer-stage aria-label="下から積み上がる4層の断面図">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="layer-legend" data-layer-legend>
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- Right: Receipt-Style Ingredients & Price -->
+        <section class="receipt-wrap" aria-label="原材料と価格のレシート">
+          <div class="receipt-paper">
+            <div class="receipt-header">
+              <p class="receipt-shop">焼きたてシュー菓子 麦と月</p>
+              <p class="receipt-sub">MUGI TO TSUKI — RECIPE RECEIPT</p>
+            </div>
+
+            <div class="receipt-item-title">
+              <span class="receipt-item-name" data-receipt-name>黄金バニラカスタード</span>
+              <span class="receipt-item-code" data-receipt-code>ITEM #01</span>
+            </div>
+
+            <p class="receipt-section-label">INGREDIENTS / 主な原材料</p>
+            <ul class="receipt-list" data-receipt-list>
+              <!-- Populated by JS -->
+            </ul>
+
+            <p class="receipt-allergen" data-receipt-allergen>
+              特定原材料等：小麦・卵・乳成分・アーモンド
+            </p>
+
+            <div class="receipt-total-block">
+              <div class="receipt-subrow">
+                <span>本体価格（税別）</span>
+                <span data-receipt-subtotal>¥352</span>
+              </div>
+              <div class="receipt-subrow">
+                <span>消費税（8% 軽減税率）</span>
+                <span data-receipt-tax>¥28</span>
+              </div>
+              <div class="receipt-total">
+                <span class="receipt-total-label">合計（税込）</span>
+                <span>
+                  <span class="receipt-total-price" data-receipt-price>¥380</span>
+                  <span class="receipt-total-tax">JPY</span>
+                </span>
+              </div>
+            </div>
+
+            <p class="receipt-foot">消費期限：当日中（要冷蔵 10℃以下）<br>THANK YOU — SAMPLE RECEIPT</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

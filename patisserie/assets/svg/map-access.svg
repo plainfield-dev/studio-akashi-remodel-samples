@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-label="焼きたてシュー菓子 麦と月 アクセスマップ（架空地図）">
+  <defs>
+    <pattern id="parkDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.4" fill="#9BB094" opacity="0.55"/>
+    </pattern>
+  </defs>
+  <!-- Warm Paper Ground -->
+  <rect width="640" height="420" fill="#F4F0E6"/>
+
+  <!-- Subtle City Blocks -->
+  <rect x="28" y="28" width="150" height="110" rx="8" fill="#EBE5D8"/>
+  <rect x="220" y="28" width="180" height="110" rx="8" fill="#EBE5D8"/>
+  <rect x="442" y="28" width="170" height="110" rx="8" fill="#E3EBD9"/>
+  <rect x="442" y="28" width="170" height="110" rx="8" fill="url(#parkDots)"/>
+  <text x="527" y="88" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="13" fill="#4C6447" letter-spacing="1.5">見本並木公園</text>
+
+  <rect x="28" y="182" width="150" height="124" rx="8" fill="#EBE5D8"/>
+  <rect x="220" y="182" width="180" height="124" rx="8" fill="#E9E0CE" stroke="#CBB792" stroke-width="1.5"/>
+  <rect x="442" y="182" width="170" height="124" rx="8" fill="#EBE5D8"/>
+
+  <!-- Roads -->
+  <path d="M 0 160 H 640" stroke="#FFFFFF" stroke-width="26"/>
+  <path d="M 0 160 H 640" stroke="#D9D1C3" stroke-width="1" stroke-dasharray="6 6"/>
+  <path d="M 199 0 V 350" stroke="#FFFFFF" stroke-width="22"/>
+  <path d="M 421 0 V 350" stroke="#FFFFFF" stroke-width="22"/>
+
+  <!-- Railway Line -->
+  <path d="M 0 364 H 640" stroke="#463734" stroke-width="6"/>
+  <path d="M 0 364 H 640" stroke="#F4F0E6" stroke-width="2" stroke-dasharray="14 14"/>
+
+  <!-- Station Box -->
+  <rect x="64" y="344" width="164" height="40" rx="8" fill="#2B1D1A"/>
+  <text x="146" y="369" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="13.5" font-weight="500" fill="#F9F8F5" letter-spacing="1.5">見本駅 北口</text>
+
+  <!-- Walking Route (dashed accent) -->
+  <path d="M 199 344 V 160 H 310 V 214" fill="none" stroke="#8C5622" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+
+  <!-- Street Label -->
+  <rect x="236" y="147" width="148" height="24" rx="12" fill="#F9F8F5" stroke="#D8CEBE"/>
+  <text x="310" y="163" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="11.5" fill="#5A524B" letter-spacing="1.2">並木テラス通り</text>
+
+  <!-- Walking Time Pill -->
+  <rect x="116" y="236" width="76" height="26" rx="13" fill="#FFFFFF" stroke="#8C5622" stroke-width="1.2"/>
+  <text x="154" y="253" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="11.5" font-weight="500" fill="#8C5622">徒歩 4分</text>
+
+  <!-- Shop Pin -->
+  <g transform="translate(310, 232)">
+    <circle cx="0" cy="0" r="24" fill="#8C5622" opacity="0.16"/>
+    <path d="M 0 -24 C -11 -24 -18 -16 -18 -6 C -18 8 0 22 0 22 C 0 22 18 8 18 -6 C 18 -16 11 -24 0 -24 Z" fill="#8C5622"/>
+    <circle cx="0" cy="-7" r="6" fill="#F9F8F5"/>
+  </g>
+  <rect x="242" y="264" width="136" height="32" rx="6" fill="#2B1D1A"/>
+  <text x="310" y="285" text-anchor="middle" font-family="'Shippori Mincho', serif" font-size="13.5" font-weight="500" fill="#F9F8F5" letter-spacing="1.5">麦と月（1F）</text>
+
+  <!-- Sample Map Disclaimer -->
+  <text x="616" y="406" text-anchor="end" font-family="'Noto Sans JP', sans-serif" font-size="11" fill="#7B6E6A">※ポートフォリオ用の架空地図です</text>
+</svg>

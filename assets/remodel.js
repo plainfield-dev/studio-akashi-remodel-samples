@@ -70,6 +70,7 @@
       clinic: 'AKASHI CLINIC',
       izakaya: 'AKARI 灯り',
       kindergarten: 'DONGURI EN',
+      patisserie: 'MUGI TO TSUKI',
       portal: 'STUDIO AKASHI'
     };
     const label = marks[site] || 'STUDIO AKASHI';
@@ -300,6 +301,7 @@
 
     const selectors = [
       '.btn-primary',
+      '.btn--primary',
       '.btn-warm',
       '.header-cta',
       '.btn-light',
@@ -539,6 +541,7 @@
       '.tel-panel',
       '.space-card',
       'body[data-remodel-site="kindergarten"] .card',
+      '.craft-card',
       '.portal-card'
     ];
     document.querySelectorAll(cardSelectors.join(',')).forEach(function (card, idx) {

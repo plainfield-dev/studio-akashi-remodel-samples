@@ -1,0 +1,781 @@
+/* ==========================================================================
+   Layer 4: Page Sections — Hero, Flavor Slider Stage, About, Access & Hours
+   ========================================================================== */
+
+/* --- 1. Hero (Isaac Warm Off-White Editorial Framing) --- */
+.hero {
+  position: relative;
+  padding: clamp(44px, 6.5vw, 84px) 0 clamp(36px, 5vw, 60px);
+  background: var(--bg-canvas);
+  overflow: hidden;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: end;
+}
+
+.hero-kicker {
+  font-family: var(--font-en);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero-title {
+  margin-top: 14px;
+  font-family: var(--font-serif-jp);
+  font-size: clamp(1.62rem, 1.2rem + 1.85vw, 2.85rem);
+  font-weight: 500;
+  line-height: 1.38;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.hero-side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-desc {
+  color: var(--ink-secondary);
+  font-size: var(--text-base);
+  line-height: 1.9;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* --- 2. Flavor Slider Stage (Centerpiece: Pastel Color Wash + Floating Choux) --- */
+.flavor-stage {
+  position: relative;
+  min-height: min(calc(100svh - var(--header-height)), 780px);
+  display: flex;
+  align-items: center;
+  background-color: var(--flavor-bg);
+  transition: background-color var(--dur-color) var(--ease-editorial);
+  padding: clamp(20px, 3vw, 36px) 0 clamp(24px, 3.5vw, 40px);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(36, 34, 31, 0.06);
+}
+
+/* Soft Studio Radial Spotlight */
+.flavor-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 42%,
+    var(--flavor-glow) 0%,
+    rgba(255, 255, 255, 0) 64%
+  );
+  pointer-events: none;
+  transition: opacity var(--dur-color) var(--ease-editorial);
+}
+
+.flavor-stage-inner {
+  position: relative;
+  z-index: var(--z-base);
+}
+
+.flavor-stage-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: clamp(14px, 2.2vw, 24px);
+}
+
+.flavor-stage-kicker {
+  font-family: var(--font-en);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--flavor-ink);
+  transition: color var(--dur-color) var(--ease-editorial);
+}
+
+.flavor-stage-heading {
+  margin-top: 2px;
+  font-family: var(--font-serif-jp);
+  font-size: clamp(1.18rem, 1.05rem + 0.65vw, 1.55rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+}
+
+/* Quick Flavor Tabs */
+.flavor-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.flavor-tab {
+  min-height: 40px;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(36, 34, 31, 0.1);
+  transition:
+    background-color 0.36s var(--ease-editorial),
+    color 0.36s ease,
+    border-color 0.36s ease,
+    transform 0.36s var(--ease-spring);
+}
+
+.flavor-tab:hover {
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--ink-primary);
+}
+
+.flavor-tab.is-active {
+  background: var(--ink-carbon);
+  color: var(--ink-on-dark);
+  border-color: var(--ink-carbon);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(36, 34, 31, 0.16);
+}
+
+/* Main Slider Layout */
+.slider-shell {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(10px, 2.5vw, 28px);
+}
+
+.slider-arrow {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(36, 34, 31, 0.12);
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(43, 29, 26, 0.08);
+  transition:
+    transform 0.38s var(--ease-spring),
+    background-color 0.26s ease,
+    box-shadow 0.32s ease;
+  z-index: 3;
+}
+
+.slider-arrow:hover {
+  background: #FFFFFF;
+  transform: scale(1.07);
+  box-shadow: 0 12px 28px rgba(43, 29, 26, 0.13);
+}
+
+.slider-arrow:active {
+  transform: scale(0.94);
+}
+
+.slider-arrow svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Swipeable Viewport */
+.slider-viewport {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  border-radius: var(--radius-lg);
+}
+
+.slider-viewport.is-dragging {
+  cursor: grabbing;
+}
+
+.slider-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 48px);
+  padding: clamp(12px, 2vw, 24px) clamp(8px, 2vw, 18px);
+  will-change: transform, opacity;
+  transition: transform 0.68s var(--ease-spring), opacity 0.48s var(--ease-editorial);
+}
+
+.slider-card.is-dragging {
+  transition: none;
+}
+
+.slider-card.is-leaving-left {
+  opacity: 0;
+  transform: translateX(-44px) scale(0.96);
+}
+
+.slider-card.is-leaving-right {
+  opacity: 0;
+  transform: translateX(44px) scale(0.96);
+}
+
+.slider-card.is-entering-from-right {
+  opacity: 0;
+  transform: translateX(48px) scale(0.95);
+  transition: none;
+}
+
+.slider-card.is-entering-from-left {
+  opacity: 0;
+  transform: translateX(-48px) scale(0.95);
+  transition: none;
+}
+
+/* Floating Choux Visual Stage */
+.choux-visual-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4px 0 12px;
+  border-radius: var(--radius-lg);
+  transition: transform 0.44s var(--ease-spring);
+}
+
+.choux-visual-btn:hover .choux-img.is-active {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.choux-visual-btn:hover .choux-shadow {
+  transform: scaleX(0.88);
+  opacity: 0.24;
+}
+
+.choux-img-wrap {
+  position: relative;
+  width: min(100%, 340px);
+  aspect-ratio: 1 / 1;
+  display: block;
+}
+
+.choux-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 26px rgba(43, 29, 26, 0.16));
+  opacity: 0;
+  transform: translate3d(32px, 6px, 0) scale(0.92);
+  transition:
+    opacity 0.46s var(--ease-editorial),
+    transform 0.68s var(--ease-spring);
+  pointer-events: none;
+}
+
+.choux-img.is-prev-exit {
+  transform: translate3d(-32px, 6px, 0) scale(0.92);
+}
+
+.choux-img.is-active {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  animation: chouxFloat 5.2s ease-in-out infinite;
+}
+
+.choux-shadow {
+  width: 62%;
+  height: 22px;
+  margin-top: -18px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(43, 29, 26, 0.34) 0%, rgba(43, 29, 26, 0) 72%);
+  filter: blur(6px);
+  animation: chouxShadowPulse 5.2s ease-in-out infinite;
+  transition: transform 0.56s var(--ease-spring), opacity 0.56s ease;
+  pointer-events: none;
+}
+
+.choux-tap-badge {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--flavor-ink);
+  background: rgba(255, 255, 255, 0.74);
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(36, 34, 31, 0.08);
+  transition: color var(--dur-color) ease, background-color 0.25s ease;
+}
+
+.choux-visual-btn:hover .choux-tap-badge {
+  background: #FFFFFF;
+}
+
+@keyframes chouxFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-11px); }
+}
+
+@keyframes chouxShadowPulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.34; }
+  50% { transform: scaleX(0.86); opacity: 0.2; }
+}
+
+/* Flavor Copy Info */
+.flavor-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.flavor-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.flavor-num {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--flavor-ink);
+  background: rgba(255, 255, 255, 0.78);
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  letter-spacing: 0.08em;
+  transition: color var(--dur-color) ease;
+}
+
+.flavor-en {
+  font-family: var(--font-en);
+  font-size: 0.96rem;
+  font-style: italic;
+  letter-spacing: 0.14em;
+  color: var(--flavor-ink);
+  transition: color var(--dur-color) ease;
+}
+
+.flavor-name {
+  font-family: var(--font-serif-jp);
+  font-size: clamp(1.48rem, 1.18rem + 1.15vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.32;
+  letter-spacing: 0.06em;
+  color: var(--ink-primary);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.flavor-tagline {
+  font-size: var(--text-lead);
+  font-weight: 500;
+  color: var(--flavor-ink);
+  line-height: 1.6;
+  transition: color var(--dur-color) ease;
+}
+
+.flavor-desc {
+  color: var(--ink-primary);
+  opacity: 0.86;
+  font-size: var(--text-base);
+  line-height: 1.85;
+  max-width: 44ch;
+}
+
+.flavor-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.flavor-price {
+  font-family: var(--font-mono);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  letter-spacing: 0.02em;
+}
+
+.flavor-price-tax {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+.flavor-actions {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Slider Footer Controls: Dots + Swipe Hint */
+.slider-footer {
+  margin-top: clamp(14px, 2vw, 24px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.slider-dots-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.slider-mobile-arrow {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(36, 34, 31, 0.12);
+  color: var(--ink-primary);
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(43, 29, 26, 0.08);
+  transition: transform 0.3s var(--ease-spring);
+}
+
+.slider-mobile-arrow:active {
+  transform: scale(0.92);
+}
+
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(36, 34, 31, 0.22);
+  transition:
+    width 0.48s var(--ease-spring),
+    background-color 0.4s ease;
+}
+
+.slider-dot.is-active {
+  width: 34px;
+  background: var(--ink-carbon);
+}
+
+.slider-hint {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --- 3. About / Craftsmanship (Isaac Warm Off-White) --- */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 28px);
+}
+
+.craft-card {
+  background: var(--bg-paper);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  padding: clamp(24px, 3.5vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.44s var(--ease-spring), box-shadow 0.44s var(--ease-editorial);
+}
+
+.craft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+
+.craft-num {
+  font-family: var(--font-en);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.craft-title {
+  font-family: var(--font-serif-jp);
+  font-size: var(--text-h3);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+}
+
+.craft-body {
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  line-height: 1.9;
+}
+
+/* --- 4. Access & Hours --- */
+.info-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(24px, 4.5vw, 48px);
+  align-items: start;
+}
+
+.map-frame {
+  background: var(--bg-paper);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.map-frame img {
+  width: 100%;
+  height: auto;
+}
+
+.info-card {
+  background: var(--bg-paper);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  padding: clamp(24px, 3.5vw, 36px);
+}
+
+.info-dl {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 14px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.info-row:first-child {
+  padding-top: 0;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.info-row dt {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  padding-top: 3px;
+}
+
+.info-row dd {
+  font-size: var(--text-sm);
+  color: var(--ink-primary);
+  line-height: 1.8;
+}
+
+.info-note {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.baking-schedule {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--line-subtle);
+}
+
+.baking-schedule-title {
+  font-family: var(--font-serif-jp);
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  margin-bottom: 8px;
+}
+
+.baking-times {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.baking-pill {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-white);
+  border: 1px solid var(--line-subtle);
+  color: var(--ink-primary);
+}
+
+/* --- Responsive (Mobile 390px Optimization) --- */
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .flavor-stage {
+    min-height: calc(100svh - var(--header-height));
+    padding: 12px 0 16px;
+    align-items: center;
+  }
+  .flavor-stage-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .flavor-stage-kicker {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+  }
+  .flavor-stage-heading {
+    font-size: 1.15rem;
+    margin-top: 2px;
+  }
+  .slider-shell {
+    grid-template-columns: 1fr;
+  }
+  .slider-arrow {
+    display: none;
+  }
+  .slider-mobile-arrow {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+  }
+  .slider-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 0;
+    text-align: center;
+  }
+  .choux-visual-btn {
+    padding: 2px 0 4px;
+  }
+  .choux-img-wrap {
+    width: min(56vw, 224px);
+  }
+  .choux-shadow {
+    height: 16px;
+    margin-top: -14px;
+  }
+  .choux-tap-badge {
+    margin-top: 6px;
+    padding: 4px 12px;
+    font-size: 0.72rem;
+  }
+  .flavor-info {
+    align-items: center;
+    gap: 6px;
+  }
+  .flavor-num {
+    font-size: 0.74rem;
+    padding: 2px 10px;
+  }
+  .flavor-en {
+    font-size: 0.84rem;
+  }
+  .flavor-name {
+    font-size: 1.38rem;
+    line-height: 1.25;
+  }
+  .flavor-tagline {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .flavor-meta-row,
+  .flavor-price-row,
+  .flavor-actions {
+    justify-content: center;
+  }
+  .flavor-desc {
+    text-align: left;
+    font-size: 0.84rem;
+    line-height: 1.65;
+  }
+  .flavor-price-row {
+    margin-top: 0;
+  }
+  .flavor-price {
+    font-size: 1.42rem;
+  }
+  .flavor-actions {
+    margin-top: 4px;
+  }
+  .flavor-actions .btn {
+    min-height: 42px;
+    padding: 8px 22px;
+    font-size: 0.86rem;
+  }
+  .flavor-tabs {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .flavor-tab {
+    min-height: 32px;
+    padding: 4px 11px;
+    font-size: 0.76rem;
+  }
+  .slider-footer {
+    margin-top: 10px;
+    gap: 6px;
+  }
+  .slider-hint {
+    font-size: 0.7rem;
+  }
+  .info-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

@@ -1,6 +1,6 @@
 /* ==========================================================================
    Studio AKASHI Remodel Layer — Isaac Palette × dinggao Optics & Motion × iOS Ergonomics
-   Shared across: index, restaurant, beauty, nail, dance
+   Shared across: index, restaurant, beauty, nail, dance, clinic, izakaya, kindergarten, patisserie
    ========================================================================== */
 
 :root {
@@ -1354,6 +1354,102 @@ body[data-remodel-site="kindergarten"] .footer a {
 body[data-remodel-site="kindergarten"] .footer-sample {
   background: var(--badge-warm-bg) !important;
   color: var(--badge-warm-ink) !important;
+}
+
+/* ==========================================================================
+   11c. Patisserie (Mugi to Tsuki) Scoped Harmonization
+   ========================================================================== */
+
+body[data-remodel-site="patisserie"] {
+  --bg-canvas: var(--isaac-bg);
+  --bg-surface: var(--isaac-surface-gesso);
+  --bg-paper: var(--isaac-surface-white);
+  --bg-white: var(--isaac-surface-white);
+  --accent: var(--isaac-accent);
+  --accent-hover: var(--isaac-accent-hover);
+  --accent-soft: var(--badge-cobalt-bg);
+}
+
+body[data-remodel-site="patisserie"] .btn--primary {
+  background: var(--isaac-ink) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 24px -8px rgba(43, 29, 26, 0.34) !important;
+}
+
+body[data-remodel-site="patisserie"] .btn--primary:hover {
+  background: #3D2B27 !important;
+  color: #FFFFFF !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 14px 30px -8px rgba(43, 29, 26, 0.42) !important;
+}
+
+body[data-remodel-site="patisserie"] .btn--outline {
+  background: rgba(255, 255, 255, 0.78) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: var(--isaac-accent) !important;
+  border: 1.5px solid rgba(23, 90, 228, 0.28) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+}
+
+body[data-remodel-site="patisserie"] .btn--outline:hover {
+  background: var(--isaac-accent-tint) !important;
+  border-color: var(--isaac-accent) !important;
+  color: var(--isaac-accent-hover) !important;
+}
+
+body[data-remodel-site="patisserie"] .flavor-tab {
+  min-height: 48px !important;
+  border-radius: 9999px !important;
+  background: rgba(255, 255, 255, 0.84) !important;
+  color: var(--isaac-ink) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+}
+
+body[data-remodel-site="patisserie"] .flavor-tab.is-active {
+  background: var(--isaac-accent) !important;
+  color: #FFFFFF !important;
+  border-color: var(--isaac-accent) !important;
+  box-shadow: 0 8px 20px -6px rgba(23, 90, 228, 0.38) !important;
+}
+
+body[data-remodel-site="patisserie"] .header-hub-link {
+  color: var(--isaac-accent) !important;
+}
+
+body[data-remodel-site="patisserie"] .craft-card,
+body[data-remodel-site="patisserie"] .info-card,
+body[data-remodel-site="patisserie"] .baking-schedule {
+  background-color: var(--isaac-surface-white) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+  border-radius: 20px !important;
+}
+
+body[data-remodel-site="patisserie"] .baking-pill,
+body[data-remodel-site="patisserie"] .flavor-num {
+  background: var(--badge-warm-bg) !important;
+  color: var(--badge-warm-ink) !important;
+  border: none !important;
+}
+
+body[data-remodel-site="patisserie"] .choux-tap-badge {
+  background: rgba(255, 255, 255, 0.86) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: var(--isaac-accent) !important;
+  border: 1px solid rgba(23, 90, 228, 0.24) !important;
+}
+
+body[data-remodel-site="patisserie"] .sample-banner {
+  background: var(--isaac-surface-linen) !important;
+  color: var(--isaac-ink-soft) !important;
+  border-top: 1px solid var(--isaac-border-subtle);
+  border-bottom: 1px solid var(--isaac-border-subtle);
 }
 
 /* ==========================================================================
