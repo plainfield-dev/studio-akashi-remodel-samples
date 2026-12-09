@@ -67,6 +67,7 @@
       beauty: 'KOZUE 梢',
       nail: 'HANAKAGE 花影',
       dance: 'STUDIO AOLA',
+      clinic: 'AKASHI CLINIC',
       portal: 'STUDIO AKASHI'
     };
     const label = marks[site] || 'STUDIO AKASHI';
@@ -297,6 +298,7 @@
 
     const selectors = [
       '.btn-primary',
+      '.btn-warm',
       '.header-cta',
       '.btn-light',
       '.btn-shine',
@@ -529,6 +531,9 @@
       '.course-panel--featured',
       '.genre-card',
       '.hero-float-card',
+      '.dept-card',
+      '.director-card',
+      '.tel-panel',
       '.portal-card'
     ];
     document.querySelectorAll(cardSelectors.join(',')).forEach(function (card, idx) {

@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">明石のやさしい陽光のもと、あかし内科・小児科クリニックへ訪れるご家族と高齢の方のイラスト</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dceee9"/>
+      <stop offset="0.6" stop-color="#eef6f2"/>
+      <stop offset="1" stop-color="#faf8f2"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d1cb"/>
+      <stop offset="1" stop-color="#8bbeb7"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a7265"/>
+      <stop offset="1" stop-color="#1d5c52"/>
+    </linearGradient>
+    <linearGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4d4" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fff4d4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Warm Sun -->
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="190" cy="155" r="120" fill="#fff4d2" opacity="0.55"/>
+  <circle cx="190" cy="155" r="62" fill="#f7d58b"/>
+
+  <!-- Soft Clouds -->
+  <g fill="#ffffff" opacity="0.88">
+    <ellipse cx="420" cy="150" rx="74" ry="26"/>
+    <ellipse cx="475" cy="144" rx="52" ry="24"/>
+    <ellipse cx="372" cy="158" rx="44" ry="18"/>
+    <ellipse cx="940" cy="128" rx="84" ry="28"/>
+    <ellipse cx="1000" cy="122" rx="56" ry="24"/>
+    <ellipse cx="890" cy="136" rx="46" ry="18"/>
+  </g>
+
+  <!-- Distant Akashi Sea & Gentle Hills -->
+  <path d="M0 535 Q300 495 600 520 T1200 505 L1200 615 L0 615 Z" fill="url(#sea)" opacity="0.55"/>
+  <path d="M0 570 Q280 545 580 568 T1200 555 L1200 645 L0 645 Z" fill="#cde1d8"/>
+
+  <!-- Ground & Barrier-Free Pathway -->
+  <rect x="0" y="620" width="1200" height="280" fill="#e6efe9"/>
+  <path d="M460 660 L740 660 L880 900 L300 900 Z" fill="#f5efe3"/>
+  <path d="M480 660 L720 660 L840 900 L340 900 Z" fill="#faf6ee"/>
+
+  <!-- Greenery Trees left & right -->
+  <g>
+    <rect x="148" y="540" width="22" height="115" rx="8" fill="#8b6b52"/>
+    <circle cx="159" cy="490" r="68" fill="#5e9b85"/>
+    <circle cx="115" cy="525" r="46" fill="#77b19b"/>
+    <circle cx="204" cy="528" r="44" fill="#4f8b76"/>
+
+    <rect x="1028" y="535" width="24" height="120" rx="8" fill="#8b6b52"/>
+    <circle cx="1040" cy="485" r="72" fill="#5e9b85"/>
+    <circle cx="990" cy="524" r="46" fill="#4f8b76"/>
+    <circle cx="1085" cy="522" r="48" fill="#77b19b"/>
+  </g>
+
+  <!-- Clinic Building -->
+  <g>
+    <!-- Soft shadow -->
+    <ellipse cx="600" cy="664" rx="370" ry="22" fill="#183c36" opacity="0.1"/>
+    <!-- Main walls -->
+    <rect x="260" y="345" width="680" height="315" rx="18" fill="#fffdf8" stroke="#d4cfc2" stroke-width="3"/>
+    <!-- Warm wood lower wainscot -->
+    <rect x="260" y="585" width="680" height="75" rx="6" fill="#e9dcc8"/>
+    <!-- Roof -->
+    <path d="M225 362 L600 220 L975 362 Q982 368 970 374 L230 374 Q218 368 225 362 Z" fill="url(#roof)"/>
+    <!-- Roof emblem circle -->
+    <circle cx="600" cy="306" r="34" fill="#faf9f5" stroke="#e4c788" stroke-width="3"/>
+    <rect x="594" y="287" width="12" height="38" rx="6" fill="#1d5c52"/>
+    <rect x="581" y="300" width="38" height="12" rx="6" fill="#1d5c52"/>
+
+    <!-- Signboard -->
+    <rect x="405" y="395" width="390" height="52" rx="12" fill="#eef5f2" stroke="#1d5c52" stroke-width="2.5"/>
+    <text x="600" y="429" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="24" font-weight="700" fill="#1d5c52">あかし内科・小児科クリニック</text>
+
+    <!-- Left Windows -->
+    <rect x="305" y="472" width="145" height="95" rx="12" fill="#d9eee8" stroke="#85b5a8" stroke-width="3"/>
+    <line x1="377" y1="472" x2="377" y2="567" stroke="#ffffff" stroke-width="4"/>
+    <line x1="305" y1="520" x2="450" y2="520" stroke="#ffffff" stroke-width="4"/>
+    <!-- Curtain glimpse -->
+    <path d="M308 475 Q330 515 312 564 L308 564 Z" fill="#f7efe3"/>
+
+    <!-- Right Windows -->
+    <rect x="750" y="472" width="145" height="95" rx="12" fill="#d9eee8" stroke="#85b5a8" stroke-width="3"/>
+    <line x1="822" y1="472" x2="822" y2="567" stroke="#ffffff" stroke-width="4"/>
+    <line x1="750" y1="520" x2="895" y2="520" stroke="#ffffff" stroke-width="4"/>
+    <path d="M892 475 Q870 515 888 564 L892 564 Z" fill="#f7efe3"/>
+
+    <!-- Warm Wide Barrier-Free Entrance -->
+    <rect x="505" y="478" width="190" height="182" rx="14" fill="#c99f72"/>
+    <rect x="520" y="492" width="160" height="168" rx="8" fill="#d8eee9"/>
+    <line x1="600" y1="492" x2="600" y2="660" stroke="#ffffff" stroke-width="5"/>
+    <!-- Warm interior light -->
+    <circle cx="560" cy="528" r="14" fill="#fff5cc" opacity="0.9"/>
+    <circle cx="640" cy="528" r="14" fill="#fff5cc" opacity="0.9"/>
+    <!-- Entrance awning -->
+    <path d="M485 478 L715 478 L725 498 L475 498 Z" fill="#d88463"/>
+    <!-- Flower planter boxes -->
+    <rect x="295" y="630" width="155" height="32" rx="8" fill="#b47a56"/>
+    <circle cx="322" cy="624" r="14" fill="#5e9b85"/>
+    <circle cx="350" cy="618" r="12" fill="#e9a07b"/>
+    <circle cx="380" cy="622" r="14" fill="#77b19b"/>
+    <circle cx="412" cy="619" r="12" fill="#f2d07a"/>
+    <circle cx="435" cy="625" r="12" fill="#5e9b85"/>
+
+    <rect x="750" y="630" width="155" height="32" rx="8" fill="#b47a56"/>
+    <circle cx="775" cy="624" r="13" fill="#5e9b85"/>
+    <circle cx="804" cy="618" r="12" fill="#f2d07a"/>
+    <circle cx="834" cy="622" r="14" fill="#77b19b"/>
+    <circle cx="864" cy="619" r="12" fill="#e9a07b"/>
+    <circle cx="890" cy="625" r="12" fill="#5e9b85"/>
+  </g>
+
+  <!-- People: Senior Couple on Left -->
+  <g transform="translate(275 645)">
+    <!-- Elderly Gentleman -->
+    <ellipse cx="45" cy="182" rx="44" ry="11" fill="#183c36" opacity="0.12"/>
+    <rect x="28" y="128" width="14" height="52" rx="7" fill="#3a4e4a"/>
+    <rect x="48" y="128" width="14" height="52" rx="7" fill="#3a4e4a"/>
+    <path d="M18 76 C18 58 72 58 72 76 L76 136 L14 136 Z" fill="#46766c"/>
+    <!-- Cardigan collar -->
+    <path d="M35 66 L45 88 L55 66" fill="#faf9f5"/>
+    <!-- Head & Silver hair -->
+    <circle cx="45" cy="36" r="24" fill="#f5d3ba"/>
+    <path d="M22 30 C24 10 66 10 68 30 C60 20 30 20 22 30 Z" fill="#d9dedc"/>
+    <circle cx="38" cy="37" r="2.5" fill="#2c3a37"/>
+    <circle cx="52" cy="37" r="2.5" fill="#2c3a37"/>
+    <path d="M39 46 Q45 51 51 46" fill="none" stroke="#8c5442" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Walking cane -->
+    <path d="M84 114 L84 180 M75 114 Q75 104 84 104" fill="none" stroke="#8d6242" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Elderly Lady -->
+    <g transform="translate(96 8)">
+      <ellipse cx="42" cy="174" rx="40" ry="10" fill="#183c36" opacity="0.12"/>
+      <rect x="28" y="126" width="12" height="46" rx="6" fill="#4c5c58"/>
+      <rect x="45" y="126" width="12" height="46" rx="6" fill="#4c5c58"/>
+      <path d="M16 74 C16 58 68 58 68 74 L76 138 L8 138 Z" fill="#d98b6c"/>
+      <circle cx="42" cy="36" r="23" fill="#f7d7bf"/>
+      <path d="M18 34 C18 10 66 10 66 34 C58 22 26 22 18 34 Z" fill="#d2d7d5"/>
+      <circle cx="64" cy="24" r="9" fill="#d2d7d5"/>
+      <circle cx="35" cy="37" r="2.4" fill="#2c3a37"/>
+      <circle cx="49" cy="37" r="2.4" fill="#2c3a37"/>
+      <path d="M36 46 Q42 51 48 46" fill="none" stroke="#8c5442" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- People: Mother & Child on Right -->
+  <g transform="translate(745 642)">
+    <!-- Mother -->
+    <ellipse cx="52" cy="184" rx="44" ry="11" fill="#183c36" opacity="0.12"/>
+    <rect x="36" y="130" width="13" height="52" rx="6" fill="#3a4e4a"/>
+    <rect x="55" y="130" width="13" height="52" rx="6" fill="#3a4e4a"/>
+    <path d="M22 72 C22 56 82 56 82 72 L90 144 L14 144 Z" fill="#2f7568"/>
+    <!-- Holding hand toward child -->
+    <path d="M80 86 L108 122" stroke="#2f7568" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="52" cy="34" r="23" fill="#f7d7bf"/>
+    <path d="M27 36 C26 10 78 10 77 36 C78 52 72 58 68 56 C70 36 62 24 52 24 C42 24 34 36 36 56 C32 58 26 52 27 36 Z" fill="#463934"/>
+    <circle cx="45" cy="35" r="2.4" fill="#2c3a37"/>
+    <circle cx="59" cy="35" r="2.4" fill="#2c3a37"/>
+    <path d="M46 44 Q52 49 58 44" fill="none" stroke="#8c5442" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Child -->
+    <g transform="translate(106 72)">
+      <ellipse cx="32" cy="112" rx="28" ry="8" fill="#183c36" opacity="0.12"/>
+      <rect x="20" y="76" width="10" height="34" rx="5" fill="#4c6472"/>
+      <rect x="35" y="76" width="10" height="34" rx="5" fill="#4c6472"/>
+      <path d="M12 42 C12 30 52 30 52 42 L56 82 L8 82 Z" fill="#f0c36d"/>
+      <!-- Raised hand holding mother's -->
+      <path d="M14 48 L-2 50" stroke="#f0c36d" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="32" cy="18" r="18" fill="#f8dac3"/>
+      <path d="M14 16 C15 0 49 0 50 16 C42 9 22 9 14 16 Z" fill="#4a3b35"/>
+      <circle cx="26" cy="19" r="2.2" fill="#2c3a37"/>
+      <circle cx="38" cy="19" r="2.2" fill="#2c3a37"/>
+      <path d="M27 26 Q32 30 37 26" fill="none" stroke="#8c5442" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

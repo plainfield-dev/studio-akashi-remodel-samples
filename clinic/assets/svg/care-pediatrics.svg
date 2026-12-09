@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t-ped">
+  <title id="t-ped">小児科の診療をイメージしたやさしいクマと積み木・おひさまのイラスト</title>
+  <rect width="480" height="360" fill="#f6f0e6"/>
+  <circle cx="240" cy="180" r="130" fill="#efe3cf"/>
+  <!-- Smiling Sun -->
+  <circle cx="352" cy="96" r="34" fill="#f3c96b"/>
+  <g stroke="#f3c96b" stroke-width="5" stroke-linecap="round">
+    <line x1="352" y1="46" x2="352" y2="54"/>
+    <line x1="352" y1="138" x2="352" y2="146"/>
+    <line x1="302" y1="96" x2="310" y2="96"/>
+    <line x1="394" y1="96" x2="402" y2="96"/>
+  </g>
+  <!-- Friendly Teddy Bear -->
+  <g transform="translate(135 90)">
+    <circle cx="34" cy="36" r="22" fill="#c98e62"/>
+    <circle cx="116" cy="36" r="22" fill="#c98e62"/>
+    <circle cx="34" cy="36" r="11" fill="#e9c4a4"/>
+    <circle cx="116" cy="36" r="11" fill="#e9c4a4"/>
+    <ellipse cx="75" cy="148" rx="52" ry="58" fill="#c98e62"/>
+    <ellipse cx="75" cy="154" rx="30" ry="34" fill="#f1d7bf"/>
+    <circle cx="75" cy="76" r="48" fill="#c98e62"/>
+    <ellipse cx="75" cy="88" rx="22" ry="17" fill="#f4dfc9"/>
+    <circle cx="58" cy="70" r="4.5" fill="#2c3a37"/>
+    <circle cx="92" cy="70" r="4.5" fill="#2c3a37"/>
+    <ellipse cx="75" cy="83" rx="6" ry="4.5" fill="#5b3d2b"/>
+    <path d="M68 92 Q75 98 82 92" fill="none" stroke="#5b3d2b" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Cute scarf -->
+    <rect x="44" y="114" width="62" height="16" rx="8" fill="#1d5c52"/>
+  </g>
+  <!-- Wooden Toy Blocks -->
+  <rect x="294" y="218" width="60" height="60" rx="10" fill="#77b19b" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="324" cy="248" r="14" fill="#faf9f5"/>
+  <rect x="342" y="232" width="52" height="46" rx="10" fill="#d88463" stroke="#ffffff" stroke-width="3"/>
+  <path d="M368 244 L380 266 L356 266 Z" fill="#faf9f5"/>
+</svg>

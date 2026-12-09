@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>受診案内・アクセス｜あかし内科・小児科クリニック（見本サイト）</title>
+  <meta name="description" content="あかし内科・小児科クリニック（架空）の受診案内・アクセスページ。初診の流れ、保険証・マイナ保険証・お薬手帳などの持ち物、明石駅からのアクセス目安、駐車場、SVG簡易イラスト地図を掲載しています。">
+  <meta property="og:title" content="受診案内・アクセス｜あかし内科・小児科クリニック">
+  <meta property="og:description" content="初めて受診される方の流れ・持ち物・よくあるご質問・アクセスと簡易地図のご案内（Studio AKASHI 見本サイト）。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="clinic">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="あかし内科・小児科クリニック トップページ">
+        <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="44" height="44" alt="">
+        <span class="brand-text">
+          <span class="brand-name">あかし内科・小児科クリニック</span>
+          <span class="brand-sub">明石・潮見台（架空の見本サイト）</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html">トップ</a></li>
+          <li><a class="nav-link" href="./care.html">診療案内・時間</a></li>
+          <li><a class="nav-link" href="./staff.html">院長・スタッフ</a></li>
+          <li><a class="nav-link" href="./visit.html" aria-current="page">受診案内・アクセス</a></li>
+        </ul>
+        <a class="header-cta" href="./visit.html#tel-guide">お電話・受診案内</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-toggle-label">メニュー</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップページ</span><span class="drawer-link-sub">Top</span></a></li>
+        <li><a class="drawer-link" href="./care.html"><span>診療案内・診療時間</span><span class="drawer-link-sub">Care &amp; Hours</span></a></li>
+        <li><a class="drawer-link" href="./staff.html"><span>院長・スタッフ紹介</span><span class="drawer-link-sub">Staff</span></a></li>
+        <li><a class="drawer-link" href="./visit.html"><span>受診案内・アクセス</span><span class="drawer-link-sub">Visit &amp; Access</span></a></li>
+        <li><a class="drawer-link" href="../index.html"><span>Studio AKASHI 見本一覧</span><span class="drawer-link-sub">Portfolio Hub</span></a></li>
+      </ul>
+    </nav>
+    <div class="drawer-cta-wrap">
+      <a class="btn btn-light" href="./visit.html#tel-guide"><span>お電話・受診案内を見る</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="./index.html">トップ</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">受診案内・アクセス</span>
+        </nav>
+        <p class="section-eyebrow">初めて受診される方へ</p>
+        <h1 class="page-hero-title">受診案内・アクセス</h1>
+        <p class="section-lead">ご来院の流れ、当日お持ちいただきたいもの、明石駅からのアクセスと駐車場のご案内です。</p>
+      </div>
+    </section>
+
+    <!-- Visit Flow -->
+    <section class="section section-page">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">受診の流れ</p>
+          <h2 class="section-title">ご来院からお会計までの4ステップ</h2>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <h3 class="step-title">受付・保険証の確認</h3>
+            <p class="step-text">受付窓口へ健康保険証またはマイナ保険証（資格確認書）をご提示ください。初診の方は診療終了30分前までの受付をお願いしています。</p>
+          </li>
+          <li class="step-card reveal">
+            <h3 class="step-title">問診票のご記入</h3>
+            <p class="step-text">現在の症状やアレルギー、服用中のお薬などをご記入ください。文字が書きづらい場合やご不明な点はスタッフが代筆・お手伝いします。</p>
+          </li>
+          <li class="step-card reveal">
+            <h3 class="step-title">診察・ご相談</h3>
+            <p class="step-text">お名前をお呼びしましたら診察室へお入りください。丁寧にお話をうかがい、症状に合わせた検査やお薬の方針をご説明します。</p>
+          </li>
+          <li class="step-card reveal">
+            <h3 class="step-title">お会計・処方箋のお渡し</h3>
+            <p class="step-text">診察後は待合室でお待ちください。お会計の際に診察券と院外処方箋をお渡しします。お近くの調剤薬局でお薬をお受け取りいただけます。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Belongings -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">受診時の持ち物</p>
+          <h2 class="section-title">ご来院時にお持ちいただきたいもの</h2>
+        </div>
+        <div class="facility-grid">
+          <div class="facility-figure reveal">
+            <img src="./assets/svg/visit-belongings.svg" width="800" height="500" alt="受診時の持ち物：保険証・マイナ保険証、お薬手帳、母子健康手帳のイラスト" loading="lazy">
+          </div>
+          <div class="notice-box reveal">
+            <h3 class="notice-title">持ち物チェックリスト</h3>
+            <ul class="check-list">
+              <li><strong>健康保険証</strong> または <strong>マイナ保険証（資格確認書）</strong>（月初め・受診の都度ご確認をお願いしています）</li>
+              <li><strong>お薬手帳</strong>（現在飲んでいるお薬や、過去のアレルギー確認のために大変役立ちます）</li>
+              <li><strong>各種医療証・受給者証</strong>（乳幼児等医療費受給者証、公費受給者証などをお持ちの方）</li>
+              <li><strong>母子健康手帳</strong>（小児科の受診・お子さまの予防接種を受けられる方）</li>
+              <li><strong>紹介状・健康診断の結果用紙</strong>（他院からの紹介状や、直近の健診結果をお持ちの方）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phone Guide -->
+    <section id="tel-guide" class="section section-page">
+      <div class="container">
+        <div class="tel-panel reveal">
+          <div>
+            <p class="tel-label">お電話でのお問い合わせ・事前相談</p>
+            <p class="tel-number">TEL 000-000-0000</p>
+            <p class="tel-note">※架空の電話番号です。発熱時の受診相談、予防接種・健康診断の事前確認はこちらからお電話ください。</p>
+            <p class="tel-note">電話受付：月・火・水・金 8:45〜12:15 ／ 14:45〜18:15、木・土 8:45〜12:15</p>
+          </div>
+          <div>
+            <a class="btn btn-outline" href="./care.html#hours"><span>診療時間表を確認する</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access & SVG Map -->
+    <section id="access" class="section section-warm">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">交通アクセス</p>
+          <h2 class="section-title">明石駅からのアクセス・駐車場のご案内</h2>
+          <p class="section-lead">電車・バス・お車のいずれでもお越しいただきやすい立地です。（※住所・地図はすべて架空です）</p>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-map reveal">
+            <img src="./assets/svg/access-map.svg" width="840" height="520" alt="JR明石駅・山陽明石駅 南口から潮見通りを南へ徒歩約6分の場所にある、あかし内科・小児科クリニックの架空の周辺地図" loading="lazy">
+            <p class="access-caption">※自作SVGによる架空の簡易イラスト地図です。外部地図サービスは使用していません。</p>
+          </div>
+
+          <div class="access-card reveal">
+            <dl class="info-table">
+              <dt>所在地</dt>
+              <dd>〒000-0000 兵庫県明石市潮見台 2-4-18 潮見メディカルビル 1F（架空の住所）</dd>
+              <dt>電車でお越しの方</dt>
+              <dd>JR明石駅・山陽明石駅 南口より、潮見通りを南へ徒歩約6分（平坦な道順です）</dd>
+              <dt>バスでお越しの方</dt>
+              <dd>神姫バス（架空路線）「潮見台」停留所より徒歩約2分</dd>
+              <dt>お車でお越しの方</dt>
+              <dd>クリニック敷地内に<strong>専用駐車場 6台</strong>（うち車椅子優先スペース 1台）をご用意しています。満車時は近隣のコインパーキングをご利用ください。</dd>
+              <dt>自転車・ベビーカー</dt>
+              <dd>入口横に屋根付き駐輪場があります。ベビーカーはそのまま院内へお入りいただけます。</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-page">
+      <div class="container-narrow">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">よくあるご質問</p>
+          <h2 class="section-title">受診前の疑問にお答えします</h2>
+        </div>
+
+        <ul class="faq-list reveal">
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-1">
+              <span class="faq-q-text"><span class="faq-q-mark" aria-hidden="true">Q</span>予約がなくても受診できますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-1" class="faq-answer" hidden>
+              <p>はい、一般の内科・小児科診療はご予約なしでも受付時間内にお越しいただければ受診いただけます。なお、予防接種や健康診断については在庫や検査準備のため、事前にお電話でのご確認をお願いしています。</p>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-2">
+              <span class="faq-q-text"><span class="faq-q-mark" aria-hidden="true">Q</span>マイナ保険証は利用できますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-2" class="faq-answer" hidden>
+              <p>はい、受付に顔認証付きカードリーダーを設置しており、マイナ保険証をご利用いただけます。従来の健康保険証や資格確認書でも受診可能です。</p>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-3">
+              <span class="faq-q-text"><span class="faq-q-mark" aria-hidden="true">Q</span>車椅子やベビーカーのまま院内に入れますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-3" class="faq-answer" hidden>
+              <p>はい、入口から診察室・多目的トイレまで段差のないバリアフリー設計となっています。介助が必要な場合は受付スタッフがお手伝いしますので、お気軽にお声がけください。</p>
+            </div>
+          </li>
+
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-4">
+              <span class="faq-q-text"><span class="faq-q-mark" aria-hidden="true">Q</span>発熱があるときはどうすればよいですか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-4" class="faq-answer" hidden>
+              <p>発熱や強い咳などの症状がある場合は、他の患者さんとの動線を分けた待合スペースをご案内いたします。ご来院前にお電話（000-000-0000・架空）でご相談のうえ、マスク着用でお越しください。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section section-dark cta-band">
+      <div class="container-narrow reveal">
+        <p class="section-eyebrow">あかし内科・小児科クリニック</p>
+        <h2 class="section-title">ご不明な点はお気軽にお問い合わせください。</h2>
+        <p class="section-lead">診療科目や医師・スタッフの紹介ページもあわせてご覧ください。</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="./care.html"><span>診療案内・診療時間へ</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+          <a class="btn btn-outline-light" href="./staff.html"><span>院長・スタッフ紹介へ</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">
+            <img src="./assets/svg/logo-mark.svg" width="40" height="40" alt="">
+            <span>あかし内科・小児科クリニック</span>
+          </p>
+          <address class="footer-address">
+            〒000-0000 兵庫県明石市潮見台 2-4-18<br>
+            潮見メディカルビル 1F（架空の住所）<br>
+            TEL 000-000-0000（架空の電話番号）<br>
+            Mail info@akashi-clinic-sample.example
+          </address>
+        </div>
+        <div>
+          <p class="footer-heading">診療時間</p>
+          <p class="footer-hours">
+            午前：9:00 〜 12:30（月〜土）<br>
+            午後：15:00 〜 18:30（月・火・水・金）<br>
+            休診日：木曜午後・土曜午後・日曜・祝日
+          </p>
+        </div>
+        <div>
+          <p class="footer-heading">ページ一覧</p>
+          <ul>
+            <li><a class="footer-nav-link" href="./index.html">トップページ</a></li>
+            <li><a class="footer-nav-link" href="./care.html">診療案内・診療時間</a></li>
+            <li><a class="footer-nav-link" href="./staff.html">院長・スタッフ紹介</a></li>
+            <li><a class="footer-nav-link" href="./visit.html">受診案内・アクセス</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 あかし内科・小児科クリニック（架空の見本サイト）</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」が制作した架空の見本サイトです。院名・医師名・住所・電話番号・地図・診療時間等はすべて架空のものであり、実在の医療機関とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sp-floating-bar" data-floating-bar>
+    <a class="sp-floating-btn" href="./care.html#hours">診療時間</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="./visit.html#tel-guide">受診・お電話</a>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

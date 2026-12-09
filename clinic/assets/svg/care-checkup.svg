@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t-chk">
+  <title id="t-chk">健康診断をイメージしたチェックシートと血圧計・りんごのイラスト</title>
+  <rect width="480" height="360" fill="#f6f0e6"/>
+  <circle cx="240" cy="180" r="130" fill="#eae0cf"/>
+  <!-- Health Check Sheet -->
+  <rect x="130" y="68" width="166" height="218" rx="16" fill="#ffffff" stroke="#1d5c52" stroke-width="3"/>
+  <rect x="174" y="54" width="78" height="24" rx="8" fill="#1d5c52"/>
+  <!-- Check marks -->
+  <g stroke="#1d5c52" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M156 122 L166 132 L182 114"/>
+    <path d="M156 172 L166 182 L182 164"/>
+    <path d="M156 222 L166 232 L182 214"/>
+  </g>
+  <g stroke="#b8d4ca" stroke-width="7" stroke-linecap="round">
+    <line x1="198" y1="124" x2="270" y2="124"/>
+    <line x1="198" y1="174" x2="262" y2="174"/>
+    <line x1="198" y1="224" x2="270" y2="224"/>
+  </g>
+  <!-- Healthy Apple & Leaf -->
+  <g transform="translate(318 190)">
+    <path d="M36 22 C14 18 0 36 4 62 C8 86 24 98 38 92 C52 98 68 86 72 62 C76 36 62 18 40 22 Z" fill="#d88463"/>
+    <path d="M38 22 Q40 6 48 2" fill="none" stroke="#6c4d3a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M44 14 C56 6 68 10 70 18 C58 24 48 20 44 14 Z" fill="#5e9b85"/>
+    <ellipse cx="22" cy="46" rx="5" ry="11" fill="#ffffff" opacity="0.35" transform="rotate(-18 22 46)"/>
+  </g>
+  <!-- Heart Badge -->
+  <g transform="translate(310 92)">
+    <circle cx="38" cy="38" r="36" fill="#e8f3ef" stroke="#1d5c52" stroke-width="3"/>
+    <path d="M38 56 C22 44 16 34 22 25 C27 19 34 22 38 28 C42 22 49 19 54 25 C60 34 54 44 38 56 Z" fill="#d88463"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t-vac">
+  <title id="t-vac">予防接種をイメージしたやさしい盾と若葉・カレンダーのイラスト</title>
+  <rect width="480" height="360" fill="#eef5f2"/>
+  <circle cx="240" cy="180" r="130" fill="#dbeee7"/>
+  <!-- Protective Shield -->
+  <path d="M240 62 L326 96 V174 C326 232 288 274 240 294 C192 274 154 232 154 174 V96 Z" fill="#1d5c52"/>
+  <path d="M240 80 L310 108 V172 C310 220 278 256 240 274 C202 256 170 220 170 172 V108 Z" fill="#2c7568"/>
+  <!-- Gentle Leaf Sprout inside shield -->
+  <path d="M240 224 V142" stroke="#faf9f5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M240 162 C216 154 202 134 206 118 C226 118 240 136 240 162 Z" fill="#e4c788"/>
+  <path d="M240 182 C264 174 278 154 274 138 C254 138 240 156 240 182 Z" fill="#9cd1c1"/>
+  <!-- Small friendly calendar badge -->
+  <g transform="translate(306 196)">
+    <rect x="0" y="0" width="82" height="84" rx="14" fill="#ffffff" stroke="#1d5c52" stroke-width="3"/>
+    <rect x="0" y="0" width="82" height="24" rx="12" fill="#d88463"/>
+    <circle cx="24" cy="48" r="6" fill="#77b19b"/>
+    <circle cx="44" cy="48" r="6" fill="#d2e4de"/>
+    <circle cx="62" cy="48" r="6" fill="#d2e4de"/>
+    <circle cx="24" cy="66" r="6" fill="#d2e4de"/>
+    <circle cx="44" cy="66" r="6" fill="#d88463"/>
+    <circle cx="62" cy="66" r="6" fill="#d2e4de"/>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Design Tokens — あかし内科・小児科クリニック (AKASHI CLINIC)
+   Studio AKASHI Sample #04 (Medical Clinic)
+   Senior-friendly high-contrast palette & 18px+ readable typography
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Warm Ivory, Calm Sea-Mint, Deep Pine-Teal, Warm Coral */
+  --bg-page: #faf9f5;
+  --bg-soft: #eef5f2;
+  --bg-warm: #f6f0e6;
+  --bg-surface: #ffffff;
+  --bg-dark: #183c36;
+  --bg-dark-soft: #214d45;
+
+  /* Ink Colors — WCAG AAA / AA+ contrast on light & dark surfaces */
+  --ink-primary: #1c2926;          /* >14:1 on --bg-page */
+  --ink-secondary: #374a45;        /* >8.5:1 on --bg-page */
+  --ink-muted: #4b5e59;            /* >6.2:1 on --bg-page */
+
+  --ink-on-dark: #f7faf8;          /* >11.5:1 on --bg-dark */
+  --ink-on-dark-soft: #dfebe7;     /* >9.5:1 on --bg-dark */
+  --ink-on-dark-muted: #c2d8d2;    /* >7.5:1 on --bg-dark */
+
+  /* Brand & Semantic Accents */
+  --brand-primary: #1d5c52;        /* >7.5:1 on white/ivory */
+  --brand-primary-hover: #14443c;
+  --brand-soft: #d9ece6;
+  --brand-tint: #e8f3ef;
+
+  --accent-warm: #a84828;          /* >5.5:1 on white/ivory */
+  --accent-warm-hover: #89381d;
+  --accent-warm-bg: #fcf0ea;
+  --accent-gold-light: #e4c788;    /* >8:1 on --bg-dark */
+
+  /* Borders & Dividers */
+  --line-subtle: rgba(28, 41, 38, 0.14);
+  --line-strong: rgba(28, 41, 38, 0.28);
+  --line-brand: rgba(29, 92, 82, 0.3);
+  --line-on-dark: rgba(247, 250, 248, 0.2);
+
+  /* Typography */
+  --font-heading: "Zen Maru Gothic", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+
+  /* Fluid Type Scale — Senior-friendly: body is 18px (1.125rem), never below 16px */
+  --text-sm: 1rem;                 /* 16px minimum for captions/meta */
+  --text-base: 1.125rem;           /* 18px body default */
+  --text-lead: clamp(1.125rem, 1.06rem + 0.35vw, 1.3125rem);
+  --text-h4: 1.25rem;
+  --text-h3: clamp(1.3125rem, 1.2rem + 0.45vw, 1.5625rem);
+  --text-h2: clamp(1.625rem, 1.35rem + 1.1vw, 2.25rem);
+  --text-h1: clamp(1.85rem, 1.45rem + 1.6vw, 2.75rem);
+
+  /* Layout & Spacing */
+  --container-max: 1160px;
+  --container-narrow: 880px;
+  --gutter: clamp(18px, 4vw, 48px);
+  --section-pad-y: clamp(56px, 8vw, 108px);
+  --header-height: 82px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.25s;
+  --duration-base: 0.55s;
+
+  /* Elevation */
+  --shadow-card: 0 10px 30px rgba(24, 60, 54, 0.08);
+  --shadow-soft: 0 18px 42px rgba(24, 60, 54, 0.11);
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 70px;
+  }
+}

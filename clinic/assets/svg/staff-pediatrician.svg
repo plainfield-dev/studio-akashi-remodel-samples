@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660" role="img" aria-labelledby="t-ped-doc">
+  <title id="t-ped-doc">小児科担当 瀬戸 美咲 医師（架空）の人物イラスト。白衣を着た優しい笑顔の女性医師</title>
+  <defs>
+    <linearGradient id="pedBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7efe3"/>
+      <stop offset="1" stop-color="#eaf4ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="660" fill="url(#pedBg)"/>
+  <circle cx="300" cy="272" r="206" fill="#ffffff" opacity="0.65"/>
+
+  <!-- Back hair (soft bob) -->
+  <path d="M180 280 C172 370 182 422 212 436 L388 436 C418 422 428 370 420 280 Z" fill="#4f3e36"/>
+
+  <!-- Shoulders & White Coat -->
+  <path d="M112 660 C122 496 178 442 300 442 C422 442 478 496 488 660 Z" fill="#ffffff" stroke="#d5ddd9" stroke-width="3"/>
+  <!-- Soft Coral-Peach Top underneath -->
+  <path d="M238 442 L300 546 L362 442 Z" fill="#f1cbb9"/>
+  <path d="M238 442 L214 516 L248 532 L300 562" fill="none" stroke="#c7d4cf" stroke-width="4"/>
+  <path d="M362 442 L386 516 L352 532 L300 562" fill="none" stroke="#c7d4cf" stroke-width="4"/>
+  <!-- Colorful pediatric stethoscope -->
+  <path d="M226 450 C216 510 230 564 252 582" fill="none" stroke="#4f8f7e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M374 450 C384 510 370 564 348 582" fill="none" stroke="#4f8f7e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="348" cy="590" r="20" fill="#f0c36d" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- Neck & Face -->
+  <rect x="268" y="370" width="64" height="78" rx="28" fill="#f3ccb2"/>
+  <path d="M208 256 C208 182 392 182 392 256 C392 342 354 396 300 396 C246 396 208 342 208 256 Z" fill="#f8dbc5"/>
+
+  <!-- Front Hair & Soft Bangs -->
+  <path d="M192 276 C188 164 240 124 300 124 C360 124 412 164 408 276 C394 226 364 198 326 194 C290 212 246 210 218 228 C206 244 198 262 192 276 Z" fill="#4f3e36"/>
+
+  <!-- Gentle Smiling Eyes & Blush -->
+  <path d="M242 248 Q260 240 278 247" fill="none" stroke="#4f3e36" stroke-width="4" stroke-linecap="round"/>
+  <path d="M322 247 Q340 240 358 248" fill="none" stroke="#4f3e36" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="260" cy="278" r="7" fill="#2c3330"/>
+  <circle cx="340" cy="278" r="7" fill="#2c3330"/>
+  <circle cx="258" cy="275" r="2.3" fill="#ffffff"/>
+  <circle cx="338" cy="275" r="2.3" fill="#ffffff"/>
+
+  <ellipse cx="240" cy="312" rx="18" ry="10" fill="#e89a82" opacity="0.38"/>
+  <ellipse cx="360" cy="312" rx="18" ry="10" fill="#e89a82" opacity="0.38"/>
+  <path d="M274 338 Q300 362 326 338" fill="none" stroke="#995240" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

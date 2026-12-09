@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" width="840" height="520" role="img" aria-labelledby="t-map">
+  <title id="t-map">JR明石駅・山陽明石駅 南口から潮見通りを南へ徒歩約6分の場所にある、あかし内科・小児科クリニックの架空の周辺地図</title>
+
+  <!-- Base map land & Akashi sea hint at bottom -->
+  <rect width="840" height="520" fill="#f3f5f1"/>
+  <path d="M0 458 Q210 442 420 458 T840 450 L840 520 L0 520 Z" fill="#cde4e1"/>
+  <text x="720" y="494" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="16" font-weight="700" fill="#3b6e68">明石海峡方面</text>
+
+  <!-- City blocks -->
+  <rect x="40" y="138" width="210" height="122" rx="10" fill="#e6ece7"/>
+  <rect x="304" y="138" width="210" height="122" rx="10" fill="#e6ece7"/>
+  <rect x="572" y="138" width="224" height="122" rx="10" fill="#d9eadc"/>
+  <rect x="40" y="302" width="210" height="118" rx="10" fill="#e6ece7"/>
+  <rect x="304" y="302" width="210" height="118" rx="10" fill="#e6ece7"/>
+  <rect x="572" y="302" width="224" height="118" rx="10" fill="#e6ece7"/>
+
+  <!-- Railway line across top -->
+  <rect x="0" y="54" width="840" height="24" fill="#cdd9d5"/>
+  <line x1="0" y1="66" x2="840" y2="66" stroke="#4f635e" stroke-width="4" stroke-dasharray="16 12"/>
+
+  <!-- Main Roads -->
+  <rect x="0" y="100" width="840" height="26" fill="#ffffff" stroke="#d1dbd7" stroke-width="2"/>
+  <rect x="0" y="272" width="840" height="22" fill="#ffffff" stroke="#d1dbd7" stroke-width="2"/>
+  <rect x="262" y="100" width="32" height="350" fill="#ffffff" stroke="#d1dbd7" stroke-width="2"/>
+  <rect x="528" y="100" width="28" height="350" fill="#ffffff" stroke="#d1dbd7" stroke-width="2"/>
+
+  <!-- Road labels -->
+  <text x="115" y="119" font-family="'Noto Sans JP',sans-serif" font-size="15" font-weight="700" fill="#4b5e59">駅前大通り（架空）</text>
+  <text x="278" y="218" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="15" font-weight="700" fill="#4b5e59" transform="rotate(-90 278 218)">潮見通り</text>
+
+  <!-- Walking Route (dashed terracotta line) -->
+  <path d="M278 96 V283 H542 V338" fill="none" stroke="#a84828" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 10"/>
+
+  <!-- Station Box -->
+  <g transform="translate(174 36)">
+    <rect width="208" height="58" rx="10" fill="#1d5c52"/>
+    <text x="104" y="28" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="17" font-weight="700" fill="#ffffff">JR明石駅・山陽明石駅</text>
+    <text x="104" y="48" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="14" fill="#dfebe7">南口（徒歩約6分）</text>
+  </g>
+
+  <!-- Landmarks -->
+  <g>
+    <!-- Park -->
+    <circle cx="624" cy="186" r="18" fill="#6aa590"/>
+    <circle cx="648" cy="194" r="14" fill="#82ba9f"/>
+    <text x="685" y="206" font-family="'Noto Sans JP',sans-serif" font-size="16" font-weight="700" fill="#2c5349">潮見公園</text>
+    <!-- Post office / pharmacy -->
+    <rect x="336" y="166" width="144" height="50" rx="8" fill="#ffffff" stroke="#b9c8c3" stroke-width="2"/>
+    <text x="408" y="197" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="16" fill="#374a45">潮見郵便局</text>
+    <!-- Bus stop -->
+    <circle cx="278" cy="283" r="11" fill="#ffffff" stroke="#1d5c52" stroke-width="3.5"/>
+    <text x="166" y="330" font-family="'Noto Sans JP',sans-serif" font-size="15" font-weight="700" fill="#1d5c52">バス停「潮見台」</text>
+    <!-- Pharmacy next door -->
+    <rect x="338" y="334" width="142" height="50" rx="8" fill="#ffffff" stroke="#b9c8c3" stroke-width="2"/>
+    <text x="409" y="365" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="16" fill="#374a45">近隣調剤薬局</text>
+  </g>
+
+  <!-- Clinic Pin & Label Card -->
+  <g transform="translate(572 316)">
+    <rect width="224" height="96" rx="14" fill="#ffffff" stroke="#a84828" stroke-width="4"/>
+    <circle cx="34" cy="48" r="18" fill="#1d5c52"/>
+    <rect x="30" y="37" width="8" height="22" rx="4" fill="#ffffff"/>
+    <rect x="23" y="44" width="22" height="8" rx="4" fill="#ffffff"/>
+    <text x="62" y="42" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="16" font-weight="700" fill="#1d5c52">あかし内科・</text>
+    <text x="62" y="64" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="16" font-weight="700" fill="#1d5c52">小児科クリニック</text>
+    <rect x="62" y="71" width="118" height="20" rx="10" fill="#fcf0ea"/>
+    <text x="121" y="86" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#a84828">P 専用駐車場 6台</text>
+  </g>
+
+  <!-- Compass N -->
+  <g transform="translate(780 62)">
+    <circle cx="0" cy="0" r="24" fill="#ffffff" stroke="#1d5c52" stroke-width="2"/>
+    <path d="M0 -14 L6 4 L0 0 L-6 4 Z" fill="#a84828"/>
+    <text x="0" y="18" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="700" fill="#1d5c52">N</text>
+  </g>
+
+  <!-- Fictional map notice -->
+  <rect x="20" y="468" width="290" height="36" rx="8" fill="#ffffff" opacity="0.92"/>
+  <text x="34" y="492" font-family="'Noto Sans JP',sans-serif" font-size="14" font-weight="700" fill="#374a45">※ポートフォリオ用の架空の簡易地図です</text>
+</svg>

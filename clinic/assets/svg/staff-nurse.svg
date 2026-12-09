@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660" role="img" aria-labelledby="t-nurse">
+  <title id="t-nurse">看護師長 白川 陽子（架空）の人物イラスト。やわらかなミント色のナースウェアを着た笑顔の看護師</title>
+  <rect width="600" height="660" fill="#eaf4ef"/>
+  <circle cx="300" cy="272" r="206" fill="#ffffff" opacity="0.65"/>
+
+  <!-- Tied hair bun behind -->
+  <circle cx="300" cy="144" r="44" fill="#463b36"/>
+
+  <!-- Scrub Tunic -->
+  <path d="M112 660 C124 494 182 442 300 442 C418 442 476 494 488 660 Z" fill="#cde5dc" stroke="#85b5a6" stroke-width="3"/>
+  <path d="M254 442 L300 500 L346 442" fill="none" stroke="#1d5c52" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Name badge -->
+  <rect x="358" y="516" width="66" height="44" rx="8" fill="#ffffff" stroke="#1d5c52" stroke-width="2.5"/>
+  <line x1="370" y1="534" x2="412" y2="534" stroke="#1d5c52" stroke-width="4" stroke-linecap="round"/>
+  <line x1="370" y1="546" x2="400" y2="546" stroke="#85b5a6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Neck & Ears -->
+  <rect x="268" y="370" width="64" height="78" rx="28" fill="#f2cbb0"/>
+  <circle cx="204" cy="284" r="20" fill="#f2cbb0"/>
+  <circle cx="396" cy="284" r="20" fill="#f2cbb0"/>
+
+  <!-- Face -->
+  <path d="M208 256 C208 182 392 182 392 256 C392 342 354 396 300 396 C246 396 208 342 208 256 Z" fill="#f8dbc5"/>
+
+  <!-- Hair -->
+  <path d="M198 264 C198 168 242 132 300 132 C358 132 402 168 402 264 C386 218 352 194 300 194 C248 194 214 218 198 264 Z" fill="#463b36"/>
+
+  <!-- Eyes & Reassuring Smile -->
+  <path d="M242 250 Q260 242 278 250" fill="none" stroke="#463b36" stroke-width="4" stroke-linecap="round"/>
+  <path d="M322 250 Q340 242 358 250" fill="none" stroke="#463b36" stroke-width="4" stroke-linecap="round"/>
+  <path d="M246 280 Q260 268 274 280" fill="none" stroke="#2c3330" stroke-width="5" stroke-linecap="round"/>
+  <path d="M326 280 Q340 268 354 280" fill="none" stroke="#2c3330" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="240" cy="312" rx="18" ry="10" fill="#e89a82" opacity="0.35"/>
+  <ellipse cx="360" cy="312" rx="18" ry="10" fill="#e89a82" opacity="0.35"/>
+  <path d="M272 338 Q300 364 328 338" fill="none" stroke="#995240" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

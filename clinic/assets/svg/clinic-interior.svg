@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="t-int-room">
+  <title id="t-int-room">段差のない広い通路と木のベンチ、キッズスペースのある明るい待合室のイラスト</title>
+  <!-- Wall & Wood Floor -->
+  <rect width="800" height="340" fill="#faf7f0"/>
+  <rect y="340" width="800" height="180" fill="#eadbc5"/>
+  <line x1="0" y1="340" x2="800" y2="340" stroke="#cbb89d" stroke-width="4"/>
+
+  <!-- Large Sunlit Window -->
+  <rect x="64" y="54" width="320" height="205" rx="14" fill="#d9eee8" stroke="#9b7b5c" stroke-width="6"/>
+  <line x1="224" y1="54" x2="224" y2="259" stroke="#ffffff" stroke-width="6"/>
+  <line x1="64" y1="156" x2="384" y2="156" stroke="#ffffff" stroke-width="6"/>
+  <!-- Soft sunbeams -->
+  <polygon points="80,259 240,259 350,470 150,470" fill="#fff9e3" opacity="0.45"/>
+
+  <!-- Reception Counter on Right -->
+  <rect x="464" y="210" width="286" height="140" rx="12" fill="#ffffff" stroke="#c8d6d1" stroke-width="3"/>
+  <rect x="454" y="198" width="306" height="22" rx="8" fill="#c79e72"/>
+  <rect x="520" y="110" width="174" height="44" rx="10" fill="#1d5c52"/>
+  <text x="607" y="140" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="22" font-weight="700" fill="#ffffff">受付・お会計</text>
+
+  <!-- Wooden Waiting Bench with Armrests (Senior Friendly) -->
+  <g transform="translate(88 274)">
+    <rect x="0" y="34" width="246" height="32" rx="10" fill="#2e7265"/>
+    <rect x="0" y="66" width="246" height="16" rx="6" fill="#b48458"/>
+    <rect x="14" y="82" width="14" height="44" rx="5" fill="#9a6d45"/>
+    <rect x="218" y="82" width="14" height="44" rx="5" fill="#9a6d45"/>
+    <!-- Armrests -->
+    <rect x="-8" y="24" width="16" height="58" rx="6" fill="#9a6d45"/>
+    <rect x="238" y="24" width="16" height="58" rx="6" fill="#9a6d45"/>
+  </g>
+
+  <!-- Potted Plant -->
+  <g transform="translate(370 250)">
+    <rect x="18" y="90" width="44" height="48" rx="8" fill="#d88463"/>
+    <ellipse cx="40" cy="64" rx="22" ry="34" fill="#5e9b85"/>
+    <ellipse cx="22" cy="74" rx="16" ry="26" fill="#77b19b" transform="rotate(-24 22 74)"/>
+    <ellipse cx="58" cy="74" rx="16" ry="26" fill="#4f8b76" transform="rotate(24 58 74)"/>
+  </g>
+
+  <!-- Kids Corner Mat & Toy Blocks -->
+  <rect x="466" y="388" width="276" height="96" rx="22" fill="#e5f2ec" stroke="#8ec2b2" stroke-width="3"/>
+  <text x="604" y="422" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#1d5c52">キッズスペース</text>
+  <rect x="520" y="438" width="32" height="30" rx="6" fill="#f0c36d"/>
+  <rect x="560" y="438" width="32" height="30" rx="6" fill="#d88463"/>
+  <circle cx="624" cy="453" r="15" fill="#68a693"/>
+  <rect x="652" y="436" width="46" height="32" rx="6" fill="#ffffff" stroke="#c8d6d1" stroke-width="2"/>
+
+  <!-- Flat Barrier-Free Badge -->
+  <rect x="74" y="426" width="290" height="46" rx="23" fill="#ffffff" stroke="#1d5c52" stroke-width="2"/>
+  <text x="219" y="456" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#1d5c52">段差なし・車椅子やベビーカーも安心</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t-belong">
+  <title id="t-belong">受診時の持ち物：保険証・マイナ保険証、お薬手帳、母子健康手帳のイラスト</title>
+  <rect width="800" height="500" fill="#eef5f2"/>
+
+  <!-- Card 1: Health Insurance / MyNumber Card -->
+  <g transform="translate(56 104)">
+    <rect width="212" height="290" rx="18" fill="#ffffff" stroke="#c7dad3" stroke-width="2.5"/>
+    <rect x="20" y="34" width="172" height="114" rx="12" fill="#d9eee8" stroke="#1d5c52" stroke-width="3"/>
+    <rect x="34" y="52" width="46" height="56" rx="6" fill="#ffffff" stroke="#85b5a6" stroke-width="2"/>
+    <circle cx="57" cy="74" r="10" fill="#5e9b85"/>
+    <path d="M44 98 C44 88 70 88 70 98 Z" fill="#5e9b85"/>
+    <line x1="94" y1="68" x2="176" y2="68" stroke="#1d5c52" stroke-width="6" stroke-linecap="round"/>
+    <line x1="94" y1="88" x2="162" y2="88" stroke="#7fb3a3" stroke-width="5" stroke-linecap="round"/>
+    <line x1="94" y1="106" x2="152" y2="106" stroke="#7fb3a3" stroke-width="5" stroke-linecap="round"/>
+    <text x="106" y="200" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="22" font-weight="700" fill="#1d5c52">保険証</text>
+    <text x="106" y="232" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#374a45">マイナ保険証</text>
+    <text x="106" y="264" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="15" fill="#4b5e59">資格確認書も可</text>
+  </g>
+
+  <!-- Card 2: Medicine Notebook (お薬手帳) -->
+  <g transform="translate(294 104)">
+    <rect width="212" height="290" rx="18" fill="#ffffff" stroke="#c7dad3" stroke-width="2.5"/>
+    <rect x="44" y="26" width="124" height="130" rx="12" fill="#f7efe3" stroke="#b48358" stroke-width="3"/>
+    <rect x="44" y="26" width="20" height="130" rx="6" fill="#d88463"/>
+    <circle cx="116" cy="76" r="22" fill="#ffffff" stroke="#d88463" stroke-width="2.5"/>
+    <rect x="112" y="64" width="8" height="24" rx="4" fill="#d88463"/>
+    <rect x="104" y="72" width="24" height="8" rx="4" fill="#d88463"/>
+    <line x1="82" y1="120" x2="150" y2="120" stroke="#b48358" stroke-width="5" stroke-linecap="round"/>
+    <line x1="82" y1="136" x2="136" y2="136" stroke="#c9a585" stroke-width="5" stroke-linecap="round"/>
+    <text x="106" y="200" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="22" font-weight="700" fill="#1d5c52">お薬手帳</text>
+    <text x="106" y="234" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="15" fill="#4b5e59">服用中のお薬がある方</text>
+    <text x="106" y="258" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="15" fill="#4b5e59">（アプリでも可）</text>
+  </g>
+
+  <!-- Card 3: Mother & Child Handbook / Medical Certificates -->
+  <g transform="translate(532 104)">
+    <rect width="212" height="290" rx="18" fill="#ffffff" stroke="#c7dad3" stroke-width="2.5"/>
+    <rect x="44" y="26" width="124" height="130" rx="12" fill="#fdeee8" stroke="#d88463" stroke-width="3"/>
+    <rect x="44" y="26" width="20" height="130" rx="6" fill="#5e9b85"/>
+    <path d="M116 98 C98 84 92 74 98 65 C103 58 111 61 116 68 C121 61 129 58 134 65 C140 74 134 84 116 98 Z" fill="#d88463"/>
+    <line x1="82" y1="120" x2="150" y2="120" stroke="#5e9b85" stroke-width="5" stroke-linecap="round"/>
+    <line x1="82" y1="136" x2="136" y2="136" stroke="#9ac4b6" stroke-width="5" stroke-linecap="round"/>
+    <text x="106" y="200" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="22" font-weight="700" fill="#1d5c52">母子手帳</text>
+    <text x="106" y="232" text-anchor="middle" font-family="'Zen Maru Gothic','Noto Sans JP',sans-serif" font-size="18" font-weight="700" fill="#374a45">各種医療証</text>
+    <text x="106" y="264" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="15" fill="#4b5e59">小児科・予防接種の方</text>
+  </g>
+</svg>

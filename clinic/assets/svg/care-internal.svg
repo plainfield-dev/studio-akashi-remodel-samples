@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t-int">
+  <title id="t-int">内科の診療をイメージした聴診器とカルテのイラスト</title>
+  <rect width="480" height="360" fill="#eef5f2"/>
+  <circle cx="240" cy="180" r="130" fill="#dff0e9"/>
+  <!-- Soft chart clipboard -->
+  <rect x="215" y="72" width="142" height="196" rx="16" fill="#ffffff" stroke="#1d5c52" stroke-width="3"/>
+  <rect x="256" y="58" width="60" height="24" rx="8" fill="#1d5c52"/>
+  <path d="M242 134 L264 134 L274 114 L288 152 L300 134 L330 134" fill="none" stroke="#d88463" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="242" y1="184" x2="332" y2="184" stroke="#b9d6cc" stroke-width="6" stroke-linecap="round"/>
+  <line x1="242" y1="208" x2="314" y2="208" stroke="#b9d6cc" stroke-width="6" stroke-linecap="round"/>
+  <line x1="242" y1="232" x2="296" y2="232" stroke="#b9d6cc" stroke-width="6" stroke-linecap="round"/>
+  <!-- Friendly Stethoscope -->
+  <path d="M132 104 V162 C132 198 188 198 188 162 V104" fill="none" stroke="#1d5c52" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="132" cy="100" r="9" fill="#1d5c52"/>
+  <circle cx="188" cy="100" r="9" fill="#1d5c52"/>
+  <path d="M160 190 V240 C160 272 222 278 238 244" fill="none" stroke="#1d5c52" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="242" cy="236" r="24" fill="#d88463" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="242" cy="236" r="10" fill="#faf9f5"/>
+  <!-- Botanical sprig -->
+  <path d="M110 280 Q135 258 158 265 Q142 288 110 280 Z" fill="#6aa590"/>
+  <path d="M98 256 Q128 244 140 264 Q112 272 98 256 Z" fill="#8bc0ac"/>
+</svg>

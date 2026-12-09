@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660" role="img" aria-labelledby="t-dir">
+  <title id="t-dir">院長 明石 健太（架空）の人物イラスト。白衣と眼鏡をかけた穏やかな笑顔の男性医師</title>
+  <defs>
+    <linearGradient id="dirBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5f1ec"/>
+      <stop offset="1" stop-color="#f6f1e7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="660" fill="url(#dirBg)"/>
+  <!-- Sunlit window shape behind -->
+  <circle cx="300" cy="270" r="210" fill="#ffffff" opacity="0.65"/>
+  <!-- Plant leaf hints -->
+  <path d="M55 620 Q90 540 140 535 Q120 595 55 620 Z" fill="#89bdab" opacity="0.7"/>
+  <path d="M540 600 Q500 520 455 525 Q475 585 540 600 Z" fill="#89bdab" opacity="0.7"/>
+
+  <!-- Shoulders & White Coat -->
+  <path d="M98 660 C106 490 164 430 300 430 C436 430 494 490 502 660 Z" fill="#ffffff" stroke="#d5ddd9" stroke-width="3"/>
+  <!-- Sage shirt & tie underneath -->
+  <path d="M236 430 L300 555 L364 430 Z" fill="#d8ebe4"/>
+  <path d="M286 462 L300 480 L314 462 L308 548 L300 562 L292 548 Z" fill="#1d5c52"/>
+  <!-- Coat lapels -->
+  <path d="M236 430 L210 510 L246 530 L300 565" fill="none" stroke="#c7d4cf" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M364 430 L390 510 L354 530 L300 565" fill="none" stroke="#c7d4cf" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Stethoscope draped on shoulders -->
+  <path d="M222 442 C210 505 225 568 250 584" fill="none" stroke="#284c45" stroke-width="9" stroke-linecap="round"/>
+  <path d="M378 442 C390 505 375 568 352 586" fill="none" stroke="#284c45" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="352" cy="594" r="22" fill="#d88463" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="352" cy="594" r="9" fill="#faf9f5"/>
+  <!-- Breast pocket with pen -->
+  <rect x="372" y="542" width="64" height="10" rx="4" fill="#d2dcd8"/>
+  <rect x="394" y="514" width="8" height="30" rx="3" fill="#1d5c52"/>
+
+  <!-- Neck & Ears -->
+  <rect x="262" y="368" width="76" height="76" rx="32" fill="#f1c7a9"/>
+  <circle cx="198" cy="282" r="24" fill="#f1c7a9"/>
+  <circle cx="402" cy="282" r="24" fill="#f1c7a9"/>
+
+  <!-- Face -->
+  <path d="M204 252 C204 176 396 176 396 252 C396 344 356 398 300 398 C244 398 204 344 204 252 Z" fill="#f6d5bc"/>
+
+  <!-- Hair (short neat dark gray-brown) -->
+  <path d="M196 258 C192 162 246 122 304 124 C368 126 408 168 404 256 C394 218 364 198 318 196 C264 194 222 214 196 258 Z" fill="#3a4240"/>
+  <path d="M236 170 Q282 146 340 162" fill="none" stroke="#64706d" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Eyebrows & Warm Eyes -->
+  <path d="M238 248 Q258 238 278 246" fill="none" stroke="#3a4240" stroke-width="5" stroke-linecap="round"/>
+  <path d="M322 246 Q342 238 362 248" fill="none" stroke="#3a4240" stroke-width="5" stroke-linecap="round"/>
+  <path d="M244 278 Q258 266 272 278" fill="none" stroke="#25312e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M328 278 Q342 266 356 278" fill="none" stroke="#25312e" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Glasses -->
+  <rect x="228" y="258" width="60" height="40" rx="14" fill="none" stroke="#2f544c" stroke-width="4.5"/>
+  <rect x="312" y="258" width="60" height="40" rx="14" fill="none" stroke="#2f544c" stroke-width="4.5"/>
+  <line x1="288" y1="276" x2="312" y2="276" stroke="#2f544c" stroke-width="4.5"/>
+  <line x1="204" y1="274" x2="228" y2="274" stroke="#2f544c" stroke-width="4"/>
+  <line x1="372" y1="274" x2="396" y2="274" stroke="#2f544c" stroke-width="4"/>
+
+  <!-- Warm Cheek Blush & Nose & Smile -->
+  <ellipse cx="242" cy="314" rx="18" ry="10" fill="#e8a48c" opacity="0.35"/>
+  <ellipse cx="358" cy="314" rx="18" ry="10" fill="#e8a48c" opacity="0.35"/>
+  <path d="M300 294 L296 318 Q300 324 307 320" fill="none" stroke="#c89474" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M270 342 Q300 366 330 342" fill="none" stroke="#8a4c3a" stroke-width="5" stroke-linecap="round"/>
+</svg>

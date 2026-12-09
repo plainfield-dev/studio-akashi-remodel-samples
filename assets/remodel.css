@@ -44,7 +44,7 @@
   --dg-py: 35%;
   --dg-pactive: 0;
 
-  /* Map legacy tokens across all 4 sample sites to Isaac Palette */
+  /* Map legacy tokens across all sample sites to Isaac Palette */
   --bg-washi: var(--isaac-bg);
   --bg-stone: var(--isaac-surface-gesso);
   --bg-stone-deep: var(--isaac-surface-linen);
@@ -57,6 +57,9 @@
   --bg-surface: var(--isaac-surface-white);
   --bg-ivory: var(--isaac-bg);
   --bg-mist: var(--isaac-surface-gesso);
+  --bg-page: var(--isaac-bg);
+  --bg-soft: var(--isaac-surface-gesso);
+  --bg-warm: var(--isaac-surface-linen);
 
   /* Dark surfaces harmonized to Carbon 950 */
   --bg-sumi: #2B1D1A;
@@ -70,6 +73,8 @@
   --bg-navy: #2B1D1A;
   --bg-navy-soft: #362622;
   --bg-navy-deep: #211613;
+  --bg-dark: #2B1D1A;
+  --bg-dark-soft: #362622;
 
   --ink-primary: var(--isaac-ink);
   --ink-secondary: var(--isaac-ink-soft);
@@ -101,10 +106,18 @@
   --accent-teal-light: #DBE7FD;
   --accent-amber: #F4EEE3;
   --accent-amber-dark: var(--isaac-ink-soft);
+  --brand-primary: var(--isaac-accent);
+  --brand-primary-hover: var(--isaac-accent-hover);
+  --brand-soft: var(--badge-cobalt-bg);
+  --brand-tint: var(--badge-cobalt-bg);
+  --accent-warm: var(--isaac-ink);
+  --accent-warm-hover: #3D2B27;
+  --accent-warm-bg: var(--isaac-surface-linen);
 
   --line-subtle: var(--isaac-border-subtle);
   --line-strong: var(--isaac-border-strong);
   --line-gold: var(--isaac-border-subtle);
+  --line-brand: rgba(23, 90, 228, 0.24);
   --line-on-dark: rgba(249, 248, 245, 0.16);
   --line-on-dark-strong: rgba(249, 248, 245, 0.34);
 
@@ -371,20 +384,23 @@ body[data-remodel-site="dance"] .hero-accent {
 .section-washi,
 .section-linen,
 .section-blush,
-.section-ivory {
+.section-ivory,
+.section-page {
   background-color: rgba(249, 248, 245, 0.86) !important;
   color: var(--isaac-ink) !important;
 }
 
 .section-stone,
 .section-birch,
-.section-mist {
+.section-mist,
+.section-soft {
   background-color: rgba(240, 238, 232, 0.88) !important;
   color: var(--isaac-ink) !important;
 }
 
 .section-petal,
 .section-sand,
+.section-warm,
 section.bg-cream\/60 {
   background-color: rgba(244, 238, 227, 0.88) !important;
   color: var(--isaac-ink) !important;
@@ -446,11 +462,21 @@ section.bg-cream\/60 {
 .instructor-card,
 .hero-float-card,
 .pillar,
+.pillar-card,
 .concept-pillar,
 .menu-preview-card,
 .form-card,
 .reserve-card,
-.faq-item {
+.faq-item,
+.dept-card,
+.care-detail-card,
+.director-card,
+.staff-card,
+.step-card,
+.hours-card,
+.access-card,
+.tel-panel,
+.notice-box {
   background-color: var(--isaac-surface-white) !important;
   color: var(--isaac-ink) !important;
   border: 1px solid var(--isaac-border-subtle) !important;
@@ -821,6 +847,7 @@ button[type="submit"],
 }
 
 .btn-primary,
+.btn-warm,
 .header-cta,
 .btn-shine,
 button[type="submit"],
@@ -837,6 +864,7 @@ button[type="submit"],
 }
 
 .btn-primary:hover,
+.btn-warm:hover,
 .header-cta:hover,
 .btn-shine:hover,
 button[type="submit"]:hover,
@@ -867,7 +895,8 @@ button[type="submit"]:hover,
 
 /* Secondary / Ghost Buttons -> Frosted Surface + Cobalt 600 interactive cue */
 .btn-ghost,
-.btn-outline {
+.btn-outline,
+.cta-band .btn-outline-light {
   background: rgba(255, 255, 255, 0.72) !important;
   backdrop-filter: blur(12px) !important;
   -webkit-backdrop-filter: blur(12px) !important;
@@ -877,7 +906,8 @@ button[type="submit"]:hover,
 }
 
 .btn-ghost:hover,
-.btn-outline:hover {
+.btn-outline:hover,
+.cta-band .btn-outline-light:hover {
   background: var(--isaac-accent-tint) !important;
   border-color: var(--isaac-accent) !important;
   color: var(--isaac-accent-hover) !important;
@@ -994,7 +1024,10 @@ textarea,
 .news-cat,
 .demo-badge,
 .form-req,
-.portfolio-notice {
+.portfolio-notice,
+.dept-tag,
+.hero-area,
+.symptom-chip {
   border-radius: 9999px !important;
   border: none !important;
   font-weight: 600 !important;
@@ -1004,14 +1037,17 @@ textarea,
 .dish-tag,
 .news-cat,
 .demo-badge,
-.portfolio-notice {
+.portfolio-notice,
+.symptom-chip {
   background: var(--badge-warm-bg) !important;
   color: var(--badge-warm-ink) !important;
 }
 
 .style-feature-tag,
 .style-card-cat,
-.genre-tag--kids {
+.genre-tag--kids,
+.dept-tag,
+.hero-area {
   background: var(--badge-sage-bg) !important;
   color: var(--badge-sage-ink) !important;
 }
