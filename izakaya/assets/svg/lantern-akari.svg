@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" width="800" height="960" role="img" aria-label="温かく灯る和紙提灯のイラスト">
+  <defs>
+    <linearGradient id="bgWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#271A14"/>
+      <stop offset="50%" stop-color="#1E1410"/>
+      <stop offset="100%" stop-color="#140D0A"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#FFCF7C" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#D95B24" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1A110D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paperRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B2412"/>
+      <stop offset="28%" stop-color="#CA3F20"/>
+      <stop offset="52%" stop-color="#EE7A38"/>
+      <stop offset="76%" stop-color="#C43B1D"/>
+      <stop offset="100%" stop-color="#7D1E0E"/>
+    </linearGradient>
+    <radialGradient id="candleCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FFB95A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D94B20" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blurBig" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="960" fill="url(#bgWood)"/>
+
+  <!-- Subtle wooden lattice background -->
+  <g stroke="#4E3526" stroke-width="2" opacity="0.32">
+    <line x1="120" y1="0" x2="120" y2="960"/>
+    <line x1="260" y1="0" x2="260" y2="960"/>
+    <line x1="540" y1="0" x2="540" y2="960"/>
+    <line x1="680" y1="0" x2="680" y2="960"/>
+    <line x1="0" y1="220" x2="800" y2="220"/>
+    <line x1="0" y1="740" x2="800" y2="740"/>
+  </g>
+
+  <!-- Warm glowing aura -->
+  <circle cx="400" cy="465" r="320" fill="url(#halo)" filter="url(#blurBig)"/>
+
+  <!-- Wooden hanger beam & bracket -->
+  <rect x="0" y="72" width="800" height="28" fill="#3B271C" stroke="#180F0B" stroke-width="2"/>
+  <path d="M 380 100 L 420 100 L 414 134 L 386 134 Z" fill="#2A1B13" stroke="#9C7548" stroke-width="2"/>
+  <line x1="400" y1="134" x2="400" y2="210" stroke="#C59862" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Top collar -->
+  <rect x="315" y="206" width="170" height="26" rx="6" fill="#21140E" stroke="#C59862" stroke-width="2"/>
+  <rect x="335" y="196" width="130" height="14" rx="4" fill="#2F1E15" stroke="#9E7647" stroke-width="1.5"/>
+
+  <!-- Lantern body -->
+  <ellipse cx="400" cy="470" rx="176" ry="238" fill="url(#paperRed)" stroke="#F6C885" stroke-width="2"/>
+  <ellipse cx="400" cy="468" rx="118" ry="178" fill="url(#candleCore)"/>
+
+  <!-- Bamboo rib rings -->
+  <g fill="none" stroke="#6E1A0C" stroke-width="2.4" opacity="0.52">
+    <path d="M 262 315 Q 400 342 538 315"/>
+    <path d="M 235 370 Q 400 400 565 370"/>
+    <path d="M 225 430 Q 400 462 575 430"/>
+    <path d="M 225 495 Q 400 527 575 495"/>
+    <path d="M 236 560 Q 400 590 564 560"/>
+    <path d="M 264 620 Q 400 648 536 620"/>
+  </g>
+
+  <!-- Calligraphy panel -->
+  <text x="400" y="425" text-anchor="middle" fill="#24110A" font-family="serif" font-size="96" font-weight="600">灯</text>
+  <text x="400" y="545" text-anchor="middle" fill="#24110A" font-family="serif" font-size="88" font-weight="600">り</text>
+  <!-- Small vermilion hanko stamp -->
+  <rect x="462" y="538" width="28" height="28" rx="2" fill="none" stroke="#3D140B" stroke-width="2"/>
+  <text x="476" y="558" text-anchor="middle" fill="#3D140B" font-family="serif" font-size="16">明</text>
+
+  <!-- Bottom collar & tassel -->
+  <rect x="322" y="698" width="156" height="24" rx="6" fill="#21140E" stroke="#C59862" stroke-width="2"/>
+  <rect x="348" y="720" width="104" height="12" rx="4" fill="#2F1E15" stroke="#9E7647" stroke-width="1.5"/>
+  <line x1="400" y1="732" x2="400" y2="835" stroke="#D9A35E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 384 828 L 416 828 L 424 892 L 376 892 Z" fill="#C98A3E" opacity="0.88"/>
+  <g stroke="#8E5B24" stroke-width="1.5">
+    <line x1="390" y1="836" x2="386" y2="890"/>
+    <line x1="400" y1="836" x2="400" y2="890"/>
+    <line x1="410" y1="836" x2="414" y2="890"/>
+  </g>
+
+  <!-- Hairline decorative frame -->
+  <rect x="28" y="28" width="744" height="904" fill="none" stroke="#C59862" stroke-width="1" opacity="0.35"/>
+</svg>

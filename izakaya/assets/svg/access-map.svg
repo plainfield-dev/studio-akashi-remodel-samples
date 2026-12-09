@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="見本明石駅南口から居酒屋 灯り（兵庫県明石市見本町1-2-3・架空）までのアクセスマップ（徒歩3分）">
+  <defs>
+    <linearGradient id="akariMapPaper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F1E6"/>
+      <stop offset="100%" stop-color="#EDE2D0"/>
+    </linearGradient>
+    <linearGradient id="akariWater" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CFDCE0"/>
+      <stop offset="100%" stop-color="#BDD0D6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#akariMapPaper)"/>
+
+  <!-- City blocks -->
+  <g fill="#E5D9C6" stroke="#D3C4AD" stroke-width="1">
+    <rect x="85" y="102" width="225" height="175" rx="3"/>
+    <rect x="378" y="102" width="230" height="175" rx="3"/>
+    <rect x="676" y="102" width="228" height="175" rx="3"/>
+    <rect x="970" y="102" width="150" height="175" rx="3"/>
+
+    <rect x="85" y="346" width="225" height="186" rx="3"/>
+    <rect x="378" y="346" width="230" height="186" rx="3"/>
+    <rect x="676" y="346" width="228" height="186" rx="3"/>
+    <rect x="970" y="346" width="150" height="186" rx="3"/>
+  </g>
+
+  <!-- Fictional Park -->
+  <rect x="85" y="346" width="225" height="186" rx="4" fill="#DAE3D2" stroke="#B7C6AA" stroke-width="1"/>
+  <g fill="#849B74" opacity="0.45">
+    <circle cx="145" cy="405" r="20"/>
+    <circle cx="182" cy="396" r="15"/>
+    <circle cx="242" cy="468" r="22"/>
+    <circle cx="204" cy="476" r="14"/>
+  </g>
+
+  <!-- Fictional River / Sea Canal along South -->
+  <path d="M 0 600 C 300 578, 600 626, 920 596 C 1050 584, 1130 594, 1200 600 L 1200 688 C 1080 676, 920 680, 800 688 C 520 710, 260 662, 0 684 Z" fill="url(#akariWater)"/>
+  <path d="M 90 636 Q 230 626 370 636 T 650 636" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+  <path d="M 740 646 Q 900 634 1060 646" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Roads -->
+  <!-- Main shopping street (Mihon Shotengai) -->
+  <rect x="0" y="284" width="1200" height="54" fill="#FCF9F3"/>
+  <line x1="0" y1="284" x2="1200" y2="284" stroke="#C7B69D" stroke-width="1.5"/>
+  <line x1="0" y1="338" x2="1200" y2="338" stroke="#C7B69D" stroke-width="1.5"/>
+  <line x1="0" y1="311" x2="1200" y2="311" stroke="#DACBB5" stroke-width="1" stroke-dasharray="10 10"/>
+
+  <!-- Vertical streets -->
+  <rect x="318" y="0" width="50" height="750" fill="#FCF9F3"/>
+  <rect x="616" y="0" width="50" height="750" fill="#FCF9F3"/>
+  <rect x="912" y="0" width="48" height="750" fill="#FCF9F3"/>
+  <g stroke="#C7B69D" stroke-width="1.2">
+    <line x1="318" y1="0" x2="318" y2="750"/>
+    <line x1="368" y1="0" x2="368" y2="750"/>
+    <line x1="616" y1="0" x2="616" y2="750"/>
+    <line x1="666" y1="0" x2="666" y2="750"/>
+    <line x1="912" y1="0" x2="912" y2="750"/>
+    <line x1="960" y1="0" x2="960" y2="750"/>
+  </g>
+
+  <!-- Bridge -->
+  <rect x="610" y="590" width="62" height="104" fill="#EFE7DA" stroke="#9B8972" stroke-width="1.6"/>
+
+  <!-- Railway line & Fictional Station -->
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#47372D" stroke-width="3.6"/>
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#F7F1E6" stroke-width="2" stroke-dasharray="14 14"/>
+  <rect x="208" y="30" width="212" height="44" rx="4" fill="#221814"/>
+  <text x="314" y="58" text-anchor="middle" fill="#FAF2E4" font-family="serif" font-size="16" letter-spacing="2">見本明石駅（架空）</text>
+  <!-- South exit badge -->
+  <rect x="334" y="80" width="62" height="22" rx="2" fill="#F7F1E6" stroke="#6B5548" stroke-width="1"/>
+  <text x="365" y="96" text-anchor="middle" fill="#2B1E17" font-family="sans-serif" font-size="11.5" letter-spacing="1">南口</text>
+
+  <!-- Walking Route (3 min) -->
+  <path d="M 343 102 L 343 311 L 641 311 L 641 428 L 718 428" fill="none" stroke="#C24124" stroke-width="3.4" stroke-dasharray="7 7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="343" cy="102" r="5.5" fill="#221814" stroke="#F7F1E6" stroke-width="2"/>
+
+  <!-- Destination Pin: 居酒屋 灯り -->
+  <g transform="translate(736, 428)">
+    <circle cx="0" cy="0" r="36" fill="#C24124" opacity="0.16"/>
+    <circle cx="0" cy="0" r="20" fill="#D98A36" opacity="0.26"/>
+    <circle cx="0" cy="0" r="10.5" fill="#C24124" stroke="#FAF2E4" stroke-width="2.5"/>
+    <rect x="24" y="-38" width="248" height="76" rx="4" fill="#221814" stroke="#D98A36" stroke-width="1.4"/>
+    <text x="42" y="-10" fill="#FAF2E4" font-family="serif" font-size="18" letter-spacing="2.5">居酒屋 灯り（あかり）</text>
+    <text x="42" y="18" fill="#DFD0BC" font-family="sans-serif" font-size="11.5" letter-spacing="0.8">明石市見本町1-2-3（架空）</text>
+  </g>
+
+  <!-- Landmarks -->
+  <text x="492" y="196" text-anchor="middle" fill="#6B5548" font-family="sans-serif" font-size="12.5" letter-spacing="1.5">見本市場（架空）</text>
+  <text x="492" y="316" text-anchor="middle" fill="#5A463A" font-family="sans-serif" font-size="12.5" letter-spacing="3">見本商店街（架空）</text>
+  <text x="198" y="446" text-anchor="middle" fill="#4B6042" font-family="serif" font-size="15" letter-spacing="2">見本公園（架空）</text>
+  <text x="492" y="446" text-anchor="middle" fill="#6B5548" font-family="sans-serif" font-size="12" letter-spacing="1.5">灯り横丁（架空）</text>
+  <text x="790" y="196" text-anchor="middle" fill="#6B5548" font-family="sans-serif" font-size="12" letter-spacing="1.5">見本広場（架空）</text>
+  <text x="200" y="654" text-anchor="middle" fill="#4D6870" font-family="serif" font-size="14" letter-spacing="3">見本運河（架空）</text>
+  <text x="641" y="650" text-anchor="middle" fill="#6B5548" font-family="sans-serif" font-size="11.5">灯り橋</text>
+
+  <!-- Legend badge -->
+  <g transform="translate(82, 684)">
+    <rect x="0" y="0" width="322" height="38" rx="3" fill="#FCF9F3" stroke="#C7B69D" stroke-width="1"/>
+    <line x1="16" y1="19" x2="54" y2="19" stroke="#C24124" stroke-width="2.8" stroke-dasharray="5 5"/>
+    <text x="68" y="23.5" fill="#2B1E17" font-family="sans-serif" font-size="12" letter-spacing="0.8">見本明石駅 南口より徒歩3分（架空地図）</text>
+  </g>
+
+  <!-- Compass -->
+  <g transform="translate(1118, 138)" stroke="#2B1E17" fill="none">
+    <circle cx="0" cy="0" r="24" stroke="#B2854B" stroke-width="1"/>
+    <polygon points="0,-18 4.5,0 0,-4 -4.5,0" fill="#C24124" stroke="none"/>
+    <polygon points="0,18 4.5,0 0,4 -4.5,0" fill="#6B5548" stroke="none"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#2B1E17" stroke="none" font-family="serif" font-size="12" letter-spacing="1">N</text>
+  </g>
+
+  <rect x="16" y="16" width="1168" height="718" fill="none" stroke="#B2854B" stroke-width="1" opacity="0.45"/>
+</svg>

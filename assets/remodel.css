@@ -60,6 +60,8 @@
   --bg-page: var(--isaac-bg);
   --bg-soft: var(--isaac-surface-gesso);
   --bg-warm: var(--isaac-surface-linen);
+  --bg-wood-light: var(--isaac-surface-gesso);
+  --bg-wood-warm: var(--isaac-surface-linen);
 
   /* Dark surfaces harmonized to Carbon 950 */
   --bg-sumi: #2B1D1A;
@@ -75,6 +77,9 @@
   --bg-navy-deep: #211613;
   --bg-dark: #2B1D1A;
   --bg-dark-soft: #362622;
+  --bg-charcoal: #2B1D1A;
+  --bg-charcoal-soft: #362622;
+  --bg-charcoal-deep: #211613;
 
   --ink-primary: var(--isaac-ink);
   --ink-secondary: var(--isaac-ink-soft);
@@ -106,6 +111,11 @@
   --accent-teal-light: #DBE7FD;
   --accent-amber: #F4EEE3;
   --accent-amber-dark: var(--isaac-ink-soft);
+  --accent-amber-light: var(--isaac-ink-soft);
+  --accent-amber-glow: #F4EEE3;
+  --accent-lantern: var(--isaac-accent);
+  --accent-lantern-hover: var(--isaac-accent-hover);
+  --accent-indigo: #2B1D1A;
   --brand-primary: var(--isaac-accent);
   --brand-primary-hover: var(--isaac-accent-hover);
   --brand-soft: var(--badge-cobalt-bg);
@@ -330,7 +340,9 @@ body > section {
 .sp-floating-btn--accent,
 .hero-visual-anim,
 .pillar-num,
-.genre-tag {
+.genre-tag,
+.lantern-flicker,
+.lantern-flicker--slow {
   animation: none !important;
 }
 
@@ -393,7 +405,8 @@ body[data-remodel-site="dance"] .hero-accent {
 .section-stone,
 .section-birch,
 .section-mist,
-.section-soft {
+.section-soft,
+.section-wood {
   background-color: rgba(240, 238, 232, 0.88) !important;
   color: var(--isaac-ink) !important;
 }
@@ -476,7 +489,10 @@ section.bg-cream\/60 {
 .hours-card,
 .access-card,
 .tel-panel,
-.notice-box {
+.notice-box,
+.space-card,
+.reserve-guide-card,
+.menu-feature-card {
   background-color: var(--isaac-surface-white) !important;
   color: var(--isaac-ink) !important;
   border: 1px solid var(--isaac-border-subtle) !important;
@@ -1027,7 +1043,9 @@ textarea,
 .portfolio-notice,
 .dept-tag,
 .hero-area,
-.symptom-chip {
+.symptom-chip,
+.course-badge,
+.sample-price-badge {
   border-radius: 9999px !important;
   border: none !important;
   font-weight: 600 !important;
@@ -1038,7 +1056,8 @@ textarea,
 .news-cat,
 .demo-badge,
 .portfolio-notice,
-.symptom-chip {
+.symptom-chip,
+.sample-price-badge {
   background: var(--badge-warm-bg) !important;
   color: var(--badge-warm-ink) !important;
 }
@@ -1058,7 +1077,8 @@ textarea,
   color: var(--badge-rose-ink) !important;
 }
 
-.genre-tag--jazz {
+.genre-tag--jazz,
+.course-badge {
   background: var(--badge-cobalt-bg) !important;
   color: var(--badge-cobalt-ink) !important;
 }

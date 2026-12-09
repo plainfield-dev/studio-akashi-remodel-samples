@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="夜の明石の路地裏に佇む居酒屋 灯りの外観と提灯・暖簾・木格子のイラスト">
+  <defs>
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#120C0A"/>
+      <stop offset="48%" stop-color="#1E1410"/>
+      <stop offset="100%" stop-color="#281A14"/>
+    </linearGradient>
+    <linearGradient id="woodWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#271A14"/>
+      <stop offset="50%" stop-color="#332219"/>
+      <stop offset="100%" stop-color="#211610"/>
+    </linearGradient>
+    <linearGradient id="cedarEave" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3224"/>
+      <stop offset="60%" stop-color="#352319"/>
+      <stop offset="100%" stop-color="#1F140E"/>
+    </linearGradient>
+    <radialGradient id="warmInterior" cx="50%" cy="55%" r="58%">
+      <stop offset="0%" stop-color="#FFCA7A" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#E68B3C" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#8F3F1B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#221610" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lanternAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD082" stop-opacity="0.88"/>
+      <stop offset="42%" stop-color="#E4692B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#221510" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="redLantern" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A2A15"/>
+      <stop offset="35%" stop-color="#DC5228"/>
+      <stop offset="55%" stop-color="#F28542"/>
+      <stop offset="80%" stop-color="#C73D1E"/>
+      <stop offset="100%" stop-color="#872110"/>
+    </linearGradient>
+    <linearGradient id="norenIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#243140"/>
+      <stop offset="100%" stop-color="#18222E"/>
+    </linearGradient>
+    <linearGradient id="stoneGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#231915"/>
+      <stop offset="50%" stop-color="#1B1310"/>
+      <stop offset="100%" stop-color="#110B09"/>
+    </linearGradient>
+    <radialGradient id="groundReflect" cx="62%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#E89143" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#9E421F" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#110B09" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steamGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F7DFB8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#F7DFB8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F7DFB8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="softSteam" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Night backdrop -->
+  <rect width="1600" height="900" fill="url(#nightSky)"/>
+
+  <!-- Subtle distant moonlight & evening sky haze -->
+  <circle cx="1320" cy="140" r="95" fill="#F2D7A4" opacity="0.1" filter="url(#glowBlur)"/>
+  <circle cx="1320" cy="140" r="46" fill="#F5DFB6" opacity="0.16"/>
+
+  <!-- Izakaya timber facade (right-weighted so left side stays clean for hero typography) -->
+  <rect x="640" y="160" width="960" height="585" fill="url(#woodWall)"/>
+  <!-- Vertical yakisugi wood planks -->
+  <g stroke="#18100C" stroke-width="2" opacity="0.65">
+    <line x1="680" y1="160" x2="680" y2="745"/>
+    <line x1="720" y1="160" x2="720" y2="745"/>
+    <line x1="760" y1="160" x2="760" y2="745"/>
+    <line x1="800" y1="160" x2="800" y2="745"/>
+    <line x1="840" y1="160" x2="840" y2="745"/>
+    <line x1="1280" y1="160" x2="1280" y2="745"/>
+    <line x1="1320" y1="160" x2="1320" y2="745"/>
+    <line x1="1360" y1="160" x2="1360" y2="745"/>
+    <line x1="1400" y1="160" x2="1400" y2="745"/>
+    <line x1="1440" y1="160" x2="1440" y2="745"/>
+    <line x1="1480" y1="160" x2="1480" y2="745"/>
+    <line x1="1520" y1="160" x2="1520" y2="745"/>
+  </g>
+  <!-- Subtle warm wood grain highlights -->
+  <g stroke="#543828" stroke-width="1" opacity="0.28">
+    <line x1="700" y1="170" x2="700" y2="735"/>
+    <line x1="780" y1="170" x2="780" y2="735"/>
+    <line x1="1340" y1="170" x2="1340" y2="735"/>
+    <line x1="1460" y1="170" x2="1460" y2="735"/>
+  </g>
+
+  <!-- Warm glowing shoji lattice window (right) -->
+  <g>
+    <rect x="1295" y="340" width="235" height="250" fill="#3B2518" stroke="#6B4830" stroke-width="4"/>
+    <rect x="1307" y="352" width="211" height="226" fill="url(#warmInterior)"/>
+    <!-- Vertical kumiko lattice bars -->
+    <g stroke="#3A2316" stroke-width="3">
+      <line x1="1337" y1="352" x2="1337" y2="578"/>
+      <line x1="1367" y1="352" x2="1367" y2="578"/>
+      <line x1="1397" y1="352" x2="1397" y2="578"/>
+      <line x1="1427" y1="352" x2="1427" y2="578"/>
+      <line x1="1457" y1="352" x2="1457" y2="578"/>
+      <line x1="1487" y1="352" x2="1487" y2="578"/>
+    </g>
+    <!-- Horizontal bars -->
+    <g stroke="#3A2316" stroke-width="3">
+      <line x1="1307" y1="408" x2="1518" y2="408"/>
+      <line x1="1307" y1="464" x2="1518" y2="464"/>
+      <line x1="1307" y1="520" x2="1518" y2="520"/>
+    </g>
+  </g>
+
+  <!-- Main glowing sliding entrance door -->
+  <g>
+    <rect x="860" y="325" width="380" height="420" fill="#2A1A12" stroke="#6E4A32" stroke-width="5"/>
+    <rect x="875" y="340" width="350" height="395" fill="url(#warmInterior)"/>
+    <!-- Soft silhouettes of warm counter inside -->
+    <rect x="875" y="610" width="350" height="125" fill="#462819" opacity="0.58"/>
+    <!-- Sliding door wooden mullions -->
+    <g stroke="#352015" stroke-width="4">
+      <line x1="1050" y1="340" x2="1050" y2="735"/>
+      <line x1="918" y1="340" x2="918" y2="735"/>
+      <line x1="962" y1="340" x2="962" y2="735"/>
+      <line x1="1006" y1="340" x2="1006" y2="735"/>
+      <line x1="1094" y1="340" x2="1094" y2="735"/>
+      <line x1="1138" y1="340" x2="1138" y2="735"/>
+      <line x1="1182" y1="340" x2="1182" y2="735"/>
+      <line x1="875" y1="445" x2="1225" y2="445"/>
+      <line x1="875" y1="550" x2="1225" y2="550"/>
+      <line x1="875" y1="650" x2="1225" y2="650"/>
+    </g>
+  </g>
+
+  <!-- Noren curtain hanging across entrance -->
+  <g>
+    <!-- Bamboo pole -->
+    <rect x="838" y="330" width="424" height="11" rx="5.5" fill="#7D5A38" stroke="#3B2818" stroke-width="1.5"/>
+    <!-- Three noren panels -->
+    <path d="M 862 341 L 980 341 L 980 518 Q 921 526 862 518 Z" fill="url(#norenIndigo)" stroke="#38495C" stroke-width="1.2"/>
+    <path d="M 992 341 L 1108 341 L 1108 522 Q 1050 530 992 522 Z" fill="url(#norenIndigo)" stroke="#38495C" stroke-width="1.2"/>
+    <path d="M 1120 341 L 1238 341 L 1238 518 Q 1179 526 1120 518 Z" fill="url(#norenIndigo)" stroke="#38495C" stroke-width="1.2"/>
+    <!-- Noren loops -->
+    <g fill="#1F2B38" stroke="#8C7352" stroke-width="1">
+      <rect x="874" y="328" width="12" height="16" rx="2"/>
+      <rect x="954" y="328" width="12" height="16" rx="2"/>
+      <rect x="1004" y="328" width="12" height="16" rx="2"/>
+      <rect x="1084" y="328" width="12" height="16" rx="2"/>
+      <rect x="1132" y="328" width="12" height="16" rx="2"/>
+      <rect x="1212" y="328" width="12" height="16" rx="2"/>
+    </g>
+    <!-- Center crest and calligraphy on noren -->
+    <circle cx="1050" cy="428" r="36" fill="none" stroke="#F4E5C8" stroke-width="2" opacity="0.88"/>
+    <text x="1050" y="440" text-anchor="middle" fill="#FAF0DA" font-family="serif" font-size="34" letter-spacing="4">灯</text>
+    <text x="921" y="438" text-anchor="middle" fill="#E8D7B8" font-family="serif" font-size="22" opacity="0.72">明石</text>
+    <text x="1179" y="438" text-anchor="middle" fill="#E8D7B8" font-family="serif" font-size="22" opacity="0.72">酒処</text>
+  </g>
+
+  <!-- Traditional tiled cedar roof eave -->
+  <polygon points="585,295 1600,295 1600,210 645,210" fill="url(#cedarEave)" stroke="#170E0A" stroke-width="2"/>
+  <rect x="575" y="286" width="1025" height="22" fill="#2A1B13" stroke="#5A3C29" stroke-width="1.5"/>
+  <!-- Roof tile ridges -->
+  <g stroke="#5C3F2C" stroke-width="2" opacity="0.55">
+    <line x1="690" y1="212" x2="648" y2="286"/>
+    <line x1="770" y1="212" x2="728" y2="286"/>
+    <line x1="850" y1="212" x2="808" y2="286"/>
+    <line x1="930" y1="212" x2="888" y2="286"/>
+    <line x1="1010" y1="212" x2="968" y2="286"/>
+    <line x1="1090" y1="212" x2="1048" y2="286"/>
+    <line x1="1170" y1="212" x2="1128" y2="286"/>
+    <line x1="1250" y1="212" x2="1208" y2="286"/>
+    <line x1="1330" y1="212" x2="1288" y2="286"/>
+    <line x1="1410" y1="212" x2="1368" y2="286"/>
+    <line x1="1490" y1="212" x2="1448" y2="286"/>
+    <line x1="1570" y1="212" x2="1528" y2="286"/>
+  </g>
+
+  <!-- Glowing Red Chochin Lantern #1 (Left of entrance) -->
+  <g>
+    <circle cx="786" cy="404" r="140" fill="url(#lanternAura)" filter="url(#glowBlur)"/>
+    <line x1="786" y1="308" x2="786" y2="338" stroke="#A67E53" stroke-width="3"/>
+    <rect x="765" y="336" width="42" height="10" rx="3" fill="#1C120D" stroke="#A67E53" stroke-width="1"/>
+    <ellipse cx="786" cy="404" rx="44" ry="62" fill="url(#redLantern)" stroke="#F6C485" stroke-width="1.2"/>
+    <ellipse cx="786" cy="404" rx="25" ry="42" fill="#FFD98F" opacity="0.34"/>
+    <!-- Lantern bamboo ribs -->
+    <g fill="none" stroke="#6E1B0C" stroke-width="1.4" opacity="0.5">
+      <path d="M 748 370 Q 786 380 824 370"/>
+      <path d="M 743 392 Q 786 402 829 392"/>
+      <path d="M 743 414 Q 786 424 829 414"/>
+      <path d="M 748 436 Q 786 446 824 436"/>
+    </g>
+    <text x="786" y="396" text-anchor="middle" fill="#23120B" font-family="serif" font-size="28" font-weight="600">灯</text>
+    <text x="786" y="428" text-anchor="middle" fill="#23120B" font-family="serif" font-size="26" font-weight="600">り</text>
+    <rect x="767" y="462" width="38" height="10" rx="3" fill="#1C120D" stroke="#A67E53" stroke-width="1"/>
+    <line x1="786" y1="472" x2="786" y2="494" stroke="#D99B52" stroke-width="2"/>
+  </g>
+
+  <!-- Glowing Red Chochin Lantern #2 (Right of entrance) -->
+  <g>
+    <circle cx="1272" cy="396" r="126" fill="url(#lanternAura)" filter="url(#glowBlur)"/>
+    <line x1="1272" y1="308" x2="1272" y2="338" stroke="#A67E53" stroke-width="2.6"/>
+    <rect x="1254" y="336" width="36" height="9" rx="3" fill="#1C120D" stroke="#A67E53" stroke-width="1"/>
+    <ellipse cx="1272" cy="396" rx="37" ry="54" fill="url(#redLantern)" stroke="#F6C485" stroke-width="1.1"/>
+    <ellipse cx="1272" cy="396" rx="20" ry="36" fill="#FFD98F" opacity="0.32"/>
+    <g fill="none" stroke="#6E1B0C" stroke-width="1.2" opacity="0.5">
+      <path d="M 1240 368 Q 1272 376 1304 368"/>
+      <path d="M 1236 390 Q 1272 398 1308 390"/>
+      <path d="M 1236 410 Q 1272 418 1308 410"/>
+      <path d="M 1242 428 Q 1272 436 1302 428"/>
+    </g>
+    <text x="1272" y="391" text-anchor="middle" fill="#23120B" font-family="serif" font-size="22" font-weight="600">地</text>
+    <text x="1272" y="418" text-anchor="middle" fill="#23120B" font-family="serif" font-size="22" font-weight="600">酒</text>
+    <rect x="1256" y="447" width="32" height="9" rx="3" fill="#1C120D" stroke="#A67E53" stroke-width="1"/>
+    <line x1="1272" y1="456" x2="1272" y2="474" stroke="#D99B52" stroke-width="1.8"/>
+  </g>
+
+  <!-- Stone alley ground with warm reflected glow -->
+  <rect x="0" y="745" width="1600" height="155" fill="url(#stoneGround)"/>
+  <ellipse cx="1050" cy="772" rx="520" ry="95" fill="url(#groundReflect)"/>
+  <!-- Flagstone joint lines -->
+  <g stroke="#3A2A22" stroke-width="1.4" opacity="0.55">
+    <line x1="0" y1="785" x2="1600" y2="785"/>
+    <line x1="0" y1="835" x2="1600" y2="835"/>
+    <line x1="420" y1="745" x2="360" y2="900"/>
+    <line x1="740" y1="745" x2="700" y2="900"/>
+    <line x1="1060" y1="745" x2="1080" y2="900"/>
+    <line x1="1380" y1="745" x2="1440" y2="900"/>
+  </g>
+
+  <!-- Wooden standing menu board (Andon) near entrance -->
+  <g transform="translate(740, 628)">
+    <rect x="0" y="0" width="84" height="118" rx="3" fill="#2A1B12" stroke="#7A5639" stroke-width="2.5"/>
+    <rect x="10" y="12" width="64" height="84" fill="#F4D39B" opacity="0.88"/>
+    <line x1="42" y1="22" x2="42" y2="86" stroke="#3D2618" stroke-width="1.8" opacity="0.7"/>
+    <line x1="26" y1="28" x2="26" y2="78" stroke="#3D2618" stroke-width="1.4" opacity="0.55"/>
+    <line x1="58" y1="28" x2="58" y2="78" stroke="#3D2618" stroke-width="1.4" opacity="0.55"/>
+  </g>
+
+  <!-- Gentle aromatic steam rising from doorway -->
+  <g filter="url(#softSteam)">
+    <path d="M 960 660 C 920 570, 990 480, 945 380 C 915 310, 960 250, 930 180" fill="none" stroke="url(#steamGrad)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M 1130 675 C 1170 590, 1105 510, 1145 420 C 1175 350, 1125 270, 1155 200" fill="none" stroke="url(#steamGrad)" stroke-width="28" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle warm bokeh particles -->
+  <g>
+    <circle cx="670" cy="490" r="3" fill="#F8C872" opacity="0.45"/>
+    <circle cx="835" cy="590" r="2.2" fill="#F5A852" opacity="0.5"/>
+    <circle cx="1220" cy="560" r="2.6" fill="#F8C872" opacity="0.48"/>
+    <circle cx="1390" cy="650" r="2" fill="#E68B3C" opacity="0.4"/>
+    <circle cx="520" cy="340" r="2" fill="#F6C478" opacity="0.25"/>
+  </g>
+</svg>

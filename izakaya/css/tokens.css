@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Design Tokens — 居酒屋 灯り（あかり / IZAKAYA AKARI）
+   Studio AKASHI Sample #06 (Izakaya)
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Warm Washi, Cedar Wood, Yakisugi Charcoal, Chochin Red, Amber Glow */
+  --bg-washi: #f7f1e6;
+  --bg-wood-light: #ede2d0;
+  --bg-wood-warm: #e2d2ba;
+  --bg-charcoal: #221814;
+  --bg-charcoal-soft: #2e2019;
+  --bg-charcoal-deep: #160f0c;
+
+  --ink-primary: #2b1e17;
+  --ink-secondary: #4e3b30;
+  --ink-muted: #695346;
+
+  --ink-on-dark: #faf2e4;
+  --ink-on-dark-soft: #dfd0bc;
+  --ink-on-dark-muted: #b8a48e;
+
+  --accent-lantern: #c24124;
+  --accent-lantern-hover: #9e3118;
+  --accent-amber-light: #8d4f14;   /* WCAG AA compliant on Washi & Wood Light */
+  --accent-amber-dark: #e2a44c;    /* WCAG AA compliant on Charcoal */
+  --accent-amber-glow: #ffcf7a;
+  --accent-indigo: #233345;
+
+  --line-subtle: rgba(43, 30, 23, 0.14);
+  --line-strong: rgba(43, 30, 23, 0.28);
+  --line-on-dark: rgba(250, 242, 228, 0.16);
+  --line-on-dark-strong: rgba(226, 164, 76, 0.44);
+
+  /* Typography */
+  --font-serif-jp: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-serif-en: "Cormorant Garamond", "Georgia", serif;
+  --font-sans-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.14vw, 0.82rem);
+  --text-sm: clamp(0.85rem, 0.82rem + 0.16vw, 0.93rem);
+  --text-base: clamp(0.95rem, 0.92rem + 0.16vw, 1.02rem);
+  --text-lead: clamp(1.02rem, 0.96rem + 0.3vw, 1.18rem);
+  --text-h3: clamp(1.18rem, 1.08rem + 0.46vw, 1.46rem);
+  --text-h2: clamp(1.62rem, 1.3rem + 1.4vw, 2.5rem);
+  --text-h1: clamp(1.92rem, 1.42rem + 2.15vw, 3.25rem);
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --gutter: clamp(20px, 4.5vw, 64px);
+  --section-pad-y: clamp(76px, 9.8vw, 144px);
+  --header-height: 82px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-lift: cubic-bezier(0.18, 0.89, 0.32, 1.18);
+  --duration-fast: 0.34s;
+  --duration-base: 0.62s;
+  --duration-slow: 0.92s;
+
+  /* Elevation */
+  --shadow-soft: 0 20px 50px rgba(34, 24, 20, 0.13);
+  --shadow-lift: 0 26px 56px rgba(34, 24, 20, 0.2), 0 8px 20px rgba(194, 65, 36, 0.1);
+  --shadow-lift-dark: 0 28px 64px rgba(0, 0, 0, 0.5), 0 0 28px rgba(226, 164, 76, 0.16);
+  --shadow-lantern: 0 0 32px rgba(242, 148, 58, 0.38);
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+  }
+}

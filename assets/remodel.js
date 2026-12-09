@@ -68,6 +68,7 @@
       nail: 'HANAKAGE 花影',
       dance: 'STUDIO AOLA',
       clinic: 'AKASHI CLINIC',
+      izakaya: 'AKARI 灯り',
       portal: 'STUDIO AKASHI'
     };
     const label = marks[site] || 'STUDIO AKASHI';
@@ -534,6 +535,7 @@
       '.dept-card',
       '.director-card',
       '.tel-panel',
+      '.space-card',
       '.portal-card'
     ];
     document.querySelectorAll(cardSelectors.join(',')).forEach(function (card, idx) {

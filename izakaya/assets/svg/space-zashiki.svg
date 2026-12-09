@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="組子格子と障子、温かい行灯の光に包まれた掘りごたつ半個室のイラスト">
+  <defs>
+    <linearGradient id="roomWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2D2018"/>
+      <stop offset="100%" stop-color="#1D140F"/>
+    </linearGradient>
+    <linearGradient id="shojiBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7E4BA"/>
+      <stop offset="65%" stop-color="#E7C284"/>
+      <stop offset="100%" stop-color="#C8914B"/>
+    </linearGradient>
+    <radialGradient id="andonGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFE29E" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#E38A38" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1D140F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tatamiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9A8C64"/>
+      <stop offset="100%" stop-color="#756847"/>
+    </linearGradient>
+    <linearGradient id="horiTable" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A442A"/>
+      <stop offset="100%" stop-color="#452A18"/>
+    </linearGradient>
+    <filter id="zashikiBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#roomWall)"/>
+
+  <!-- Back glowing Shoji screen & Kumiko lattice -->
+  <rect x="110" y="95" width="980" height="450" fill="#3A2518" stroke="#6E4A30" stroke-width="6"/>
+  <rect x="128" y="113" width="944" height="414" fill="url(#shojiBack)" opacity="0.9"/>
+  <!-- Shoji lattice grid -->
+  <g stroke="#4B311F" stroke-width="4">
+    <line x1="285" y1="113" x2="285" y2="527"/>
+    <line x1="442" y1="113" x2="442" y2="527"/>
+    <line x1="600" y1="113" x2="600" y2="527"/>
+    <line x1="758" y1="113" x2="758" y2="527"/>
+    <line x1="915" y1="113" x2="915" y2="527"/>
+    <line x1="128" y1="216" x2="1072" y2="216"/>
+    <line x1="128" y1="320" x2="1072" y2="320"/>
+    <line x1="128" y1="424" x2="1072" y2="424"/>
+  </g>
+
+  <!-- Subtle silhouette of bamboo leaves outside shoji -->
+  <g fill="#6E4E2E" opacity="0.22">
+    <path d="M 180 280 Q 250 220 330 245 Q 250 265 180 280 Z"/>
+    <path d="M 240 240 Q 320 175 400 198 Q 315 224 240 240 Z"/>
+    <path d="M 860 220 Q 940 165 1030 190 Q 945 215 860 220 Z"/>
+  </g>
+
+  <!-- Warm tatami floor platform -->
+  <polygon points="0,545 1200,545 1200,900 0,900" fill="url(#tatamiGrad)"/>
+  <!-- Tatami dark indigo cloth borders (Heri) -->
+  <rect x="0" y="545" width="1200" height="22" fill="#2B323B"/>
+  <rect x="588" y="545" width="24" height="355" fill="#2B323B" opacity="0.82"/>
+
+  <!-- Recessed Horigotatsu shadow well -->
+  <rect x="260" y="690" width="680" height="175" rx="8" fill="#241912" stroke="#543824" stroke-width="4"/>
+
+  <!-- Zabuton floor cushions (left & right) -->
+  <g fill="#7A3222" stroke="#D9A35E" stroke-width="1.5">
+    <rect x="132" y="655" width="112" height="44" rx="12"/>
+    <rect x="122" y="745" width="122" height="48" rx="12"/>
+    <rect x="956" y="655" width="112" height="44" rx="12"/>
+    <rect x="956" y="745" width="122" height="48" rx="12"/>
+  </g>
+
+  <!-- Wooden low table (Horigotatsu table) -->
+  <polygon points="278,615 922,615 968,728 232,728" fill="url(#horiTable)" stroke="#9E6E42" stroke-width="2.5"/>
+  <rect x="232" y="728" width="736" height="24" fill="#321E11"/>
+  <rect x="275" y="752" width="28" height="105" fill="#2B1A0F"/>
+  <rect x="897" y="752" width="28" height="105" fill="#2B1A0F"/>
+
+  <!-- Warm tabletop setting (donabe pot, plates, ochoko cups) -->
+  <ellipse cx="600" cy="662" rx="68" ry="34" fill="#2D231E" stroke="#9C7A58" stroke-width="2"/>
+  <ellipse cx="600" cy="658" rx="52" ry="24" fill="#C98A3E"/>
+  <ellipse cx="420" cy="668" rx="34" ry="18" fill="#EFE4D2" stroke="#75614E" stroke-width="1.6"/>
+  <ellipse cx="780" cy="668" rx="34" ry="18" fill="#EFE4D2" stroke="#75614E" stroke-width="1.6"/>
+  <circle cx="485" cy="692" r="10" fill="#F5EBDA" stroke="#304866" stroke-width="1.4"/>
+  <circle cx="715" cy="692" r="10" fill="#F5EBDA" stroke="#304866" stroke-width="1.4"/>
+
+  <!-- Warm floor Andon lamp on right corner -->
+  <g transform="translate(1015, 435)">
+    <circle cx="38" cy="65" r="120" fill="url(#andonGlow)" filter="url(#zashikiBlur)"/>
+    <rect x="0" y="0" width="76" height="132" rx="4" fill="#3B2518" stroke="#8C623E" stroke-width="2"/>
+    <rect x="10" y="12" width="56" height="104" fill="#FFE6AC"/>
+    <line x1="10" y1="64" x2="66" y2="64" stroke="#5A3921" stroke-width="2"/>
+    <line x1="38" y1="12" x2="38" y2="116" stroke="#5A3921" stroke-width="2"/>
+  </g>
+
+  <!-- Vertical wooden divider slats on left & right foreground -->
+  <g fill="#261912" opacity="0.92">
+    <rect x="0" y="0" width="38" height="900"/>
+    <rect x="58" y="0" width="22" height="900"/>
+    <rect x="1162" y="0" width="38" height="900"/>
+    <rect x="1120" y="0" width="22" height="900"/>
+  </g>
+</svg>

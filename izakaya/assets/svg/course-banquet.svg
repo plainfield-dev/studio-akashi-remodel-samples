@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="季節のお造り・焼き魚・おでん・地酒が並ぶ居酒屋 灯りの宴会コースの食卓俯瞰イラスト">
+  <defs>
+    <linearGradient id="banquetWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B271B"/>
+      <stop offset="50%" stop-color="#2D1D14"/>
+      <stop offset="100%" stop-color="#20140E"/>
+    </linearGradient>
+    <radialGradient id="tableLight" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#F7C272" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#9A4D20" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#20140E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="banquetBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#banquetWood)"/>
+  <g stroke="#543826" stroke-width="1.2" opacity="0.32">
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="380" x2="1200" y2="380"/>
+    <line x1="0" y1="620" x2="1200" y2="620"/>
+  </g>
+  <rect width="1200" height="760" fill="url(#tableLight)"/>
+
+  <!-- Woven bamboo table runner across center -->
+  <rect x="0" y="290" width="1200" height="180" fill="#4E3524" opacity="0.45"/>
+  <line x1="0" y1="290" x2="1200" y2="290" stroke="#C59862" stroke-width="1.2" opacity="0.45"/>
+  <line x1="0" y1="470" x2="1200" y2="470" stroke="#C59862" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Centerpiece: Large Oden Donabe -->
+  <g transform="translate(600, 380)">
+    <circle cx="0" cy="14" r="168" fill="#0F0906" opacity="0.5" filter="url(#banquetBlur)"/>
+    <circle cx="0" cy="0" r="162" fill="#3B2D26" stroke="#8C6E54" stroke-width="4"/>
+    <circle cx="0" cy="0" r="136" fill="#C98A3A"/>
+    <!-- Daikon, egg, chikuwa, konnyaku inside -->
+    <circle cx="-46" cy="-24" r="42" fill="#ECC888" stroke="#9C6B30" stroke-width="2"/>
+    <ellipse cx="48" cy="-32" rx="34" ry="26" fill="#E6C697" stroke="#9E6E3B" stroke-width="2"/>
+    <polygon points="-24,22 24,82 -72,82" fill="#6F675E" stroke="#3F3933" stroke-width="2"/>
+    <rect x="24" y="24" width="68" height="34" rx="14" transform="rotate(-18 58 41)" fill="#DFBE8E" stroke="#8C5E2D" stroke-width="2"/>
+  </g>
+
+  <!-- Left: Seasonal Sashimi Platter -->
+  <g transform="translate(245, 365)">
+    <ellipse cx="0" cy="12" rx="142" ry="110" fill="#0F0906" opacity="0.48" filter="url(#banquetBlur)"/>
+    <ellipse cx="0" cy="0" rx="138" ry="104" fill="#252220" stroke="#75614E" stroke-width="3"/>
+    <path d="M -92 38 C -48 -42, 48 -56, 98 -22 C 62 32, -26 60, -92 38 Z" fill="#3C5A3B"/>
+    <!-- Sea bream & tuna sashimi slices -->
+    <g>
+      <ellipse cx="-42" cy="-22" rx="34" ry="16" transform="rotate(-18 -42 -22)" fill="#F2DDD4" stroke="#C98A7A" stroke-width="1.5"/>
+      <ellipse cx="-24" cy="-4" rx="34" ry="16" transform="rotate(-18 -24 -4)" fill="#F6E6DE" stroke="#C98A7A" stroke-width="1.5"/>
+      <ellipse cx="34" cy="-24" rx="32" ry="15" transform="rotate(14 34 -24)" fill="#B83B2C" stroke="#782016" stroke-width="1.5"/>
+      <ellipse cx="46" cy="2" rx="32" ry="15" transform="rotate(14 46 2)" fill="#C94636" stroke="#782016" stroke-width="1.5"/>
+    </g>
+    <!-- Wasabi mound -->
+    <circle cx="-58" cy="42" r="14" fill="#7D9E4A"/>
+  </g>
+
+  <!-- Right: Grilled Fish on Long Plate -->
+  <g transform="translate(955, 365)">
+    <rect x="-136" y="-82" width="272" height="164" rx="14" fill="#2A2421" stroke="#7A624E" stroke-width="3"/>
+    <path d="M -102 6 C -64 -44, 42 -42, 92 2 C 42 44, -64 46, -102 6 Z" fill="#C99B68" stroke="#4D301D" stroke-width="2"/>
+    <polygon points="84,2 120,-26 116,28" fill="#6E4E38"/>
+    <circle cx="-78" cy="40" r="18" fill="#466B36"/>
+    <circle cx="-78" cy="40" r="13" fill="#DDE298"/>
+  </g>
+
+  <!-- Top left & right: Kobachi appetizers -->
+  <g transform="translate(390, 145)">
+    <circle cx="0" cy="0" r="56" fill="#E8DCC8" stroke="#8C7458" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="38" fill="#5D7448" opacity="0.72"/>
+  </g>
+  <g transform="translate(815, 145)">
+    <circle cx="0" cy="0" r="56" fill="#322A25" stroke="#8C7458" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="36" fill="#D98B42" opacity="0.82"/>
+  </g>
+
+  <!-- Bottom foreground: Tokkuri & Ochoko sake cups -->
+  <g transform="translate(415, 620)">
+    <circle cx="0" cy="0" r="40" fill="#2A2420" stroke="#9C7A58" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="14" fill="#181412" stroke="#C59862" stroke-width="1.5"/>
+    <circle cx="78" cy="14" r="26" fill="#F5ECD8" stroke="#8C7A66" stroke-width="2"/>
+    <circle cx="78" cy="14" r="14" fill="none" stroke="#284262" stroke-width="2.5" opacity="0.7"/>
+  </g>
+  <g transform="translate(760, 620)">
+    <circle cx="0" cy="0" r="26" fill="#F5ECD8" stroke="#8C7A66" stroke-width="2"/>
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#284262" stroke-width="2.5" opacity="0.7"/>
+    <rect x="52" y="-24" width="52" height="52" rx="4" fill="#D9A86A" stroke="#754D22" stroke-width="2"/>
+    <rect x="60" y="-16" width="36" height="36" fill="#F6E9C8" opacity="0.7"/>
+  </g>
+
+  <rect x="24" y="24" width="1152" height="712" fill="none" stroke="#C59862" stroke-width="1" opacity="0.3"/>
+</svg>

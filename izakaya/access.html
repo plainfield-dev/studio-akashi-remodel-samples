@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アクセス・予約案内｜居酒屋 灯り（あかり）明石・見本町（架空の見本サイト）</title>
+  <meta name="description" content="明石の架空居酒屋「居酒屋 灯り（あかり）」のアクセス・予約案内ページ（Studio AKASHI 見本サイト）。アクセスマップ、店舗情報、静的デモWeb予約フォーム、よくあるご質問をご案内します。">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="izakaya">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--solid" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="居酒屋 灯り（あかり）トップページ">
+        <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text">
+          <span class="brand-name">居酒屋 灯り</span>
+          <span class="brand-sub">IZAKAYA AKARI — AKASHI</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html">トップ</a></li>
+          <li><a class="nav-link" href="./menu.html">お品書き・料金</a></li>
+          <li><a class="nav-link" href="./space.html">店内・コース</a></li>
+          <li><a class="nav-link" href="./access.html" aria-current="page">アクセス・予約</a></li>
+        </ul>
+        <a class="header-cta" href="./access.html#reserve">ご予約案内</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>お品書き・料金</span><span class="drawer-link-en">Menu</span></a></li>
+        <li><a class="drawer-link" href="./space.html"><span>店内・コース案内</span><span class="drawer-link-en">Space &amp; Course</span></a></li>
+        <li><a class="drawer-link" href="./access.html"><span>アクセス・予約案内</span><span class="drawer-link-en">Access &amp; Reserve</span></a></li>
+        <li><a class="drawer-link" href="../index.html"><span>Studio AKASHI 見本一覧</span><span class="drawer-link-en">Portfolio Hub</span></a></li>
+      </ul>
+    </nav>
+    <p class="drawer-meta">
+      兵庫県明石市見本町1-2-3 灯り横丁 1F（架空の住所です）<br>
+      TEL 078-000-1234（架空の番号です）
+    </p>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <svg class="page-hero-lantern lantern-pendulum" viewBox="0 0 120 220" width="120" height="220" aria-hidden="true">
+        <line x1="60" y1="0" x2="60" y2="54" stroke="#C99A5B" stroke-width="2"/>
+        <g class="lantern-flicker">
+          <rect x="44" y="52" width="32" height="8" rx="2" fill="#21140E" stroke="#C99A5B" stroke-width="1"/>
+          <ellipse cx="60" cy="116" rx="34" ry="54" fill="#CE4222" stroke="#F6C885" stroke-width="1.2"/>
+          <ellipse cx="60" cy="116" rx="19" ry="34" fill="#FFE6A8" opacity="0.4"/>
+          <text x="60" y="113" text-anchor="middle" fill="#24110A" font-family="serif" font-size="18" font-weight="600">案</text>
+          <text x="60" y="136" text-anchor="middle" fill="#24110A" font-family="serif" font-size="18" font-weight="600">内</text>
+          <rect x="46" y="167" width="28" height="8" rx="2" fill="#21140E" stroke="#C99A5B" stroke-width="1"/>
+          <line x1="60" y1="175" x2="60" y2="202" stroke="#D9A35E" stroke-width="1.6"/>
+        </g>
+      </svg>
+
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="./index.html">トップ</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">アクセス・予約案内</span>
+        </nav>
+        <p class="section-eyebrow">Access &amp; Reservation</p>
+        <h1 class="page-hero-title">アクセス・予約案内</h1>
+        <p class="page-hero-lead">
+          見本明石駅 南口より徒歩3分（架空）。お席のみのご予約から掘りごたつでのご宴会コースまで承ります。<br>
+          ※本ページの住所・電話番号・予約フォームはポートフォリオ用の架空情報・静的デモです。
+        </p>
+      </div>
+    </section>
+
+    <!-- Sticky Subnav -->
+    <nav class="subnav-bar" aria-label="アクセス・予約セクション移動">
+      <div class="container">
+        <ul class="subnav-list">
+          <li><a class="subnav-link" href="#map-info">アクセス・店舗情報</a></li>
+          <li><a class="subnav-link" href="#reserve">Web予約フォーム（デモ）</a></li>
+          <li><a class="subnav-link" href="#faq">よくあるご質問</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- 1. Access & Store Info -->
+    <section id="map-info" class="section section-wood">
+      <div class="container">
+        <div class="access-grid">
+          <div class="reveal-left">
+            <p class="section-eyebrow">Store Information</p>
+            <h2 class="section-title">店舗情報・行き方</h2>
+
+            <dl class="info-dl">
+              <div class="info-dl-row">
+                <dt>店名</dt>
+                <dd>居酒屋 灯り（あかり）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>住所</dt>
+                <dd>〒673-0000 兵庫県明石市見本町1-2-3 灯り横丁 1F<br>（架空の住所です）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>最寄駅</dt>
+                <dd>見本明石駅 南口 徒歩3分（架空の駅です）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>電話番号</dt>
+                <dd>078-000-1234（架空の番号です／受付 15:00 – 23:00）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>営業時間</dt>
+                <dd>17:00 – 23:30（料理L.O. 22:30／ドリンクL.O. 22:45）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>定休日</dt>
+                <dd>毎週月曜日・第3日曜日</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>席数・環境</dt>
+                <dd>全22席（杉カウンター10席／掘りごたつ半個室 4名×3室・全席禁煙）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>お支払い</dt>
+                <dd>現金・各種クレジットカード・QRコード決済対応（見本表記）</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reveal-right">
+            <div class="access-map-frame">
+              <img src="./assets/svg/access-map.svg" width="1200" height="750" decoding="async" alt="見本明石駅南口から居酒屋 灯り（兵庫県明石市見本町1-2-3・架空）までのアクセスマップ">
+            </div>
+            <p class="access-map-note">
+              <strong>【駅からのルート案内（架空）】</strong><br>
+              見本明石駅 南口を出て南へ進み、見本商店街（架空）を左折。灯り横丁（架空）の角を右折して30mほど進んだ左手、藍染の暖簾と赤い提灯が目印です。<br>
+              ※地図上の駅名・商店街・建物名はすべてポートフォリオ用の架空情報です。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Reservation Form Section -->
+    <section id="reserve" class="section section-washi">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">Web Reservation</p>
+          <h2 class="section-title">ご予約案内・Web予約フォーム</h2>
+          <p class="section-lead">
+            ご予約は翌月末分まで承っております。アレルギーや苦手な食材、貸切のご相談もお気軽にお書き添えください。<br>
+            ※本フォームはポートフォリオ用の静的デモです。入力内容が外部へ送信されることはありません。
+          </p>
+        </div>
+
+        <div class="reserve-guide-grid reveal" style="margin-top: 34px;">
+          <div class="reserve-guide-card lift-card">
+            <h3 class="reserve-guide-title">受付締切について</h3>
+            <p class="reserve-guide-text">Web予約はご来店前日21時まで受付。当日の空席確認はお電話（078-000-1234・架空）にて承ります。</p>
+          </div>
+          <div class="reserve-guide-card lift-card">
+            <h3 class="reserve-guide-title">半個室・団体利用</h3>
+            <p class="reserve-guide-text">掘りごたつ半個室は2〜4名様（3室連結で最大14名様）、貸切は16〜22名様まで対応可能です。</p>
+          </div>
+          <div class="reserve-guide-card lift-card">
+            <h3 class="reserve-guide-title">キャンセル規定</h3>
+            <p class="reserve-guide-text">仕入れの都合上、コースご予約の人数変更・キャンセルは前日21時までにご連絡をお願いいたします。</p>
+          </div>
+        </div>
+
+        <form class="reveal" data-reserve-form novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="reserve-date">ご希望日 <span class="form-req">必須</span></label>
+              <input class="form-input" type="date" id="reserve-date" name="date" required>
+              <span class="form-error" data-error-for="reserve-date" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-time">ご来店時間 <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-time" name="time" required>
+                <option value="">選択してください</option>
+                <option value="17:00">17:00</option>
+                <option value="17:30">17:30</option>
+                <option value="18:00">18:00</option>
+                <option value="18:30">18:30</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+                <option value="20:30">20:30</option>
+                <option value="21:00">21:00</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-time" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-guests">ご利用人数 <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-guests" name="guests" required>
+                <option value="">選択してください</option>
+                <option value="1名様">1名様</option>
+                <option value="2名様">2名様</option>
+                <option value="3名様">3名様</option>
+                <option value="4名様">4名様</option>
+                <option value="5〜8名様">5〜8名様</option>
+                <option value="9〜14名様（半個室連結）">9〜14名様（半個室連結）</option>
+                <option value="15名様以上（貸切相談）">15名様以上（貸切相談）</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-guests" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-seat">お席のご希望 <span class="form-opt">任意</span></label>
+              <select class="form-select" id="reserve-seat" name="seat">
+                <option value="どちらでも可">どちらでも可</option>
+                <option value="無垢杉カウンター席">無垢杉カウンター席</option>
+                <option value="掘りごたつ半個室">掘りごたつ半個室</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-seat" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-course">ご希望のプラン <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-course" name="course" required>
+                <option value="">選択してください</option>
+                <option value="お席のみのご予約（単品注文）">お席のみのご予約（単品注文）</option>
+                <option value="おでんと炭火の定番コース（見本 ¥4,800）">おでんと炭火の定番コース（見本 ¥4,800）</option>
+                <option value="明石の恵み 満喫コース（見本 ¥6,200）">明石の恵み 満喫コース（見本 ¥6,200）</option>
+                <option value="地酒飲み比べ付き ご宴会プラン（見本 ¥7,800）">地酒飲み比べ付き ご宴会プラン（見本 ¥7,800）</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-course" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-name">お名前 <span class="form-req">必須</span></label>
+              <input class="form-input" type="text" id="reserve-name" name="name" autocomplete="name" placeholder="例：明石 太郎" required>
+              <span class="form-error" data-error-for="reserve-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-tel">お電話番号 <span class="form-req">必須</span></label>
+              <input class="form-input" type="tel" id="reserve-tel" name="tel" autocomplete="tel" placeholder="例：078-000-1234（架空）" required>
+              <span class="form-error" data-error-for="reserve-tel" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-email">メールアドレス <span class="form-req">必須</span></label>
+              <input class="form-input" type="email" id="reserve-email" name="email" autocomplete="email" placeholder="例：guest@akari-izakaya-sample.example" required>
+              <span class="form-error" data-error-for="reserve-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-note">アレルギー・苦手な食材・ご要望 <span class="form-opt">任意</span></label>
+              <textarea class="form-textarea" id="reserve-note" name="note" placeholder="飲み放題オプション追加希望、アレルギー食材、領収書のご希望などをご記入ください。"></textarea>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-check-wrap" for="reserve-agree">
+                <input type="checkbox" id="reserve-agree" name="agree" required>
+                <span>本フォームが Studio AKASHI 制作の架空見本サイト用・静的デモであり、送信ボタンを押しても外部サーバーへの実送信や実際の予約登録は行われないことを確認しました。</span>
+              </label>
+              <span class="form-error" data-error-for="reserve-agree" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full" style="align-items: flex-start;">
+              <button type="submit" class="btn btn-primary">
+                <span>予約内容を確認する（デモ）</span>
+                <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Client-side Demo Confirmation Output -->
+        <div class="form-result" data-reserve-result role="status" aria-live="polite" hidden>
+          <p class="form-result-title">ご予約内容の確認（静的デモ表示）</p>
+          <p style="margin-top: 10px; font-size: var(--text-sm); color: var(--ink-on-dark-soft);">
+            以下の内容で入力を受け付けました。本サイトは架空の見本サイトのため、実際の予約登録および外部へのデータ送信は行われておりません。
+          </p>
+          <dl class="form-result-summary" data-reserve-summary></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FAQ Section -->
+    <section id="faq" class="section section-wood">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <ul class="faq-list reveal reveal-delay-1" style="margin-top: 32px;">
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-1">
+              <span>一人でもカウンター席に入りやすいでしょうか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-1" class="faq-answer" hidden>
+              はい、お仕事帰りにお一人でふらっとお立ち寄りいただくお客様も多くいらっしゃいます。おでんはお一つから、お造りや一品料理もハーフサイズへの調整が可能ですのでお気軽にお声がけください。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-2">
+              <span>店内は喫煙できますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-2" class="faq-answer" hidden>
+              お出汁や炭火の香り、地酒の風味を心地よくお愉しみいただくため、店内は電子タバコを含め全席禁煙とさせていただいております。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-3">
+              <span>コース料理は当日でも注文できますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-3" class="faq-answer" hidden>
+              鮮魚や出汁の仕込みの都合上、コース料理は原則前日21時までのご予約をお願いしております。当日のご来店では豊富なお品書きから単品注文をお愉しみいただけます。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-4">
+              <span>駐車場や駐輪場はありますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-4" class="faq-answer" hidden>
+              専用駐車場のご用意はございません。お酒を召し上がるお客様は公共交通機関をご利用くださいますようお願いいたします（見本明石駅 南口より徒歩3分・架空）。
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="40" height="40" alt="">
+            <div class="brand-text">
+              <span class="brand-name">居酒屋 灯り（あかり）</span>
+              <span class="brand-sub">IZAKAYA AKARI — AKASHI SAMPLE</span>
+            </div>
+          </div>
+          <address class="footer-address">
+            〒673-0000 兵庫県明石市見本町1-2-3 灯り横丁 1F（架空の住所です）<br>
+            TEL 078-000-1234（架空の番号です）<br>
+            Mail info@akari-izakaya-sample.example
+          </address>
+        </div>
+
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            営業時間：17:00 – 23:30<br>
+            （料理L.O. 22:30 ／ ドリンクL.O. 22:45）<br>
+            定休日：毎週月曜日・第3日曜日<br>
+            全席禁煙・お通し代 440円（見本料金）
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-nav-list">
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">お品書き・料金</a></li>
+            <li><a class="footer-nav-link" href="./space.html">店内・コース案内</a></li>
+            <li><a class="footer-nav-link" href="./access.html">アクセス・予約案内</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 IZAKAYA AKARI (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」が制作した架空の見本サイトです。記載の店名・住所・電話番号・地図・料金はすべて架空の見本情報であり、実在の店舗とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Bar -->
+  <div class="sp-floating-bar" data-floating-bar aria-label="クイック操作">
+    <a class="sp-floating-btn" href="./index.html">トップへ</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="#reserve">Web予約へ</a>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>
