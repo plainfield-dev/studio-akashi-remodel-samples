@@ -1,0 +1,33 @@
+/* tokens: 色・書体・余白・動きの設計値 */
+:root {
+  --cream: #FFFBF2;
+  --paper: #FFFFFF;
+  --sky: #DDF2F8;
+  --sky-deep: #6BB7D6;
+  --leaf: #E4F5E0;
+  --leaf-deep: #3F8A55;
+  --peach: #FFE6D0;
+  --coral: #E8805F;
+  --coral-ink: #B8452A;
+  --sun: #FFC94D;
+  --sun-soft: #FFF0BF;
+  --ink: #4A3F38;
+  --muted: #6B5E55;
+  --line: #EBDFCB;
+
+  --font-sans: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
+
+  --fs-base: 1.125rem;
+  --lh-base: 1.95;
+  --radius-s: 14px;
+  --radius-m: 24px;
+  --radius-l: 36px;
+  --shadow: 0 10px 28px rgba(120, 90, 60, 0.12);
+  --container: 1120px;
+  --gutter: clamp(18px, 5vw, 40px);
+  --header-h: 72px;
+
+  --ease: cubic-bezier(.3, .8, .3, 1);
+  --dur-reveal: .9s;
+  --dur-float: 6s;
+}

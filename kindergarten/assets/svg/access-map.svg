@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="架空の簡易地図。駅から坂道を通って園に至る道のりを示しています"><title>架空の簡易地図</title>
+<rect width="800" height="500" fill="#F3F9E8"/><path d="M0 380h800" stroke="#fff" stroke-width="34"/><path d="M180 0v500" stroke="#fff" stroke-width="30"/><path d="M180 380 360 300 560 160" stroke="#fff" stroke-width="30" fill="none" stroke-linecap="round"/>
+<rect x="580" y="250" width="160" height="120" rx="24" fill="#CFEBF5"/><text x="660" y="318" font-size="22" text-anchor="middle" fill="#4A3F38" font-family="sans-serif">海のみえる公園</text>
+<rect x="30" y="60" width="110" height="90" rx="20" fill="#E4F5E0"/>
+<rect x="40" y="410" width="110" height="60" rx="14" fill="#FFD9B8"/><text x="95" y="447" font-size="20" text-anchor="middle" fill="#4A3F38" font-family="sans-serif">見本駅</text>
+<g transform="translate(540 90)"><circle cx="30" cy="30" r="46" fill="#E8805F"/><path d="M-6 36 30 6l36 30v26H-6z" fill="#FFFBF2"/><text x="30" y="110" font-size="24" text-anchor="middle" font-weight="700" fill="#4A3F38" font-family="sans-serif">つむぎ坂どんぐり園</text></g>
+<path d="M95 440V400M95 392 180 380 360 300 540 170" stroke="#E8805F" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" fill="none"/>
+<text x="360" y="360" font-size="20" fill="#4A3F38" font-family="sans-serif">ゆるやかな坂道</text>
+</svg>

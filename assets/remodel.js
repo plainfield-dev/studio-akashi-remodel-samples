@@ -69,6 +69,7 @@
       dance: 'STUDIO AOLA',
       clinic: 'AKASHI CLINIC',
       izakaya: 'AKARI 灯り',
+      kindergarten: 'DONGURI EN',
       portal: 'STUDIO AKASHI'
     };
     const label = marks[site] || 'STUDIO AKASHI';
@@ -269,7 +270,7 @@
   }
 
   function initDockBars() {
-    document.querySelectorAll('.header-nav-list').forEach(function (list) {
+    document.querySelectorAll('.header-nav-list, .nav-list').forEach(function (list) {
       attachDockLens(list, '.nav-link');
     });
 
@@ -304,6 +305,7 @@
       '.btn-light',
       '.btn-shine',
       '.cta-band .btn',
+      'body[data-remodel-site="kindergarten"] .btn:not(.btn--sub)',
       '.sp-floating-btn--accent',
       '.portal-card-cta'
     ];
@@ -536,6 +538,7 @@
       '.director-card',
       '.tel-panel',
       '.space-card',
+      'body[data-remodel-site="kindergarten"] .card',
       '.portal-card'
     ];
     document.querySelectorAll(cardSelectors.join(',')).forEach(function (card, idx) {

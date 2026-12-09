@@ -1225,6 +1225,138 @@ body[data-remodel-site="nail"] .v-text {
 }
 
 /* ==========================================================================
+   11b. Kindergarten (Tsumugizaka Donguri-en) Scoped Harmonization
+   ========================================================================== */
+
+body[data-remodel-site="kindergarten"] {
+  --cream: var(--isaac-bg);
+  --paper: var(--isaac-surface-white);
+  --sky: var(--isaac-surface-linen);
+  --sky-deep: var(--isaac-accent);
+  --leaf: var(--isaac-surface-gesso);
+  --leaf-deep: var(--badge-sage-ink);
+  --peach: var(--isaac-surface-linen);
+  --coral: var(--isaac-accent);
+  --coral-ink: var(--isaac-accent);
+  --sun: var(--badge-warm-bg);
+  --sun-soft: var(--isaac-surface-gesso);
+  --ink: var(--isaac-ink);
+  --muted: var(--isaac-ink-muted);
+  --line: var(--isaac-border-subtle);
+  --shadow: var(--isaac-shadow-sm);
+}
+
+body[data-remodel-site="kindergarten"] .hero,
+body[data-remodel-site="kindergarten"] .page-hero {
+  background: linear-gradient(165deg, var(--isaac-bg) 0%, var(--isaac-surface-linen) 100%) !important;
+}
+
+body[data-remodel-site="kindergarten"] .hero-wave path {
+  fill: var(--isaac-bg) !important;
+}
+
+body[data-remodel-site="kindergarten"] .hero-art {
+  animation: none !important;
+  border-color: var(--isaac-surface-white) !important;
+  box-shadow: var(--isaac-shadow-md) !important;
+}
+
+body[data-remodel-site="kindergarten"] .nav-link:hover,
+body[data-remodel-site="kindergarten"] .nav-link[aria-current="page"] {
+  background: transparent !important;
+  transform: none;
+}
+
+body[data-remodel-site="kindergarten"] .menu-toggle {
+  border: 1px solid var(--isaac-border-subtle) !important;
+  background: var(--isaac-surface-white) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+}
+
+body[data-remodel-site="kindergarten"] .drawer {
+  background: rgba(249, 248, 245, 0.94) !important;
+  backdrop-filter: blur(28px) saturate(1.6) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(1.6) !important;
+  z-index: 150 !important;
+}
+
+body[data-remodel-site="kindergarten"] .drawer a {
+  background: var(--isaac-surface-white) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+  min-height: 48px !important;
+}
+
+body[data-remodel-site="kindergarten"] .btn:not(.btn--sub) {
+  background: var(--isaac-ink) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 24px -8px rgba(43, 29, 26, 0.34) !important;
+}
+
+body[data-remodel-site="kindergarten"] .btn:not(.btn--sub):hover {
+  background: #3D2B27 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 14px 30px -8px rgba(43, 29, 26, 0.42) !important;
+}
+
+body[data-remodel-site="kindergarten"] .btn--sub {
+  background: rgba(255, 255, 255, 0.78) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: var(--isaac-accent) !important;
+  border: 1.5px solid rgba(23, 90, 228, 0.28) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+}
+
+body[data-remodel-site="kindergarten"] .btn--sub:hover {
+  background: var(--isaac-accent-tint) !important;
+  border-color: var(--isaac-accent) !important;
+  color: var(--isaac-accent-hover) !important;
+}
+
+body[data-remodel-site="kindergarten"] .eyebrow {
+  background: var(--badge-warm-bg) !important;
+  color: var(--badge-warm-ink) !important;
+}
+
+body[data-remodel-site="kindergarten"] .tag {
+  background: var(--badge-sage-bg) !important;
+  color: var(--badge-sage-ink) !important;
+}
+
+body[data-remodel-site="kindergarten"] .card,
+body[data-remodel-site="kindergarten"] .timeline-item,
+body[data-remodel-site="kindergarten"] .steps li,
+body[data-remodel-site="kindergarten"] .info-list,
+body[data-remodel-site="kindergarten"] .table-wrap,
+body[data-remodel-site="kindergarten"] .form,
+body[data-remodel-site="kindergarten"] .faq details,
+body[data-remodel-site="kindergarten"] .notice {
+  background-color: var(--isaac-surface-white) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+  border-radius: 20px !important;
+}
+
+body[data-remodel-site="kindergarten"] .footer {
+  background-color: #2B1D1A !important;
+  color: #F9F8F5 !important;
+}
+
+body[data-remodel-site="kindergarten"] .footer a {
+  color: #E7DED8 !important;
+}
+
+body[data-remodel-site="kindergarten"] .footer-sample {
+  background: var(--badge-warm-bg) !important;
+  color: var(--badge-warm-ink) !important;
+}
+
+/* ==========================================================================
    12. Responsive Safety (Mobile 390px)
    ========================================================================== */
 
