@@ -1267,10 +1267,25 @@ body[data-remodel-site="kindergarten"] .nav-link[aria-current="page"] {
   transform: none;
 }
 
+@media (max-width: 959px) {
+  body[data-remodel-site="kindergarten"] .nav-list.dg-dock {
+    display: none !important;
+  }
+}
+
 body[data-remodel-site="kindergarten"] .menu-toggle {
   border: 1px solid var(--isaac-border-subtle) !important;
   background: var(--isaac-surface-white) !important;
   box-shadow: var(--isaac-shadow-sm) !important;
+  width: auto !important;
+  padding-inline: 16px !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+body[data-remodel-site="izakaya"] .hero .hero-eyebrow,
+body[data-remodel-site="izakaya"] .page-hero .section-eyebrow {
+  color: #E7DED8 !important;
 }
 
 body[data-remodel-site="kindergarten"] .drawer {
