@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">DANCE STUDIO AOLA ロゴマーク</title>
+  <defs>
+    <linearGradient id="aola-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142438"/>
+      <stop offset="1" stop-color="#1f3b58"/>
+    </linearGradient>
+    <linearGradient id="aola-arc" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#d94635"/>
+      <stop offset="1" stop-color="#f0b443"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#aola-bg)"/>
+  <path d="M26 84 C36 44, 62 24, 94 28" fill="none" stroke="#6ec4cc" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M32 90 L57 30 L84 90" fill="none" stroke="#fcfaf5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 72 C52 63, 70 61, 88 68" fill="none" stroke="url(#aola-arc)" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="88" cy="36" r="6" fill="#f0b443"/>
+</svg>

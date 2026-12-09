@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-labelledby="concept-title">
+  <title id="concept-title">明るい自然光が差し込む明石のダンススタジオと鏡・バー・スニーカーのイラスト</title>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e7"/>
+      <stop offset="1" stop-color="#ebe3d5"/>
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3f2f4"/>
+      <stop offset="0.55" stop-color="#d2e7ec"/>
+      <stop offset="1" stop-color="#bfd9e1"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8e6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#fff8e6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcb889"/>
+      <stop offset="1" stop-color="#c49a66"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#wall)"/>
+
+  <!-- Large Studio Mirror Wall -->
+  <rect x="44" y="56" width="512" height="444" rx="18" fill="url(#mirror)" stroke="#142438" stroke-width="3"/>
+  <!-- Mirror reflection stripes -->
+  <polygon points="84,56 176,56 80,500 44,500 44,230" fill="#ffffff" opacity="0.34"/>
+  <polygon points="212,56 248,56 152,500 116,500" fill="#ffffff" opacity="0.2"/>
+  <line x1="215" y1="56" x2="215" y2="500" stroke="#142438" stroke-opacity="0.16" stroke-width="2"/>
+  <line x1="385" y1="56" x2="385" y2="500" stroke="#142438" stroke-opacity="0.16" stroke-width="2"/>
+
+  <!-- Soundwave Graphic Reflected on Studio Wall -->
+  <g fill="none" stroke-linecap="round" opacity="0.72">
+    <path d="M90 240 C150 180, 210 285, 285 215 C360 145, 430 250, 515 190" stroke="#0f6f7a" stroke-width="5"/>
+    <path d="M105 275 C175 220, 240 315, 315 245 C390 175, 455 275, 515 230" stroke="#d94635" stroke-width="3.5"/>
+  </g>
+
+  <!-- Dance Barre -->
+  <rect x="64" y="370" width="472" height="14" rx="7" fill="#c79558" stroke="#142438" stroke-width="2.5"/>
+  <rect x="132" y="384" width="12" height="116" fill="#142438"/>
+  <rect x="456" y="384" width="12" height="116" fill="#142438"/>
+
+  <!-- Wooden Studio Floor -->
+  <rect x="0" y="500" width="600" height="250" fill="url(#wood)"/>
+  <g stroke="#a87c4b" stroke-width="1.5" opacity="0.45">
+    <line x1="0" y1="548" x2="600" y2="548"/>
+    <line x1="0" y1="598" x2="600" y2="598"/>
+    <line x1="0" y1="650" x2="600" y2="650"/>
+    <line x1="0" y1="702" x2="600" y2="702"/>
+    <line x1="180" y1="500" x2="120" y2="750"/>
+    <line x1="360" y1="500" x2="360" y2="750"/>
+    <line x1="510" y1="500" x2="570" y2="750"/>
+  </g>
+
+  <!-- Diagonal Sunbeam -->
+  <polygon points="0,0 320,0 600,480 600,750 180,750 0,340" fill="url(#sunbeam)"/>
+
+  <!-- Studio Speaker (Left) -->
+  <g transform="translate(82 426)">
+    <rect x="0" y="0" width="84" height="132" rx="12" fill="#142438"/>
+    <circle cx="42" cy="40" r="18" fill="#1d334d" stroke="#6ec4cc" stroke-width="3"/>
+    <circle cx="42" cy="40" r="6" fill="#f0b443"/>
+    <circle cx="42" cy="94" r="24" fill="#1d334d" stroke="#fcfaf5" stroke-opacity="0.4" stroke-width="2.5"/>
+    <circle cx="42" cy="94" r="9" fill="#d94635"/>
+  </g>
+
+  <!-- Pair of Dance Sneakers on Floor -->
+  <g transform="translate(278 584)">
+    <ellipse cx="110" cy="86" rx="112" ry="18" fill="#7c562c" opacity="0.28"/>
+    <!-- Left Shoe -->
+    <path d="M12 42 C24 14, 62 12, 84 28 L138 44 C156 50, 162 66, 152 76 L14 76 C2 70, 2 52, 12 42 Z" fill="#fcfaf5" stroke="#142438" stroke-width="3"/>
+    <path d="M12 66 L154 66 L150 78 L14 78 Z" fill="#d94635"/>
+    <path d="M52 24 L68 42 M68 28 L84 44" stroke="#0f6f7a" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Right Shoe (angled) -->
+    <g transform="translate(76 26) rotate(-8)">
+      <path d="M12 42 C24 14, 62 12, 84 28 L138 44 C156 50, 162 66, 152 76 L14 76 C2 70, 2 52, 12 42 Z" fill="#142438"/>
+      <path d="M12 66 L154 66 L150 78 L14 78 Z" fill="#f0b443"/>
+      <path d="M52 24 L68 42 M68 28 L84 44" stroke="#fcfaf5" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Floating Rhythm Notes / Motifs -->
+  <g fill="#d94635" opacity="0.88">
+    <circle cx="152" cy="148" r="10"/>
+    <circle cx="468" cy="134" r="7" fill="#f0b443"/>
+    <path d="M474 300 L480 314 L494 320 L480 326 L474 340 L468 326 L454 320 L468 314 Z" fill="#0f6f7a"/>
+  </g>
+</svg>

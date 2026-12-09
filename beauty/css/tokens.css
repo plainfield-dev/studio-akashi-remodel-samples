@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Design Tokens — HAIR & HEAD SPA 梢 (KOZUE)
+   Studio AKASHI Sample #02 (Hair Salon — Minimal Mode × Nordic Natural)
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Linen, Birch, Sand, Charcoal Slate, Forest Sage, Warm Clay */
+  --bg-linen: #f7f5f0;
+  --bg-birch: #edeae3;
+  --bg-sand: #e2ddd3;
+  --bg-slate: #222624;
+  --bg-slate-soft: #2c312e;
+  --bg-slate-deep: #181b19;
+
+  --ink-primary: #222523;
+  --ink-secondary: #454a46;
+  --ink-muted: #5d635e;
+
+  --ink-on-dark: #f4f2ec;
+  --ink-on-dark-soft: #cfd4ce;
+  --ink-on-dark-muted: #a3aba4;
+
+  --accent-sage: #3d5a4c;          /* WCAG AA compliant on Linen / Birch */
+  --accent-sage-hover: #2d4439;
+  --accent-sage-light: #a8c0b1;    /* WCAG AA compliant on Slate */
+  --accent-clay: #8a6447;          /* WCAG AA compliant on Linen */
+  --accent-clay-dark: #c9a788;     /* WCAG AA compliant on Slate */
+
+  --line-subtle: rgba(34, 37, 35, 0.13);
+  --line-strong: rgba(34, 37, 35, 0.28);
+  --line-on-dark: rgba(244, 242, 236, 0.16);
+  --line-on-dark-strong: rgba(168, 192, 177, 0.42);
+
+  /* Typography */
+  --font-serif-jp: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-serif-en: "Cormorant Garamond", "Georgia", serif;
+  --font-sans-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.14vw, 0.8125rem);
+  --text-sm: clamp(0.84rem, 0.81rem + 0.16vw, 0.92rem);
+  --text-base: clamp(0.9375rem, 0.91rem + 0.16vw, 1rem);
+  --text-lead: clamp(1rem, 0.94rem + 0.32vw, 1.18rem);
+  --text-h3: clamp(1.16rem, 1.06rem + 0.46vw, 1.44rem);
+  --text-h2: clamp(1.65rem, 1.32rem + 1.45vw, 2.5rem);
+  --text-h1: clamp(1.92rem, 1.42rem + 2.05vw, 3.2rem);
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --gutter: clamp(20px, 4.5vw, 64px);
+  --section-pad-y: clamp(78px, 10vw, 148px);
+  --header-height: 82px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.3s;
+  --duration-base: 0.62s;
+  --duration-slow: 0.92s;
+
+  /* Elevation */
+  --shadow-soft: 0 22px 56px rgba(24, 29, 26, 0.1);
+  --shadow-dark: 0 28px 72px rgba(0, 0, 0, 0.36);
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 68px;
+  }
+}

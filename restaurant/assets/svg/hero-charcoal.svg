@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="備長炭の熾火と静かな宵の余韻を表現した抽象アートワーク">
+  <defs>
+    <radialGradient id="bgGlow" cx="56%" cy="68%" r="65%">
+      <stop offset="0%" stop-color="#3A241B"/>
+      <stop offset="38%" stop-color="#211916"/>
+      <stop offset="78%" stop-color="#151412"/>
+      <stop offset="100%" stop-color="#0E0D0C"/>
+    </radialGradient>
+    <radialGradient id="emberCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A668" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#C85030" stop-opacity="0.76"/>
+      <stop offset="65%" stop-color="#6B2114" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1A1513" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberSide" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E47E4A" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#8B2D1B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#151412" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFE6D5" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#C6A97A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B6E46" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="smokeGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#D9C8B2" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#E8DFD1" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bincho1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2926"/>
+      <stop offset="55%" stop-color="#181615"/>
+      <stop offset="100%" stop-color="#0D0C0B"/>
+    </linearGradient>
+    <linearGradient id="binchoHot" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B84126" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#3A2018" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#171514"/>
+    </linearGradient>
+    <linearGradient id="horizonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7D4F" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#B89B6A" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#B89B6A" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9A7D4F" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="smokeBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft">
+        <feFuncA type="linear" slope="0.06"/>
+      </feComponentTransfer>
+      <feBlend mode="screen" in="soft" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Sumi atmosphere -->
+  <rect width="1600" height="900" fill="url(#bgGlow)"/>
+
+  <!-- Subtle architectural vertical lattice shadows on left -->
+  <g opacity="0.14" stroke="#9A7D4F" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="900"/>
+    <line x1="260" y1="0" x2="260" y2="900"/>
+    <line x1="1380" y1="0" x2="1380" y2="900"/>
+  </g>
+
+  <!-- Distant dusk moon / Enso resonance -->
+  <circle cx="1140" cy="240" r="118" fill="url(#moonGrad)" opacity="0.22" filter="url(#softBlur)"/>
+  <circle cx="1140" cy="240" r="88" fill="none" stroke="#C5A978" stroke-width="0.9" opacity="0.32"/>
+  <path d="M 1140 132 A 108 108 0 0 1 1244 268" fill="none" stroke="#C5A978" stroke-width="0.7" opacity="0.28"/>
+
+  <!-- Calm sea horizon (Yoinagi) -->
+  <line x1="180" y1="530" x2="1420" y2="530" stroke="url(#horizonLine)" stroke-width="1"/>
+  <path d="M 240 558 Q 520 546 800 558 T 1360 558" fill="none" stroke="#9A7D4F" stroke-width="0.8" opacity="0.2"/>
+  <path d="M 360 582 Q 620 572 880 582 T 1320 582" fill="none" stroke="#9A7D4F" stroke-width="0.7" opacity="0.15"/>
+
+  <!-- Warm glowing charcoal hearth bed -->
+  <ellipse cx="860" cy="705" rx="460" ry="185" fill="url(#emberCore)" filter="url(#softBlur)"/>
+  <ellipse cx="640" cy="740" rx="280" ry="120" fill="url(#emberSide)" filter="url(#softBlur)"/>
+  <ellipse cx="1090" cy="735" rx="240" ry="105" fill="url(#emberSide)" filter="url(#softBlur)"/>
+
+  <!-- Stylized rising aromatic charcoal smoke ribbons -->
+  <g filter="url(#smokeBlur)">
+    <path d="M 760 660 C 710 540, 820 440, 755 310 C 700 200, 785 120, 740 20" fill="none" stroke="url(#smokeGrad)" stroke-width="46" stroke-linecap="round"/>
+    <path d="M 885 650 C 950 530, 845 410, 920 280 C 975 185, 895 100, 945 10" fill="none" stroke="url(#smokeGrad)" stroke-width="58" stroke-linecap="round"/>
+    <path d="M 995 675 C 1040 570, 965 470, 1025 360 C 1070 275, 1015 190, 1060 95" fill="none" stroke="url(#smokeGrad)" stroke-width="34" stroke-linecap="round"/>
+  </g>
+  <!-- Crisp delicate smoke wisps -->
+  <g fill="none" stroke="#E5D7C1" stroke-linecap="round" opacity="0.18">
+    <path d="M 780 650 C 745 550, 815 470, 778 365 C 748 280, 800 215, 775 140" stroke-width="1.2"/>
+    <path d="M 895 640 C 930 535, 868 430, 912 318 C 942 242, 898 178, 926 115" stroke-width="1.1"/>
+  </g>
+
+  <!-- Bincho-tan sculpted charcoal pieces -->
+  <g>
+    <!-- Back charcoal logs -->
+    <polygon points="560,720 820,665 836,704 574,756" fill="url(#bincho1)" stroke="#3B2B22" stroke-width="0.8"/>
+    <polygon points="845,672 1145,718 1132,758 832,712" fill="url(#bincho1)" stroke="#3B2B22" stroke-width="0.8"/>
+    <!-- Glowing underside inner log -->
+    <polygon points="695,695 990,680 1002,724 708,742" fill="url(#binchoHot)"/>
+    <!-- Front angled charcoal logs with crisp ash edges -->
+    <polygon points="480,775 760,722 778,768 498,818" fill="url(#bincho1)"/>
+    <line x1="490" y1="774" x2="758" y2="724" stroke="#A68B5B" stroke-width="0.9" opacity="0.28"/>
+    <polygon points="755,748 1060,730 1075,782 770,798" fill="url(#binchoHot)"/>
+    <line x1="762" y1="750" x2="1058" y2="732" stroke="#E38A58" stroke-width="1.2" opacity="0.52"/>
+    <polygon points="980,765 1235,738 1248,780 995,808" fill="url(#bincho1)"/>
+  </g>
+
+  <!-- Fine grilling skewers / iron grate lines -->
+  <g stroke="#B89B6A" stroke-opacity="0.22" stroke-width="1.1">
+    <line x1="460" y1="646" x2="1240" y2="646"/>
+    <line x1="490" y1="660" x2="1210" y2="660" stroke-opacity="0.14"/>
+  </g>
+
+  <!-- Floating warm embers / sparks -->
+  <g>
+    <circle cx="742" cy="596" r="2.2" fill="#F6B97D" opacity="0.85"/>
+    <circle cx="826" cy="548" r="1.8" fill="#E87D4B" opacity="0.78"/>
+    <circle cx="914" cy="582" r="2.6" fill="#F5A663" opacity="0.82"/>
+    <circle cx="968" cy="512" r="1.5" fill="#F2C18D" opacity="0.65"/>
+    <circle cx="868" cy="462" r="1.4" fill="#E47A48" opacity="0.58"/>
+    <circle cx="792" cy="426" r="1.2" fill="#F5BA80" opacity="0.5"/>
+    <circle cx="1032" cy="605" r="2" fill="#D95E38" opacity="0.72"/>
+    <circle cx="678" cy="622" r="1.7" fill="#E9864E" opacity="0.68"/>
+  </g>
+
+  <!-- Subtle dark vignette on left for high contrast typography -->
+  <rect width="1600" height="900" fill="url(#bgGlow)" opacity="0.22"/>
+  <rect width="1600" height="900" fill="#11100F" opacity="0.01" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="白樺公園駅西口からHAIR &amp; HEAD SPA 梢（KOZUE）までのオリジナルアクセスマップ（徒歩3分）">
+  <defs>
+    <linearGradient id="mapLinen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F5F0"/>
+      <stop offset="100%" stop-color="#ECE8DF"/>
+    </linearGradient>
+    <linearGradient id="parkSage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCE5DE"/>
+      <stop offset="100%" stop-color="#CBD8CE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Map paper base -->
+  <rect width="1200" height="750" fill="url(#mapLinen)"/>
+
+  <!-- City blocks -->
+  <g fill="#E5E0D6" stroke="#D5CEC0" stroke-width="1">
+    <rect x="78" y="100" width="235" height="185" rx="3"/>
+    <rect x="378" y="100" width="235" height="185" rx="3"/>
+    <rect x="678" y="100" width="235" height="185" rx="3"/>
+    <rect x="978" y="100" width="150" height="185" rx="3"/>
+
+    <rect x="78" y="360" width="235" height="215" rx="3"/>
+    <rect x="378" y="360" width="235" height="215" rx="3"/>
+    <rect x="678" y="360" width="235" height="215" rx="3"/>
+    <rect x="978" y="360" width="150" height="215" rx="3"/>
+  </g>
+
+  <!-- Fictional Shirakaba Park (top-right green space) -->
+  <rect x="678" y="100" width="235" height="185" rx="4" fill="url(#parkSage)" stroke="#AEC2B4" stroke-width="1.2"/>
+  <g fill="#5C7D6B" opacity="0.42">
+    <circle cx="734" cy="156" r="18"/>
+    <circle cx="772" cy="146" r="14"/>
+    <circle cx="852" cy="224" r="22"/>
+    <circle cx="816" cy="236" r="15"/>
+  </g>
+
+  <!-- Main horizontal avenue (Shirakaba Dori) -->
+  <rect x="0" y="294" width="1200" height="58" fill="#FAF9F5"/>
+  <line x1="0" y1="294" x2="1200" y2="294" stroke="#C7BEB0" stroke-width="1.5"/>
+  <line x1="0" y1="352" x2="1200" y2="352" stroke="#C7BEB0" stroke-width="1.5"/>
+  <line x1="0" y1="323" x2="1200" y2="323" stroke="#D8D0C3" stroke-width="1" stroke-dasharray="10 10"/>
+
+  <!-- Tree-lined promenade dots along Shirakaba Dori -->
+  <g fill="#6B8C79" opacity="0.65">
+    <circle cx="150" cy="285" r="5"/>
+    <circle cx="240" cy="285" r="5"/>
+    <circle cx="440" cy="285" r="5"/>
+    <circle cx="530" cy="285" r="5"/>
+    <circle cx="740" cy="285" r="5"/>
+    <circle cx="830" cy="285" r="5"/>
+  </g>
+
+  <!-- Vertical streets -->
+  <rect x="322" y="0" width="48" height="750" fill="#FAF9F5"/>
+  <rect x="622" y="0" width="48" height="750" fill="#FAF9F5"/>
+  <rect x="922" y="0" width="48" height="750" fill="#FAF9F5"/>
+  <g stroke="#C7BEB0" stroke-width="1.2">
+    <line x1="322" y1="0" x2="322" y2="750"/>
+    <line x1="370" y1="0" x2="370" y2="750"/>
+    <line x1="622" y1="0" x2="622" y2="750"/>
+    <line x1="670" y1="0" x2="670" y2="750"/>
+    <line x1="922" y1="0" x2="922" y2="750"/>
+    <line x1="970" y1="0" x2="970" y2="750"/>
+  </g>
+
+  <!-- Railway line & Fictional Station (Shirakaba-Koen Station) -->
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#3D4440" stroke-width="3.5"/>
+  <line x1="0" y1="52" x2="1200" y2="52" stroke="#F7F5F0" stroke-width="2" stroke-dasharray="14 14"/>
+  <rect x="242" y="32" width="194" height="40" rx="3" fill="#222624"/>
+  <text x="339" y="58" text-anchor="middle" fill="#F4F2EC" font-family="serif" font-size="16" letter-spacing="2">白樺公園駅</text>
+  <!-- West exit badge -->
+  <rect x="315" y="80" width="62" height="22" rx="2" fill="#F7F5F0" stroke="#5D635E" stroke-width="1"/>
+  <text x="346" y="96" text-anchor="middle" fill="#222523" font-family="sans-serif" font-size="11.5" letter-spacing="1">西口</text>
+
+  <!-- Walking Route (3 min) -->
+  <path d="M 346 102 L 346 323 L 646 323 L 646 446 L 732 446" fill="none" stroke="#3D5A4C" stroke-width="3.4" stroke-dasharray="7 7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="346" cy="102" r="5.5" fill="#222624" stroke="#F7F5F0" stroke-width="2"/>
+
+  <!-- Destination Pin: HAIR & HEAD SPA 梢 (KOZUE) -->
+  <g transform="translate(752, 446)">
+    <circle cx="0" cy="0" r="34" fill="#3D5A4C" opacity="0.16"/>
+    <circle cx="0" cy="0" r="20" fill="#3D5A4C" opacity="0.26"/>
+    <circle cx="0" cy="0" r="10" fill="#3D5A4C" stroke="#F7F5F0" stroke-width="2.5"/>
+    <rect x="22" y="-38" width="240" height="72" rx="3" fill="#222624" stroke="#A8C0B1" stroke-width="1.2"/>
+    <text x="38" y="-10" fill="#F4F2EC" font-family="serif" font-size="16" letter-spacing="2">HAIR &amp; HEAD SPA 梢</text>
+    <text x="38" y="16" fill="#A8C0B1" font-family="sans-serif" font-size="11.5" letter-spacing="1">白樺台 3-8-12 ノーブルコート 2F</text>
+  </g>
+
+  <!-- Landmarks & Street Labels -->
+  <text x="795" y="196" text-anchor="middle" fill="#3D5A4C" font-family="serif" font-size="15" letter-spacing="2">白樺中央公園</text>
+  <text x="496" y="328" text-anchor="middle" fill="#5D635E" font-family="sans-serif" font-size="12.5" letter-spacing="3">白樺並木通り</text>
+  <text x="495" y="468" text-anchor="middle" fill="#6F746F" font-family="sans-serif" font-size="12" letter-spacing="1.5">北欧ベーカリー（架空）</text>
+  <text x="195" y="196" text-anchor="middle" fill="#6F746F" font-family="sans-serif" font-size="12" letter-spacing="1.5">緑ヶ丘図書館（架空）</text>
+
+  <!-- Walking time legend badge -->
+  <g transform="translate(78, 636)">
+    <rect x="0" y="0" width="290" height="58" rx="3" fill="#FAF9F5" stroke="#C7BEB0" stroke-width="1"/>
+    <line x1="20" y1="29" x2="66" y2="29" stroke="#3D5A4C" stroke-width="3" stroke-dasharray="6 6"/>
+    <text x="82" y="25" fill="#222523" font-family="serif" font-size="13.5" letter-spacing="1.5">白樺公園駅 西口より徒歩3分</text>
+    <text x="82" y="44" fill="#5D635E" font-family="sans-serif" font-size="10.5">※ポートフォリオ用の架空マップです</text>
+  </g>
+
+  <!-- Minimal North compass -->
+  <g transform="translate(1105, 650)" stroke="#5D635E" fill="none">
+    <circle cx="0" cy="0" r="24" stroke-width="1" opacity="0.6"/>
+    <path d="M 0 -16 L 5 6 L 0 2 L -5 6 Z" fill="#3D5A4C" stroke="none"/>
+    <text x="0" y="-29" text-anchor="middle" fill="#5D635E" stroke="none" font-family="serif" font-size="11" letter-spacing="2">N</text>
+  </g>
+</svg>

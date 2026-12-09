@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="丸みシルエットのシースルーショートボブを描いたモードアート">
+  <defs>
+    <linearGradient id="bg05" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F2EB"/>
+      <stop offset="100%" stop-color="#E5E1D6"/>
+    </linearGradient>
+    <linearGradient id="hair05" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#4A3F38"/>
+      <stop offset="55%" stop-color="#2B2521"/>
+      <stop offset="100%" stop-color="#584B42"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#bg05)"/>
+  <circle cx="430" cy="450" r="275" fill="#DCE5DE" opacity="0.48"/>
+  <rect x="64" y="64" width="772" height="997" fill="none" stroke="#3D5A4C" stroke-width="0.8" opacity="0.26"/>
+
+  <!-- Profile facing right — showcases rounded occipital silhouette -->
+  <path d="M 412 612 C 402 680, 412 738, 434 786 C 488 818, 566 856, 610 946 L 244 946 C 276 858, 336 814, 384 782 C 392 736, 382 688, 368 650" fill="#F8F4EC" stroke="#222523" stroke-width="1.5"/>
+  <path d="M 294 946 C 350 864, 424 844, 472 862 C 520 848, 566 876, 594 946" fill="#C9A788" opacity="0.42"/>
+
+  <!-- Right-facing serene profile -->
+  <path d="M 526 438 C 542 478, 554 504, 568 524 C 554 532, 548 540, 552 552 C 558 562, 552 570, 544 574 C 548 592, 540 612, 516 620 C 492 628, 464 620, 444 602" fill="#F8F4EC" stroke="#222523" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 518 494 Q 504 502 492 496" fill="none" stroke="#222523" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Soft Rounded Short Bob with tucked nape -->
+  <path d="M 534 440 C 548 394, 538 320, 488 272 C 424 212, 314 224, 260 304 C 212 374, 214 486, 266 570 C 304 630, 352 664, 396 680 C 402 642, 412 608, 424 584 C 452 590, 474 582, 492 560 C 474 522, 480 486, 498 468 C 510 470, 522 458, 534 440 Z" fill="url(#hair05)"/>
+
+  <!-- Rounded crown & tucked nape light lines -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 468 290 C 384 268, 294 318, 266 418 C 248 486, 276 558, 344 612" stroke="#DFC4A6" stroke-width="1.6" opacity="0.6"/>
+    <path d="M 490 338 C 410 318, 326 368, 306 456 C 292 522, 322 578, 382 628" stroke="#FAF7F1" stroke-width="1.1" opacity="0.38"/>
+    <path d="M 410 434 C 392 498, 404 552, 446 574" stroke="#A8C0B1" stroke-width="1.2" opacity="0.46"/>
+  </g>
+
+  <text x="110" y="120" fill="#3D5A4C" font-family="serif" font-size="18" letter-spacing="5">STYLE 05 — SHORT BOB</text>
+  <text x="790" y="1010" text-anchor="end" fill="#5D635E" font-family="serif" font-size="16" letter-spacing="3.5">ROUNDED SHEER SHORT BOB</text>
+</svg>

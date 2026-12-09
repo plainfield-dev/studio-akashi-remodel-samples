@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-labelledby="c-kpk">
+  <title id="c-kpk">キッズK-POPクラスのステップイラスト</title>
+  <rect width="500" height="360" fill="#1c2f47"/>
+  <polygon points="0,0 240,0 130,360 0,360" fill="#d94635" opacity="0.22"/>
+  <polygon points="310,0 500,0 500,260 220,360" fill="#f0b443" opacity="0.16"/>
+  <path d="M28 292 Q160 244 256 290 T476 266" fill="none" stroke="#6ec4cc" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(250 182)">
+    <ellipse cx="0" cy="128" rx="74" ry="12" fill="#0c1724" opacity="0.5"/>
+    <circle cx="0" cy="-86" r="24" fill="#f5c7a8"/>
+    <path d="M-24 -94 C-18 -118, 22 -118, 26 -90 Z" fill="#142438"/>
+    <path d="M-28 -56 L28 -56 L34 36 L-30 36 Z" fill="#f0b443"/>
+    <path d="M-26 -50 L-84 -92 L-72 -110 L-16 -68 Z" fill="#fcfaf5"/>
+    <path d="M26 -50 L92 -24 L84 -6 L20 -30 Z" fill="#fcfaf5"/>
+    <path d="M-26 36 L-56 120 L-28 126 L-2 48 Z" fill="#fcfaf5"/>
+    <path d="M8 36 L58 118 L30 126 L-2 48 Z" fill="#fcfaf5"/>
+    <rect x="-62" y="118" width="36" height="11" rx="5" fill="#d94635"/>
+    <rect x="28" y="118" width="36" height="11" rx="5" fill="#6ec4cc"/>
+  </g>
+</svg>

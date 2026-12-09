@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" aria-hidden="true">
+  <defs>
+    <linearGradient id="da-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0b443"/>
+      <stop offset="1" stop-color="#d94635"/>
+    </linearGradient>
+  </defs>
+  <!-- Dancer silhouette A: jump with arms in a V and legs split -->
+  <g fill="none" stroke="url(#da-g)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="46" r="19" fill="url(#da-g)" stroke="none"/>
+    <path d="M100 76V158" stroke-width="26"/>
+    <path d="M100 88L58 36M100 88L146 40" stroke-width="13"/>
+    <path d="M100 158L56 214L72 270M100 158L150 200L176 254" stroke-width="15"/>
+  </g>
+</svg>

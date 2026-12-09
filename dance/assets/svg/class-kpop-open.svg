@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-labelledby="c-kpo">
+  <title id="c-kpo">ジュニア＆一般K-POPカバークラスのステージポーズイラスト</title>
+  <rect width="500" height="360" fill="#142438"/>
+  <circle cx="250" cy="176" r="142" fill="none" stroke="#d94635" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="176" r="108" fill="none" stroke="#f0b443" stroke-width="1.5" stroke-dasharray="10 8" opacity="0.65"/>
+  <g transform="translate(250 184)">
+    <ellipse cx="0" cy="128" rx="82" ry="12" fill="#09121d" opacity="0.55"/>
+    <circle cx="8" cy="-94" r="24" fill="#f5c7a8"/>
+    <path d="M-18 -102 C-14 -126, 30 -126, 34 -96 Z" fill="#0c1724"/>
+    <path d="M-26 -64 L32 -60 L24 34 L-32 34 Z" fill="#d94635"/>
+    <path d="M-24 -58 L-96 -28 L-86 -10 L-16 -38 Z" fill="#fcfaf5"/>
+    <path d="M28 -54 L90 -106 L104 -90 L38 -32 Z" fill="#fcfaf5"/>
+    <path d="M-28 34 L-70 124 L-40 128 L-4 48 Z" fill="#0c1724"/>
+    <path d="M4 34 L58 122 L28 128 L-6 48 Z" fill="#fcfaf5"/>
+    <rect x="-74" y="120" width="38" height="10" rx="5" fill="#f0b443"/>
+    <rect x="26" y="120" width="38" height="10" rx="5" fill="#d94635"/>
+  </g>
+</svg>

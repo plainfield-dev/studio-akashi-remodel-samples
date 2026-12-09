@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="inst-ren">
+  <title id="inst-ren">キッズ＆リズム講師 早乙女蓮（架空）のイラストポートレート</title>
+  <rect width="400" height="400" fill="#1d334d"/>
+  <circle cx="104" cy="104" r="96" fill="#f0b443" opacity="0.25"/>
+  <circle cx="322" cy="316" r="90" fill="#6ec4cc" opacity="0.22"/>
+  <!-- Varsity Sweatshirt -->
+  <path d="M84 400 C98 312, 146 284, 200 284 C254 284, 302 312, 316 400 Z" fill="#f0b443"/>
+  <path d="M156 286 C176 312, 224 312, 244 286" fill="none" stroke="#142438" stroke-width="10" stroke-linecap="round"/>
+  <!-- Neck & Head -->
+  <rect x="178" y="232" width="44" height="60" rx="18" fill="#f0c19e"/>
+  <ellipse cx="200" cy="182" rx="64" ry="72" fill="#f0c19e"/>
+  <!-- Short Dynamic Hair & Cap -->
+  <path d="M134 176 C130 118, 266 116, 266 174 C236 144, 166 144, 134 176 Z" fill="#142438"/>
+  <path d="M142 134 C160 100, 244 100, 260 136 L286 144 L254 152 L140 146 Z" fill="#0f6f7a"/>
+  <!-- Friendly Big Smile -->
+  <g stroke="#142438" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <path d="M166 184 Q176 174 186 184"/>
+    <path d="M214 184 Q224 174 234 184"/>
+    <path d="M180 214 Q200 234 220 214 Z" fill="#fcfaf5" stroke="#142438" stroke-width="3"/>
+  </g>
+</svg>

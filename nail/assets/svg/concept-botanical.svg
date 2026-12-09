@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="botanical-title">
+  <title id="botanical-title">淡い光の背景に、繊細な枝と白い花を描いたボタニカルのイラスト</title>
+  <defs>
+    <linearGradient id="cb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf5f0"/>
+      <stop offset="55%" stop-color="#f1e4de"/>
+      <stop offset="100%" stop-color="#e7d4cf"/>
+    </linearGradient>
+    <radialGradient id="cb-light" cx="0.68" cy="0.28" r="0.58">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cb-petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f5e6e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#cb-bg)"/>
+  <rect width="600" height="760" fill="url(#cb-light)"/>
+  <!-- Minimal architectural frame -->
+  <path d="M56 680 L56 260 A244 244 0 0 1 544 260 L544 680 Z" fill="none" stroke="#b59469" stroke-width="1" opacity="0.45"/>
+  <circle cx="395" cy="240" r="138" fill="#ffffff" opacity="0.34"/>
+  <!-- Soft botanical shadow -->
+  <path d="M138 712 C205 530 296 392 436 172" fill="none" stroke="#8a726d" stroke-width="2" stroke-linecap="round" opacity="0.16" transform="translate(14 10)"/>
+  <!-- Main delicate stem -->
+  <path d="M138 712 C205 530 296 392 436 172" fill="none" stroke="#7d8f7d" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+  <path d="M236 520 C210 475 182 448 148 430" fill="none" stroke="#7d8f7d" stroke-width="1.3" stroke-linecap="round" opacity="0.72"/>
+  <path d="M312 396 C355 372 398 360 446 364" fill="none" stroke="#7d8f7d" stroke-width="1.3" stroke-linecap="round" opacity="0.72"/>
+  <!-- Leaves -->
+  <g fill="#8da08d" opacity="0.48">
+    <path d="M214 554 C178 532 162 496 176 474 C204 490 220 522 214 554 Z"/>
+    <path d="M280 448 C312 418 350 406 372 422 C352 448 314 460 280 448 Z"/>
+    <path d="M348 334 C324 300 322 264 342 248 C362 272 364 306 348 334 Z"/>
+    <path d="M392 262 C424 246 456 248 470 266 C446 284 414 282 392 262 Z"/>
+  </g>
+  <!-- Refined translucent blooms -->
+  <g transform="translate(432 178)">
+    <ellipse cx="0" cy="-46" rx="22" ry="46" fill="url(#cb-petal)" opacity="0.92" transform="rotate(0)"/>
+    <ellipse cx="0" cy="-46" rx="22" ry="46" fill="url(#cb-petal)" opacity="0.92" transform="rotate(72)"/>
+    <ellipse cx="0" cy="-46" rx="22" ry="46" fill="url(#cb-petal)" opacity="0.92" transform="rotate(144)"/>
+    <ellipse cx="0" cy="-46" rx="22" ry="46" fill="url(#cb-petal)" opacity="0.92" transform="rotate(216)"/>
+    <ellipse cx="0" cy="-46" rx="22" ry="46" fill="url(#cb-petal)" opacity="0.92" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="13" fill="#d4ad73"/>
+    <circle cx="0" cy="0" r="6" fill="#fff7ee" opacity="0.65"/>
+  </g>
+  <g transform="translate(152 432) scale(0.68)">
+    <ellipse cx="0" cy="-42" rx="20" ry="42" fill="url(#cb-petal)" opacity="0.88" transform="rotate(18)"/>
+    <ellipse cx="0" cy="-42" rx="20" ry="42" fill="url(#cb-petal)" opacity="0.88" transform="rotate(90)"/>
+    <ellipse cx="0" cy="-42" rx="20" ry="42" fill="url(#cb-petal)" opacity="0.88" transform="rotate(162)"/>
+    <ellipse cx="0" cy="-42" rx="20" ry="42" fill="url(#cb-petal)" opacity="0.88" transform="rotate(234)"/>
+    <ellipse cx="0" cy="-42" rx="20" ry="42" fill="url(#cb-petal)" opacity="0.88" transform="rotate(306)"/>
+    <circle cx="0" cy="0" r="11" fill="#d4ad73"/>
+  </g>
+  <line x1="92" y1="680" x2="508" y2="680" stroke="#b59469" stroke-width="0.8" opacity="0.5"/>
+</svg>

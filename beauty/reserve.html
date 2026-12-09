@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約・お問い合わせ｜HAIR &amp; HEAD SPA 梢（KOZUE）</title>
+  <meta name="description" content="HAIR &amp; HEAD SPA 梢のWeb予約・お問い合わせページ。スタイリスト指名・メニュー選択・よくあるご質問をご案内します（Studio AKASHI 見本サイト・静的デモフォーム）。">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="beauty">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--solid" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="HAIR &amp; HEAD SPA 梢 トップページ">
+        <svg class="brand-mark" viewBox="0 0 120 120" width="34" height="34" aria-hidden="true">
+          <path d="M 24 98 L 24 54 A 36 36 0 0 1 96 54 L 96 98" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <line x1="18" y1="98" x2="102" y2="98" stroke="#8A6447" stroke-width="1.3" stroke-linecap="round"/>
+          <path d="M 52 96 C 54 74, 58 52, 68 30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 56 72 C 42 66, 38 54, 48 48 C 54 54, 56 64, 56 72 Z" fill="#3D5A4C"/>
+          <path d="M 61 55 C 74 49, 80 39, 73 33 C 66 37, 62 47, 61 55 Z" fill="#3D5A4C" opacity="0.88"/>
+          <circle cx="43" cy="34" r="5.5" fill="#8A6447"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">梢</span>
+          <span class="brand-sub">KOZUE</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html#concept">コンセプト</a></li>
+          <li><a class="nav-link" href="./index.html#styles">スタイル</a></li>
+          <li><a class="nav-link" href="./menu.html">料金・スタイル</a></li>
+          <li><a class="nav-link" href="./index.html#stylists">スタイリスト</a></li>
+          <li><a class="nav-link" href="./index.html#access">アクセス</a></li>
+        </ul>
+        <a class="header-cta" href="./reserve.html" aria-current="page">Web予約</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="./index.html#concept"><span>コンセプト</span><span class="drawer-link-en">Philosophy</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>料金・スタイル</span><span class="drawer-link-en">Menu &amp; Style</span></a></li>
+        <li><a class="drawer-link" href="./index.html#stylists"><span>スタイリスト</span><span class="drawer-link-en">Stylists</span></a></li>
+        <li><a class="drawer-link" href="./index.html#access"><span>アクセス</span><span class="drawer-link-en">Access</span></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="./index.html">トップ</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">ご予約・お問い合わせ</span>
+        </nav>
+        <p class="section-eyebrow">Reservation &amp; Contact</p>
+        <h1 class="page-hero-title">ご予約・お問い合わせ</h1>
+        <p class="page-hero-lead">
+          ご希望の日時・メニュー・担当スタイリストをお選びください。髪質のお悩みやイメージのご相談も歓迎しております。<br>
+          ※本フォームはポートフォリオ用の静的デモです。入力内容が外部へ送信されることはありません。
+        </p>
+      </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="section section-linen">
+      <div class="container-narrow">
+        <div class="reserve-guide-grid reveal">
+          <div>
+            <h2 class="reserve-guide-title">Web予約の受付</h2>
+            <p class="reserve-guide-text">ご来店前日20時まで受付。当日の空き確認はお電話（000-000-0000）にて承ります。</p>
+          </div>
+          <div>
+            <h2 class="reserve-guide-title">スタイリスト指名</h2>
+            <p class="reserve-guide-text">指名料は ¥550〜¥1,100。指名なし（フリー）の場合は無料で最適な担当をご案内します。</p>
+          </div>
+          <div>
+            <h2 class="reserve-guide-title">キャンセル・変更</h2>
+            <p class="reserve-guide-text">半個室枠確保のため、キャンセルや日時変更は前日20時までにご連絡をお願いいたします。</p>
+          </div>
+        </div>
+
+        <p class="form-prefill-banner" data-prefill-banner role="status" aria-live="polite" hidden></p>
+
+        <form class="reveal" data-reserve-form novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="form-label" for="reserve-date">ご希望日 <span class="form-req">必須</span></label>
+              <input class="form-input" type="date" id="reserve-date" name="date" required>
+              <span class="form-error" data-error-for="reserve-date" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-time">ご来店時間 <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-time" name="time" required>
+                <option value="">選択してください</option>
+                <optgroup label="午前枠">
+                  <option value="10:00">10:00</option>
+                  <option value="10:30">10:30</option>
+                  <option value="11:00">11:00</option>
+                  <option value="11:30">11:30</option>
+                </optgroup>
+                <optgroup label="午後枠">
+                  <option value="13:00">13:00</option>
+                  <option value="13:30">13:30</option>
+                  <option value="14:00">14:00</option>
+                  <option value="14:30">14:30</option>
+                  <option value="15:00">15:00</option>
+                  <option value="15:30">15:30</option>
+                </optgroup>
+                <optgroup label="夕方枠">
+                  <option value="16:30">16:30</option>
+                  <option value="17:00">17:00</option>
+                  <option value="17:30">17:30</option>
+                  <option value="18:00">18:00</option>
+                  <option value="18:30">18:30（平日カットのみ）</option>
+                </optgroup>
+              </select>
+              <span class="form-error" data-error-for="reserve-time" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-menu">ご希望メニュー <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-menu" name="menu" required>
+                <option value="">選択してください</option>
+                <option value="set-color">初回おすすめ：骨格カット＋透明感カラー＋ボタニカルTr（¥14,800 / 約120分）</option>
+                <option value="set-spa">季節のケア：カット＋アロマヘッドスパ45分＋集中ケア（¥12,600 / 約105分）</option>
+                <option value="cut">骨格補正ドライカット（¥6,800 / 約60分）</option>
+                <option value="cut-color">カット＋ボタニカル透明感カラー（¥13,800 / 約120分）</option>
+                <option value="cut-perm">カット＋低温ニュアンスパーマ（¥14,800 / 約135分）</option>
+                <option value="spa-only">アロマヘッドスパ＋髪質改善トリートメント（¥9,200 / 約75分）</option>
+                <option value="consult">当日カウンセリングで相談して決めたい</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-menu" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-stylist">スタイリスト指名 <span class="form-opt">任意</span></label>
+              <select class="form-select" id="reserve-stylist" name="stylist">
+                <option value="free">指名なし（フリー / 指名料無料）</option>
+                <option value="aoi">蒼井 律（Director / 指名料 ¥1,100）</option>
+                <option value="morishita">森下 栞（Creative Stylist / 指名料 ¥550）</option>
+                <option value="takase">高瀬 悠（Head Spa Specialist / 指名料 ¥550）</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-stylist" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-visit">ご来店回数 <span class="form-req">必須</span></label>
+              <select class="form-select" id="reserve-visit" name="visit" required>
+                <option value="">選択してください</option>
+                <option value="初めてのご来店">初めてのご来店</option>
+                <option value="2回目以降のご来店">2回目以降のご来店</option>
+              </select>
+              <span class="form-error" data-error-for="reserve-visit" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-name">お名前 <span class="form-req">必須</span></label>
+              <input class="form-input" type="text" id="reserve-name" name="name" autocomplete="name" placeholder="例：白樺 花子" required>
+              <span class="form-error" data-error-for="reserve-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="reserve-tel">お電話番号 <span class="form-req">必須</span></label>
+              <input class="form-input" type="tel" id="reserve-tel" name="tel" autocomplete="tel" placeholder="例：000-000-0000" required>
+              <span class="form-error" data-error-for="reserve-tel" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-email">メールアドレス <span class="form-req">必須</span></label>
+              <input class="form-input" type="email" id="reserve-email" name="email" autocomplete="email" placeholder="例：guest@kozue-hair-sample.example" required>
+              <span class="form-error" data-error-for="reserve-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-label" for="reserve-note">髪のお悩み・ご要望・お問い合わせ <span class="form-opt">任意</span></label>
+              <textarea class="form-textarea" id="reserve-note" name="note" placeholder="ブリーチ・縮毛矯正の履歴、静かに過ごしたいご希望、カラー剤のアレルギー相談などをご記入ください。"></textarea>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label class="form-check-wrap" for="reserve-agree">
+                <input type="checkbox" id="reserve-agree" name="agree" required>
+                <span>本フォームが Studio AKASHI ポートフォリオ用の静的デモであり、送信ボタンを押しても外部サーバーへの実送信は行われないことを確認しました。</span>
+              </label>
+              <span class="form-error" data-error-for="reserve-agree" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field form-field--full" style="align-items: flex-start;">
+              <button type="submit" class="btn btn-primary">
+                <span>予約内容を確認する（デモ）</span>
+                <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Client-side Demo Confirmation Output -->
+        <div class="form-result" data-reserve-result role="status" aria-live="polite" hidden>
+          <p class="form-result-title">ご予約内容の確認（静的デモ表示）</p>
+          <p class="form-result-note">
+            以下の内容で入力を受け付けました。本サイトは見本用デモのため、実際の予約登録および外部送信は行われておりません。
+          </p>
+          <dl class="form-result-summary" data-reserve-summary></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-birch">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <ul class="faq-list reveal reveal-delay-1" style="margin-top: 32px;">
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-1">
+              <span>初めて来店する場合、カウンセリング時間はどのくらいかかりますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-1" class="faq-answer" hidden>
+              初回は髪質・骨格診断とこれまでの施術履歴を丁寧に伺うため、通常メニュー時間に加えて15分ほどお時間を頂戴しております。なりたいイメージが固まっていない状態でも安心してご相談ください。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-2">
+              <span>ロング料金や指名料はどのくらいかかりますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-2" class="faq-answer" hidden>
+              ロング料金は胸下以上の長さでカラー・パーマ単品をご利用の場合に +¥1,100（税込）を頂戴しております。スタイリスト指名料は Director ¥1,100、Stylist ¥550 です。指名なし（フリー）の場合は指名料無料です。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-3">
+              <span>敏感肌やカラー剤がしみやすい体質なのですが対応可能ですか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-3" class="faq-answer" hidden>
+              はい、ご安心ください。植物由来の保護オイルによる頭皮バリア塗布や、地肌につけないゼロテク塗布、ジアミンフリー処方の薬剤もご用意しております。ご予約時の備考欄へあらかじめお知らせください。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-4">
+              <span>子ども連れやベビーカーでの来店はできますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-4" class="faq-answer" hidden>
+              全席半個室設計のため、ベビーカーを横に置いたまま施術を受けていただけます（建物にエレベーター完備）。ご希望の際は広めのブースを確保いたしますので、ご予約時に備考欄へご記入ください。
+            </div>
+          </li>
+          <li class="faq-item">
+            <button type="button" class="faq-question" data-faq-trigger aria-expanded="false" aria-controls="faq-5">
+              <span>施術後のお直し保証はありますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div id="faq-5" class="faq-answer" hidden>
+              ご来店日から10日以内であれば、カットの微調整やパーマのかかり具合、カラーの色味のお直しを無料で承っております。ご自宅でスタイリングされて気になる点がございましたら遠慮なくご連絡ください。
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 120 120" width="36" height="36" aria-hidden="true">
+              <path d="M 24 98 L 24 54 A 36 36 0 0 1 96 54 L 96 98" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+              <line x1="18" y1="98" x2="102" y2="98" stroke="#C9A788" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M 52 96 C 54 74, 58 52, 68 30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M 56 72 C 42 66, 38 54, 48 48 C 54 54, 56 64, 56 72 Z" fill="#5B7D6B"/>
+              <path d="M 61 55 C 74 49, 80 39, 73 33 C 66 37, 62 47, 61 55 Z" fill="#5B7D6B" opacity="0.88"/>
+              <circle cx="43" cy="34" r="5.5" fill="#C9A788"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">HAIR &amp; HEAD SPA 梢</span>
+              <span class="brand-sub">MINIMAL MODE &amp; NORDIC BOTANICAL KOZUE</span>
+            </div>
+          </div>
+          <address class="footer-address">
+            〒000-0000 緑ヶ丘市白樺台 3-8-12 ノーブルコート 2F<br>
+            TEL 000-000-0000 ／ Mail info@kozue-hair-sample.example
+          </address>
+        </div>
+
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            平日：10:00 – 20:00（カット最終 19:00）<br>
+            土日祝：09:30 – 19:00（カット最終 18:00）<br>
+            定休日：毎週月曜日・第2火曜日
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-nav-list">
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">料金・スタイル</a></li>
+            <li><a class="footer-nav-link" href="./reserve.html">ご予約・お問い合わせ</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 KOZUE Hair &amp; Head Spa (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空ヘアサロン見本サイトです。実在の店舗・人物・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1221 @@
+/* ==========================================================================
+   Studio AKASHI Remodel Layer — Isaac Palette × dinggao Optics & Motion × iOS Ergonomics
+   Shared across: index, restaurant, beauty, nail, dance
+   ========================================================================== */
+
+:root {
+  /* 1. Isaac Color System (60-30-10) */
+  --isaac-bg: #F9F8F5;                /* Gesso 50 (60%) */
+  --isaac-surface-white: #FFFFFF;     /* Pure surface (30%) */
+  --isaac-surface-gesso: #F0EEE8;     /* Gesso 100 (30%) */
+  --isaac-surface-linen: #F4EEE3;     /* Linen 100 (30%) */
+  --isaac-ink: #2B1D1A;               /* Carbon 950 */
+  --isaac-ink-soft: #594D47;          /* Warm gray w/ base tint */
+  --isaac-ink-muted: #756862;         /* Warm muted gray */
+  --isaac-accent: #175AE4;            /* Cobalt 600 (10%, interactive only) */
+  --isaac-accent-hover: #1248B8;
+  --isaac-accent-tint: rgba(23, 90, 228, 0.10);
+  --isaac-line-green: #06C755;        /* LINE button exception */
+  --isaac-line-green-hover: #05B04B;
+
+  /* Warm tinted borders & shadows (base Carbon 950 hue infused) */
+  --isaac-border-subtle: rgba(43, 29, 26, 0.11);
+  --isaac-border-strong: rgba(43, 29, 26, 0.24);
+  --isaac-shadow-sm: 0 6px 20px -4px rgba(43, 29, 26, 0.08), 0 2px 6px rgba(43, 29, 26, 0.04);
+  --isaac-shadow-md: 0 18px 44px -10px rgba(43, 29, 26, 0.11), 0 4px 12px rgba(43, 29, 26, 0.05);
+  --isaac-shadow-lg: 0 28px 68px -14px rgba(43, 29, 26, 0.16), 0 8px 20px rgba(43, 29, 26, 0.06);
+
+  /* Pastel badge tokens */
+  --badge-cobalt-bg: #EBF2FE;
+  --badge-cobalt-ink: #1644A8;
+  --badge-warm-bg: #F3EAE0;
+  --badge-warm-ink: #6B472A;
+  --badge-sage-bg: #EAF2EC;
+  --badge-sage-ink: #2C553D;
+  --badge-rose-bg: #F7EAEF;
+  --badge-rose-ink: #7F354C;
+
+  /* dinggao Motion & Optics */
+  --dg-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dg-loop-period: 5.6s;
+  --dg-lens-scale: 1.115;
+  --dg-refract-rim: 25.5px;
+  --dg-px: 50%;
+  --dg-py: 35%;
+  --dg-pactive: 0;
+
+  /* Map legacy tokens across all 4 sample sites to Isaac Palette */
+  --bg-washi: var(--isaac-bg);
+  --bg-stone: var(--isaac-surface-gesso);
+  --bg-stone-deep: var(--isaac-surface-linen);
+  --bg-linen: var(--isaac-bg);
+  --bg-birch: var(--isaac-surface-gesso);
+  --bg-sand: var(--isaac-surface-linen);
+  --bg-blush: var(--isaac-bg);
+  --bg-petal: var(--isaac-surface-linen);
+  --bg-petal-deep: var(--isaac-surface-gesso);
+  --bg-surface: var(--isaac-surface-white);
+  --bg-ivory: var(--isaac-bg);
+  --bg-mist: var(--isaac-surface-gesso);
+
+  /* Dark surfaces harmonized to Carbon 950 */
+  --bg-sumi: #2B1D1A;
+  --bg-sumi-soft: #362622;
+  --bg-sumi-deep: #211613;
+  --bg-slate: #2B1D1A;
+  --bg-slate-soft: #362622;
+  --bg-slate-deep: #211613;
+  --bg-plum: #2B1D1A;
+  --bg-plum-soft: #362622;
+  --bg-navy: #2B1D1A;
+  --bg-navy-soft: #362622;
+  --bg-navy-deep: #211613;
+
+  --ink-primary: var(--isaac-ink);
+  --ink-secondary: var(--isaac-ink-soft);
+  --ink-muted: var(--isaac-ink-muted);
+
+  --ink-on-dark: #F9F8F5;
+  --ink-on-dark-soft: #DDD4CE;
+  --ink-on-dark-muted: #B8ABA3;
+
+  /* Unify UI accents to Cobalt 600 */
+  --accent-bengara: var(--isaac-accent);
+  --accent-bengara-hover: var(--isaac-accent-hover);
+  --accent-ochre-light: var(--isaac-ink-soft);
+  --accent-ochre-dark: #F4EEE3;
+  --accent-sage: var(--isaac-accent);
+  --accent-sage-hover: var(--isaac-accent-hover);
+  --accent-sage-light: #DBE7FD;
+  --accent-clay: var(--isaac-ink-soft);
+  --accent-clay-dark: #F4EEE3;
+  --accent-mauve: var(--isaac-accent);
+  --accent-mauve-hover: var(--isaac-accent-hover);
+  --accent-gold: var(--isaac-ink-soft);
+  --accent-gold-light: #F4EEE3;
+  --accent-coral: var(--isaac-accent);
+  --accent-coral-text: var(--isaac-accent);
+  --accent-coral-hover: var(--isaac-accent-hover);
+  --accent-teal: var(--isaac-accent);
+  --accent-teal-hover: var(--isaac-accent-hover);
+  --accent-teal-light: #DBE7FD;
+  --accent-amber: #F4EEE3;
+  --accent-amber-dark: var(--isaac-ink-soft);
+
+  --line-subtle: var(--isaac-border-subtle);
+  --line-strong: var(--isaac-border-strong);
+  --line-gold: var(--isaac-border-subtle);
+  --line-on-dark: rgba(249, 248, 245, 0.16);
+  --line-on-dark-strong: rgba(249, 248, 245, 0.34);
+
+  --ease-editorial: var(--dg-ease);
+  --ease-soft: var(--dg-ease);
+  --ease-choreo: var(--dg-ease);
+  --ease-snap: var(--dg-ease);
+  --ease-bounce: var(--dg-ease);
+  --ease-pop: var(--dg-ease);
+
+  --shadow-soft: var(--isaac-shadow-md);
+  --shadow-card: var(--isaac-shadow-sm);
+  --shadow-lift: var(--isaac-shadow-lg);
+  --shadow-dark: 0 28px 68px rgba(43, 29, 26, 0.28);
+
+  /* nail/index.html Tailwind RGB variable remapping */
+  --paper: 249 248 245;
+  --cream: 244 238 227;
+  --ink: 43 29 26;
+  --ink-soft: 89 77 71;
+  --rose: 43 29 26;
+  --rose-deep: 23 90 228;
+  --rose-pale: 235 242 254;
+  --sage: 117 104 98;
+  --sage-dark: 89 77 71;
+  --gold: 89 77 71;
+  --line: 222 214 206;
+}
+
+/* ==========================================================================
+   2. Base, Overflow Guard & Background Watermark / Polarized Reveal
+   ========================================================================== */
+
+html {
+  background-color: var(--isaac-bg) !important;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--isaac-bg) !important;
+  color: var(--isaac-ink) !important;
+  overflow-x: clip;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Ensure main content sits above ambient optical backdrop without breaking fixed overlays */
+body > header,
+body > main,
+body > footer,
+body > section {
+  position: relative;
+}
+
+.drawer-nav {
+  position: fixed !important;
+}
+
+::selection {
+  background: rgba(23, 90, 228, 0.16);
+  color: var(--isaac-ink);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--isaac-accent) !important;
+  outline-offset: 3px !important;
+  border-radius: 6px;
+}
+
+/* Hidden SVG filter container */
+.remodel-svg-defs {
+  position: fixed;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Ultra-low contrast watermark + pointer/cycle polarized reveal */
+.dg-backdrop-root {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  contain: strict;
+}
+
+.dg-watermark-layer {
+  position: absolute;
+  inset: -10%;
+  opacity: 0.042;
+  background-image:
+    repeating-linear-gradient(
+      -24deg,
+      rgba(43, 29, 26, 0.35) 0 1px,
+      transparent 1px 44px
+    );
+  display: grid;
+  place-items: center;
+  user-select: none;
+}
+
+.dg-watermark-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: 88px 72px;
+  transform: rotate(-14deg);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  font-size: clamp(1.35rem, 2.4vw, 2.2rem);
+  color: var(--isaac-ink);
+  white-space: nowrap;
+}
+
+/* Pointer-following polarized reveal layer */
+.dg-polar-layer {
+  position: absolute;
+  inset: 0;
+  opacity: calc(0.28 + var(--dg-pactive) * 0.62);
+  transition: opacity 0.55s var(--dg-ease);
+  background:
+    repeating-linear-gradient(
+      118deg,
+      rgba(23, 90, 228, 0.13) 0 1px,
+      transparent 1px 11px,
+      rgba(43, 29, 26, 0.08) 11px 12px,
+      transparent 12px 22px
+    ),
+    radial-gradient(
+      circle 260px at var(--dg-px) var(--dg-py),
+      rgba(23, 90, 228, 0.14),
+      rgba(244, 238, 227, 0.22) 48%,
+      transparent 74%
+    );
+  -webkit-mask-image: radial-gradient(
+    circle 280px at var(--dg-px) var(--dg-py),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.55) 45%,
+    transparent 76%
+  );
+  mask-image: radial-gradient(
+    circle 280px at var(--dg-px) var(--dg-py),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.55) 45%,
+    transparent 76%
+  );
+}
+
+/* 5.6s periodic polarized light sweep — clearly visible on mobile iPhone without pointer */
+.dg-polar-sweep {
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(
+    112deg,
+    transparent 34%,
+    rgba(23, 90, 228, 0.075) 45%,
+    rgba(255, 255, 255, 0.52) 50%,
+    rgba(244, 238, 227, 0.30) 55%,
+    transparent 66%
+  );
+  transform: translate3d(-48%, 0, 0);
+  animation: dgPolarSweep var(--dg-loop-period) var(--dg-ease) infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes dgPolarSweep {
+  0% {
+    transform: translate3d(-48%, 0, 0);
+    opacity: 0.35;
+  }
+  45% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(48%, 0, 0);
+    opacity: 0.35;
+  }
+}
+
+/* ==========================================================================
+   3. Disable Forbidden Animations (Pulse, Bounce, Neon, Decorative Lines)
+   ========================================================================== */
+
+/* Kill infinite bounce/heartbeat/pulse/neon from legacy styles */
+.cta-pulse-wrap::before,
+.cta-pulse-wrap::after,
+.cta-pulse-wrap--amber::before,
+.cta-pulse-wrap--amber::after,
+.beat-stage-decor,
+.stage-lights,
+.stage-sweep,
+.stage-ghost,
+.stage-dancers,
+.eq-bars {
+  display: none !important;
+  animation: none !important;
+}
+
+.hero-accent,
+.hero-visual,
+.hero-float-card,
+.drift,
+.btn,
+.btn-primary,
+.btn-light,
+.header-cta,
+.sp-floating-btn--accent,
+.hero-visual-anim,
+.pillar-num,
+.genre-tag {
+  animation: none !important;
+}
+
+/* Remove decorative-only lines (eyebrow strokes, title underlines, text-link decorations) */
+.section-eyebrow::before,
+.section-eyebrow::after,
+.section-title::before,
+.section-title::after,
+.hero-kicker::before,
+.hero-kicker::after,
+.text-link-line,
+.scroll-cue-line {
+  display: none !important;
+  content: none !important;
+}
+
+/* Keep non-interactive labels warm gray; reserve Cobalt 600 strictly for interactive items */
+.section-eyebrow,
+.brand-sub,
+.hero-float-kicker,
+.pillar-num,
+.concept-pillar-num {
+  color: var(--isaac-ink-muted) !important;
+}
+
+.concept-pillar,
+.pillar {
+  padding: 24px 28px !important;
+}
+
+/* Harmonize dance hero: remove purple-blue gradient & neon glow, keep warm Carbon 950 stage */
+body[data-remodel-site="dance"] .hero {
+  background: linear-gradient(150deg, #2B1D1A 0%, #382723 100%) !important;
+}
+
+body[data-remodel-site="dance"] .hero::before,
+body[data-remodel-site="dance"] .hero::after {
+  display: none !important;
+}
+
+body[data-remodel-site="dance"] .hero-accent {
+  background: none !important;
+  -webkit-text-fill-color: #F4EEE3 !important;
+  color: #F4EEE3 !important;
+}
+
+/* ==========================================================================
+   4. Isaac Surface Hierarchy (60-30-10)
+   ========================================================================== */
+
+.section-washi,
+.section-linen,
+.section-blush,
+.section-ivory {
+  background-color: rgba(249, 248, 245, 0.86) !important;
+  color: var(--isaac-ink) !important;
+}
+
+.section-stone,
+.section-birch,
+.section-mist {
+  background-color: rgba(240, 238, 232, 0.88) !important;
+  color: var(--isaac-ink) !important;
+}
+
+.section-petal,
+.section-sand,
+section.bg-cream\/60 {
+  background-color: rgba(244, 238, 227, 0.88) !important;
+  color: var(--isaac-ink) !important;
+}
+
+/* Dark sections harmonized to Carbon 950 with warm surface legibility */
+.section-dark {
+  background-color: #2B1D1A !important;
+  color: #F9F8F5 !important;
+}
+
+.section-dark .section-eyebrow,
+.section-dark .section-lead,
+.section-dark p {
+  color: #DDD4CE;
+}
+
+.section-dark h2,
+.section-dark h3,
+.section-dark .section-title,
+.section-dark .course-name,
+.section-dark .menu-item-name {
+  color: #F9F8F5 !important;
+}
+
+/* CTA bands upgraded to luminous Linen 100 surface so Carbon 950 pill CTA commands focus */
+.cta-band,
+.section-dark.cta-band {
+  background: linear-gradient(180deg, #F4EEE3 0%, #F0EEE8 100%) !important;
+  color: var(--isaac-ink) !important;
+  border-top: 1px solid var(--isaac-border-subtle);
+  border-bottom: 1px solid var(--isaac-border-subtle);
+}
+
+.cta-band h2,
+.cta-band h3,
+.cta-band .section-title,
+.cta-band .cta-tel {
+  color: var(--isaac-ink) !important;
+}
+
+.cta-band p,
+.cta-band .section-eyebrow,
+.cta-band .section-lead,
+.cta-band .cta-tel-note {
+  color: var(--isaac-ink-soft) !important;
+}
+
+/* Cards & panels -> pure White with warm Carbon-tinted shadow & subtle glass rim */
+.dish-card,
+.course-panel,
+.stylist-card,
+.style-card,
+.design-card,
+.genre-card,
+.age-card,
+.class-card,
+.day-card,
+.instructor-card,
+.hero-float-card,
+.pillar,
+.concept-pillar,
+.menu-preview-card,
+.form-card,
+.reserve-card,
+.faq-item {
+  background-color: var(--isaac-surface-white) !important;
+  color: var(--isaac-ink) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+  border-radius: 20px !important;
+  transition: transform 0.5s var(--dg-ease), box-shadow 0.5s var(--dg-ease), border-color 0.35s var(--dg-ease);
+}
+
+.section-dark .dish-card,
+.section-dark .course-panel,
+.section-dark .age-card,
+.section-dark .pillar {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  color: #F9F8F5 !important;
+  border: 1px solid rgba(249, 248, 245, 0.14) !important;
+  backdrop-filter: blur(16px) saturate(1.3);
+  -webkit-backdrop-filter: blur(16px) saturate(1.3);
+}
+
+.course-panel--featured {
+  background-color: var(--isaac-surface-linen) !important;
+  border-color: rgba(43, 29, 26, 0.22) !important;
+}
+
+.section-dark .course-panel--featured {
+  background-color: rgba(244, 238, 227, 0.12) !important;
+  border-color: rgba(244, 238, 227, 0.30) !important;
+}
+
+/* Subtle periodic optical sheen on elevated showcase cards & hero frames */
+.dg-optic-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.dg-optic-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    transparent 34%,
+    rgba(23, 90, 228, 0.055) 45%,
+    rgba(255, 255, 255, 0.44) 50%,
+    rgba(244, 238, 227, 0.18) 55%,
+    transparent 66%
+  );
+  transform: translate3d(-125%, 0, 0);
+  animation: dgCardSheen var(--dg-loop-period) var(--dg-ease) infinite;
+}
+
+@keyframes dgCardSheen {
+  0%, 16% {
+    transform: translate3d(-125%, 0, 0);
+  }
+  72%, 100% {
+    transform: translate3d(125%, 0, 0);
+  }
+}
+
+/* Hero adjustments for restaurant / beauty overlay heroes */
+.hero-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(43, 29, 26, 0.44) 0%,
+    rgba(43, 29, 26, 0.34) 48%,
+    rgba(43, 29, 26, 0.72) 100%
+  ) !important;
+}
+
+/* ==========================================================================
+   5. Refractive Chromatic Glass (dinggao Optics) + iOS Frosted Bars
+   ========================================================================== */
+
+.site-header,
+body[data-remodel-site="nail"] > header {
+  position: sticky !important;
+  top: 0;
+  z-index: 120 !important;
+  background: rgba(249, 248, 245, 0.74) !important;
+  backdrop-filter: blur(22px) saturate(1.55) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(1.55) !important;
+  border-bottom: 1px solid rgba(43, 29, 26, 0.10) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    inset 0 -1px 0 rgba(23, 90, 228, 0.08),
+    0 10px 30px -12px rgba(43, 29, 26, 0.12) !important;
+  color: var(--isaac-ink) !important;
+  transition: background-color 0.4s var(--dg-ease), box-shadow 0.4s var(--dg-ease);
+}
+
+/* Keep overlay headers legible over dark hero images before scroll, then frost light */
+.site-header.site-header--overlay:not(.is-scrolled) {
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  background: rgba(43, 29, 26, 0.42) !important;
+  color: #F9F8F5 !important;
+  border-bottom-color: rgba(249, 248, 245, 0.16) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 1px 0 0 rgba(23, 90, 228, 0.18),
+    inset -1px 0 0 rgba(244, 238, 227, 0.18),
+    0 12px 32px -10px rgba(43, 29, 26, 0.34) !important;
+}
+
+.site-header.site-header--overlay:not(.is-scrolled) .brand-link,
+.site-header.site-header--overlay:not(.is-scrolled) .brand-name,
+.site-header.site-header--overlay:not(.is-scrolled) .brand-sub,
+.site-header.site-header--overlay:not(.is-scrolled) .nav-link,
+.site-header.site-header--overlay:not(.is-scrolled) .menu-toggle {
+  color: #F9F8F5 !important;
+}
+
+.site-header.site-header--overlay:not(.is-scrolled) .menu-toggle-lines span {
+  background: #F9F8F5 !important;
+}
+
+.site-header.is-scrolled,
+.site-header.site-header--solid,
+body[data-remodel-site="nail"] > header {
+  background: rgba(249, 248, 245, 0.80) !important;
+  color: var(--isaac-ink) !important;
+}
+
+.site-header.is-scrolled .brand-link,
+.site-header.is-scrolled .brand-name,
+.site-header.site-header--solid .brand-link,
+.site-header.site-header--solid .brand-name {
+  color: var(--isaac-ink) !important;
+}
+
+.site-header.is-scrolled .brand-sub,
+.site-header.site-header--solid .brand-sub {
+  color: var(--isaac-ink-muted) !important;
+}
+
+.site-header.is-scrolled .menu-toggle-lines span,
+.site-header.site-header--solid .menu-toggle-lines span {
+  background: var(--isaac-ink) !important;
+}
+
+/* Refractive optical shimmer across frosted bars (5.6s cycle) */
+.site-header::before,
+.sp-floating-bar::before,
+.subnav-bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    108deg,
+    transparent 36%,
+    rgba(23, 90, 228, 0.08) 46%,
+    rgba(255, 255, 255, 0.42) 50%,
+    rgba(244, 238, 227, 0.24) 54%,
+    transparent 64%
+  );
+  background-size: 240% 100%;
+  animation: dgBarRefract var(--dg-loop-period) var(--dg-ease) infinite;
+  border-radius: inherit;
+}
+
+@keyframes dgBarRefract {
+  0% {
+    background-position: 140% 0;
+  }
+  100% {
+    background-position: -140% 0;
+  }
+}
+
+/* Subnav bar frosted glass */
+.subnav-bar {
+  position: sticky !important;
+  background: rgba(249, 248, 245, 0.78) !important;
+  backdrop-filter: blur(20px) saturate(1.5) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(1.5) !important;
+  border-bottom: 1px solid var(--isaac-border-subtle) !important;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   6. Dock-Style Refractive Lens Navigation (Desktop Nav + Mobile Dock)
+   ========================================================================== */
+
+.dg-dock {
+  position: relative !important;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 9999px;
+  background: rgba(240, 238, 232, 0.62);
+  border: 1px solid rgba(43, 29, 26, 0.09);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.78),
+    inset 0 -1px 0 rgba(43, 29, 26, 0.05);
+}
+
+.site-header--overlay:not(.is-scrolled) .dg-dock {
+  background: rgba(249, 248, 245, 0.14);
+  border-color: rgba(249, 248, 245, 0.24);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.26);
+}
+
+.dg-dock-lens {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: calc(100% - 8px);
+  border-radius: 9999px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transform-origin: center center;
+  will-change: transform, width, opacity;
+  /* Refractive rim (~25.5px optical edge feel) + subtle chromatic aberration */
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(249, 248, 245, 0.68) 55%,
+    rgba(235, 242, 254, 0.72) 100%
+  );
+  backdrop-filter: blur(10px) saturate(1.85);
+  -webkit-backdrop-filter: blur(10px) saturate(1.85);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+    inset 2px 0 6px rgba(23, 90, 228, 0.20),
+    inset -2px 0 6px rgba(196, 132, 68, 0.18),
+    inset 0 -2px 8px rgba(43, 29, 26, 0.08),
+    0 6px 18px -4px rgba(43, 29, 26, 0.16),
+    0 0 0 1px rgba(255, 255, 255, 0.72);
+}
+
+.site-header--overlay:not(.is-scrolled) .dg-dock-lens {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.30) 0%,
+    rgba(249, 248, 245, 0.18) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 2px 0 8px rgba(23, 90, 228, 0.32),
+    inset -2px 0 8px rgba(244, 238, 227, 0.28),
+    0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+.dg-dock > li,
+.dg-dock > a,
+.dg-dock > button {
+  position: relative;
+  z-index: 1;
+}
+
+.dg-dock-item {
+  position: relative;
+  z-index: 1;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 14px !important;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: transform 0.35s var(--dg-ease), color 0.25s var(--dg-ease);
+}
+
+.dg-dock-item.is-lens-active {
+  transform: scale(var(--dg-lens-scale));
+  color: var(--isaac-accent) !important;
+}
+
+.site-header--overlay:not(.is-scrolled) .dg-dock-item.is-lens-active {
+  color: #FFFFFF !important;
+}
+
+.nav-link::after {
+  display: none !important;
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--isaac-accent) !important;
+  font-weight: 600;
+}
+
+/* Mobile Floating Bar -> iOS Frosted Glass Dock Capsule (Mobile Only) */
+.sp-floating-bar {
+  position: fixed !important;
+  left: 12px !important;
+  right: 12px !important;
+  bottom: max(12px, env(safe-area-inset-bottom)) !important;
+  width: auto !important;
+  max-width: 440px;
+  margin-inline: auto;
+  display: flex !important;
+  align-items: center;
+  padding: 6px !important;
+  gap: 6px !important;
+  border-radius: 9999px !important;
+  background: rgba(249, 248, 245, 0.82) !important;
+  backdrop-filter: blur(24px) saturate(1.7) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(1.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.92),
+    inset 2.5px 0 10px rgba(23, 90, 228, 0.14),
+    inset -2.5px 0 10px rgba(196, 132, 68, 0.14),
+    0 14px 36px -8px rgba(43, 29, 26, 0.24),
+    0 0 0 1px rgba(43, 29, 26, 0.08) !important;
+  overflow: hidden;
+  z-index: 160 !important;
+}
+
+@media (min-width: 769px) {
+  .sp-floating-bar {
+    display: none !important;
+  }
+}
+
+.sp-floating-btn {
+  flex: 1 1 0 !important;
+  min-height: 48px !important;
+  border-radius: 9999px !important;
+  background: transparent !important;
+  color: var(--isaac-ink) !important;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+  border: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 16px !important;
+  position: relative;
+  z-index: 1;
+}
+
+.sp-floating-btn--accent {
+  background: var(--isaac-ink) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 6px 18px -4px rgba(43, 29, 26, 0.34) !important;
+}
+
+/* ==========================================================================
+   7. Buttons, Links & Interactive Elements (Isaac Rules + iOS 48px Tap Target)
+   ========================================================================== */
+
+/* Primary Decision Buttons -> Carbon 950 Pill + White Text */
+.btn,
+.btn-primary,
+.btn-light,
+.header-cta,
+.btn-shine,
+button[type="submit"],
+.course-cta .btn {
+  border-radius: 9999px !important;
+  min-height: 48px !important;
+  padding-inline: 24px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.38s var(--dg-ease), background-color 0.28s var(--dg-ease), box-shadow 0.38s var(--dg-ease), color 0.25s var(--dg-ease);
+}
+
+.btn-primary,
+.header-cta,
+.btn-shine,
+button[type="submit"],
+.cta-band .btn-light,
+.hero .btn-light,
+.drawer-cta-wrap .btn-light,
+.modal-actions .btn-primary {
+  background: var(--isaac-ink) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 24px -8px rgba(43, 29, 26, 0.34) !important;
+}
+
+.btn-primary:hover,
+.header-cta:hover,
+.btn-shine:hover,
+button[type="submit"]:hover,
+.cta-band .btn-light:hover,
+.hero .btn-light:hover,
+.drawer-cta-wrap .btn-light:hover {
+  background: #3D2B27 !important;
+  color: #FFFFFF !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 14px 30px -8px rgba(43, 29, 26, 0.42) !important;
+}
+
+.btn-primary::before,
+.btn-light::before,
+.btn::before,
+.header-cta::after {
+  display: none !important;
+}
+
+/* Hero overlay primary button gets crisp white glass rim on dark photo */
+.hero .btn-light {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.30),
+    0 0 0 1px rgba(249, 248, 245, 0.36),
+    0 14px 32px -6px rgba(0, 0, 0, 0.38) !important;
+}
+
+/* Secondary / Ghost Buttons -> Frosted Surface + Cobalt 600 interactive cue */
+.btn-ghost,
+.btn-outline {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: var(--isaac-accent) !important;
+  border: 1.5px solid rgba(23, 90, 228, 0.28) !important;
+  box-shadow: var(--isaac-shadow-sm) !important;
+}
+
+.btn-ghost:hover,
+.btn-outline:hover {
+  background: var(--isaac-accent-tint) !important;
+  border-color: var(--isaac-accent) !important;
+  color: var(--isaac-accent-hover) !important;
+}
+
+/* LINE CTA Exception: #06C755 + White */
+.btn-line,
+[data-line-cta],
+a[href*="line.me"] {
+  background: var(--isaac-line-green) !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+  border-radius: 9999px !important;
+  min-height: 48px !important;
+  box-shadow: 0 10px 24px -8px rgba(6, 199, 85, 0.38) !important;
+}
+
+.btn-line:hover,
+[data-line-cta]:hover,
+a[href*="line.me"]:hover {
+  background: var(--isaac-line-green-hover) !important;
+}
+
+/* Links & Clickable Text -> Cobalt 600 ONLY */
+.text-link,
+.news-trigger:hover .news-title,
+.style-card-hint,
+a.text-rosedeep,
+.subnav-link:hover,
+.subnav-link.is-active {
+  color: var(--isaac-accent) !important;
+}
+
+.hero .text-link {
+  color: #FFFFFF !important;
+  background: rgba(249, 248, 245, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 9999px;
+  padding: 0 20px;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Tabs & Filter Chips -> Cobalt 600 Active State + 48px Tap Target */
+.tab-btn,
+.filter-chip,
+.filter-btn,
+.subnav-link {
+  min-height: 48px !important;
+  min-width: 48px;
+  padding: 0 18px !important;
+  border-radius: 9999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-weight: 500;
+  transition: background-color 0.28s var(--dg-ease), color 0.25s var(--dg-ease), border-color 0.28s var(--dg-ease), transform 0.35s var(--dg-ease);
+}
+
+.tab-btn[aria-selected="true"],
+.tab-btn.is-active,
+.filter-chip[aria-pressed="true"],
+.filter-chip.is-active,
+.filter-btn[aria-pressed="true"],
+.filter-btn.is-active {
+  background: var(--isaac-accent) !important;
+  color: #FFFFFF !important;
+  border-color: var(--isaac-accent) !important;
+  box-shadow: 0 8px 20px -6px rgba(23, 90, 228, 0.38) !important;
+}
+
+.tab-btn:not([aria-selected="true"]):not(.is-active),
+.filter-chip:not([aria-pressed="true"]):not(.is-active),
+.filter-btn:not([aria-pressed="true"]):not(.is-active) {
+  background: var(--isaac-surface-white) !important;
+  color: var(--isaac-ink) !important;
+  border: 1px solid var(--isaac-border-subtle) !important;
+}
+
+/* iOS Minimum 48px Tap Targets for Controls */
+.menu-toggle,
+.modal-close,
+.news-trigger,
+.drawer-link,
+.footer-nav-link,
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea,
+#gal-prev,
+#gal-next {
+  min-height: 48px !important;
+}
+
+.menu-toggle,
+.modal-close,
+#gal-prev,
+#gal-next {
+  min-width: 48px !important;
+  border-radius: 9999px !important;
+}
+
+/* ==========================================================================
+   8. Pastel Badges (Unified Soft Fill + Deep Tonal Ink)
+   ========================================================================== */
+
+.dish-tag,
+.style-feature-tag,
+.style-card-cat,
+.genre-tag,
+.news-cat,
+.demo-badge,
+.form-req,
+.portfolio-notice {
+  border-radius: 9999px !important;
+  border: none !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+}
+
+.dish-tag,
+.news-cat,
+.demo-badge,
+.portfolio-notice {
+  background: var(--badge-warm-bg) !important;
+  color: var(--badge-warm-ink) !important;
+}
+
+.style-feature-tag,
+.style-card-cat,
+.genre-tag--kids {
+  background: var(--badge-sage-bg) !important;
+  color: var(--badge-sage-ink) !important;
+}
+
+.genre-tag--kpop,
+.form-req {
+  background: var(--badge-rose-bg) !important;
+  color: var(--badge-rose-ink) !important;
+}
+
+.genre-tag--jazz {
+  background: var(--badge-cobalt-bg) !important;
+  color: var(--badge-cobalt-ink) !important;
+}
+
+/* Hero status pill on restaurant/beauty */
+.hero-status {
+  background: rgba(249, 248, 245, 0.86) !important;
+  backdrop-filter: blur(18px) saturate(1.5) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.5) !important;
+  color: var(--isaac-ink) !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  border-radius: 20px !important;
+  padding: 12px 20px !important;
+  box-shadow: var(--isaac-shadow-md) !important;
+}
+
+.hero-status strong {
+  color: var(--isaac-ink) !important;
+}
+
+/* ==========================================================================
+   9. Odometer Numeric Display (60ms Stagger per Digit)
+   ========================================================================== */
+
+.dg-odo {
+  display: inline-flex;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.dg-odo-char {
+  display: inline-block;
+}
+
+.dg-odo-digit {
+  display: inline-block;
+  overflow: hidden;
+  height: 1.15em;
+  vertical-align: -0.14em;
+  position: relative;
+}
+
+.dg-odo-reel {
+  display: flex;
+  flex-direction: column;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.92s var(--dg-ease);
+  transition-delay: var(--odo-delay, 0ms);
+  will-change: transform;
+}
+
+.dg-odo-reel > span {
+  display: block;
+  height: 1.15em;
+  line-height: 1.15em;
+  text-align: center;
+}
+
+/* ==========================================================================
+   10. Footer, Drawer & Modal Glass Refinements
+   ========================================================================== */
+
+.site-footer,
+footer.bg-ink {
+  background-color: #2B1D1A !important;
+  color: #F9F8F5 !important;
+  border-top: 1px solid rgba(249, 248, 245, 0.10);
+}
+
+.site-footer a,
+footer.bg-ink a {
+  color: #E7DED8 !important;
+}
+
+.site-footer a:hover,
+footer.bg-ink a:hover {
+  color: #FFFFFF !important;
+}
+
+.drawer-nav {
+  background: rgba(249, 248, 245, 0.92) !important;
+  backdrop-filter: blur(28px) saturate(1.6) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(1.6) !important;
+  color: var(--isaac-ink) !important;
+}
+
+.drawer-nav .drawer-link,
+.drawer-nav .drawer-link-en,
+.drawer-nav .drawer-meta {
+  color: var(--isaac-ink) !important;
+}
+
+.modal-dialog {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(24px) saturate(1.5) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(1.5) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 24px !important;
+  box-shadow: var(--isaac-shadow-lg) !important;
+  color: var(--isaac-ink) !important;
+}
+
+/* ==========================================================================
+   11. Nail Index (Tailwind Page) Specific Polish
+   ========================================================================== */
+
+body[data-remodel-site="nail"] > header {
+  max-width: 100% !important;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+body[data-remodel-site="nail"] .bg-sagedark {
+  background-color: var(--isaac-surface-linen) !important;
+  color: var(--isaac-ink) !important;
+  border-top: 1px solid var(--isaac-border-subtle);
+  border-bottom: 1px solid var(--isaac-border-subtle);
+}
+
+body[data-remodel-site="nail"] .bg-rosepale {
+  background-color: var(--badge-rose-bg) !important;
+  color: var(--badge-rose-ink) !important;
+}
+
+body[data-remodel-site="nail"] .text-rose {
+  color: var(--isaac-ink) !important;
+}
+
+body[data-remodel-site="nail"] .border-rose {
+  border-color: var(--isaac-border-strong) !important;
+  color: var(--isaac-ink) !important;
+}
+
+body[data-remodel-site="nail"] #gal-prev:hover,
+body[data-remodel-site="nail"] #gal-next:hover {
+  background-color: var(--isaac-accent) !important;
+  border-color: var(--isaac-accent) !important;
+  color: #FFFFFF !important;
+}
+
+body[data-remodel-site="nail"] .v-text {
+  color: var(--isaac-ink-soft) !important;
+}
+
+/* ==========================================================================
+   12. Responsive Safety (Mobile 390px)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .header-inner {
+    min-height: 64px;
+    padding-inline: 16px;
+  }
+
+  /* Ensure content at bottom clears the floating iOS dock */
+  footer,
+  .site-footer {
+    padding-bottom: 104px !important;
+  }
+
+  /* Prevent hero vertical poem or rotated badges from causing overflow on 390px */
+  body[data-remodel-site="nail"] .v-text {
+    left: -18px !important;
+    font-size: 1.25rem !important;
+  }
+
+  .hero-actions {
+    gap: 12px !important;
+  }
+
+  .hero-actions .btn,
+  .hero-actions .text-link {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .dg-watermark-grid {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+    gap: 64px 36px;
+    font-size: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dg-polar-sweep,
+  .dg-optic-card::after,
+  .site-header::before,
+  .sp-floating-bar::before,
+  .subnav-bar::before {
+    animation: none !important;
+  }
+  .dg-odo-reel {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="組子障子越しの柔らかな光が差し込む半個室テーブル席">
+  <defs>
+    <linearGradient id="roomWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#292521"/>
+      <stop offset="100%" stop-color="#171513"/>
+    </linearGradient>
+    <linearGradient id="shojiGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6ECD8"/>
+      <stop offset="55%" stop-color="#E8D8BC"/>
+      <stop offset="100%" stop-color="#C9B28F"/>
+    </linearGradient>
+    <linearGradient id="sunWash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E5C6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1B1815" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tableSurface" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#533D2C"/>
+      <stop offset="50%" stop-color="#6E523B"/>
+      <stop offset="100%" stop-color="#433022"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#roomWall)"/>
+
+  <!-- Back Shoji screen glowing softly with twilight light -->
+  <rect x="130" y="90" width="520" height="530" fill="url(#shojiGlow)" opacity="0.9"/>
+  <!-- Soft diagonal evening light cast across the room -->
+  <polygon points="130,620 650,620 1080,900 130,900" fill="url(#sunWash)"/>
+
+  <!-- Subtle silhouette of bamboo foliage behind shoji paper -->
+  <g stroke="#8A7C67" stroke-linecap="round" opacity="0.25">
+    <path d="M 240 620 Q 275 410 340 210" fill="none" stroke-width="5"/>
+    <path d="M 310 310 Q 380 285 430 295" fill="none" stroke-width="8"/>
+    <path d="M 290 365 Q 225 340 190 360" fill="none" stroke-width="7"/>
+    <path d="M 332 248 Q 405 220 450 238" fill="none" stroke-width="6"/>
+  </g>
+
+  <!-- Delicate Kumiko wooden shoji lattice grid -->
+  <g stroke="#3E3228" fill="none">
+    <rect x="130" y="90" width="520" height="530" stroke-width="10"/>
+    <!-- Vertical mullions -->
+    <line x1="216" y1="90" x2="216" y2="620" stroke-width="3.5"/>
+    <line x1="302" y1="90" x2="302" y2="620" stroke-width="3.5"/>
+    <line x1="390" y1="90" x2="390" y2="620" stroke-width="7"/>
+    <line x1="476" y1="90" x2="476" y2="620" stroke-width="3.5"/>
+    <line x1="562" y1="90" x2="562" y2="620" stroke-width="3.5"/>
+    <!-- Horizontal muntins -->
+    <line x1="130" y1="196" x2="650" y2="196" stroke-width="3.5"/>
+    <line x1="130" y1="302" x2="650" y2="302" stroke-width="3.5"/>
+    <line x1="130" y1="408" x2="650" y2="408" stroke-width="3.5"/>
+    <line x1="130" y1="514" x2="650" y2="514" stroke-width="3.5"/>
+  </g>
+
+  <!-- Right plaster wall decorative ceramic vase on floating shelf -->
+  <rect x="760" y="380" width="310" height="14" fill="#3B2E24"/>
+  <!-- Minimalist black pottery vase -->
+  <path d="M 888 380 C 874 348, 878 308, 902 292 L 902 272 L 926 272 L 926 292 C 950 308, 954 348, 940 380 Z" fill="#181614" stroke="#5E5245" stroke-width="1"/>
+  <!-- Single plum / seasonal branch -->
+  <path d="M 914 272 C 918 228, 948 192, 996 164" fill="none" stroke="#6B5948" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="964" cy="184" r="5" fill="#B64B38"/>
+  <circle cx="984" cy="171" r="4" fill="#C95E4A"/>
+  <circle cx="944" cy="208" r="4.5" fill="#9E3E2B"/>
+
+  <!-- Private dining low wooden table -->
+  <polygon points="240,655 960,655 1040,745 160,745" fill="url(#tableSurface)"/>
+  <rect x="160" y="745" width="880" height="32" fill="#2E2219"/>
+  <rect x="260" y="777" width="38" height="123" fill="#1E1610"/>
+  <rect x="902" y="777" width="38" height="123" fill="#1E1610"/>
+
+  <!-- Subtle glowing paper table lantern at center -->
+  <ellipse cx="600" cy="686" rx="115" ry="26" fill="#F2D399" opacity="0.22"/>
+  <rect x="572" y="618" width="56" height="68" rx="4" fill="#F5E9D0" stroke="#7A654C" stroke-width="2"/>
+  <line x1="572" y1="640" x2="628" y2="640" stroke="#7A654C" stroke-width="1"/>
+  <line x1="572" y1="664" x2="628" y2="664" stroke="#7A654C" stroke-width="1"/>
+  <rect x="566" y="684" width="68" height="8" rx="2" fill="#3B2C20"/>
+
+  <!-- Four quiet ceramic tea cups / place settings -->
+  <g fill="#231F1C" opacity="0.82">
+    <polygon points="315,675 445,675 456,722 304,722"/>
+    <polygon points="755,675 885,675 896,722 744,722"/>
+  </g>
+</svg>

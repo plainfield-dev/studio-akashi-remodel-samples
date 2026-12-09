@@ -1,0 +1,820 @@
+/* ==========================================================================
+   Pages — Editorial Asymmetric Layouts (Top / Menu / Gallery / Reserve)
+   ========================================================================== */
+
+main {
+  display: block;
+}
+
+/* ==========================================================================
+   Top: Editorial Asymmetric Hero
+   ========================================================================== */
+.hero {
+  position: relative;
+  padding-top: calc(var(--header-height) + clamp(36px, 5vw, 76px));
+  padding-bottom: clamp(64px, 9vw, 128px);
+  background:
+    radial-gradient(ellipse at 14% 12%, rgba(255, 253, 251, 0.92), rgba(255, 253, 251, 0) 54%),
+    linear-gradient(155deg, var(--bg-blush) 0%, #f5ece6 62%, var(--bg-petal) 100%);
+  overflow: clip;
+}
+
+.hero-backdrop-word {
+  position: absolute;
+  top: calc(var(--header-height) + 18px);
+  right: clamp(16px, 4vw, 64px);
+  z-index: 0;
+  font-family: var(--font-serif-en);
+  font-size: clamp(4.5rem, 2.5rem + 9vw, 11rem);
+  font-weight: 300;
+  font-style: italic;
+  line-height: 0.88;
+  letter-spacing: 0.03em;
+  color: rgba(158, 70, 97, 0.065);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 84px);
+}
+
+.hero-copy {
+  position: relative;
+  padding-left: 44px;
+}
+
+/* Vertical editorial atelier credit on desktop */
+.hero-vertical-note {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  writing-mode: vertical-rl;
+  font-family: var(--font-serif-en);
+  font-size: 0.75rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.hero-catch {
+  margin-top: 22px;
+  font-family: var(--font-serif-jp);
+  font-size: var(--text-h1);
+  font-weight: 400;
+  line-height: 1.36;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+}
+
+.hero-text {
+  margin-top: 28px;
+  max-width: 470px;
+  font-size: var(--text-lead);
+  color: var(--ink-secondary);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 38px;
+}
+
+/* Minimal hairline feature list (replaces generic rounded pills) */
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 44px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-subtle);
+}
+
+.hero-badge {
+  position: relative;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-secondary);
+  padding-left: 14px;
+}
+
+.hero-badge::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--accent-gold);
+}
+
+/* Asymmetric arched hero artwork with offset hairline frame & overlapping caption */
+.hero-visual-wrap {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0 22px 26px 0;
+}
+
+.hero-visual-wrap::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: 0;
+  bottom: 0;
+  left: 24px;
+  border: 1px solid var(--line-gold);
+  border-radius: 260px 260px var(--radius-sm) var(--radius-sm);
+  pointer-events: none;
+}
+
+.hero-visual {
+  position: relative;
+  z-index: 1;
+  border-radius: 260px 260px var(--radius-sm) var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  background-color: var(--bg-surface);
+}
+
+.hero-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-caption-card {
+  position: absolute;
+  left: -24px;
+  bottom: 44px;
+  z-index: 2;
+  padding: 16px 22px;
+  background-color: rgba(255, 253, 251, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--line-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.hero-caption-en {
+  display: block;
+  font-family: var(--font-serif-en);
+  font-style: italic;
+  font-size: 0.875rem;
+  letter-spacing: 0.18em;
+  color: var(--accent-gold);
+  line-height: 1.3;
+}
+
+.hero-caption-jp {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-serif-jp);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-primary);
+}
+
+/* Breakpoint at 960px ensures 804px and tablet widths stack cleanly with zero text/visual overlap */
+@media (max-width: 960px) {
+  .hero-backdrop-word {
+    top: calc(var(--header-height) + 8px);
+    right: 16px;
+    font-size: clamp(3.2rem, 12vw, 5.5rem);
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .hero-copy {
+    padding-left: 0;
+  }
+
+  .hero-vertical-note {
+    display: none;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-visual-wrap {
+    max-width: 460px;
+    padding: 0 14px 18px 0;
+  }
+
+  .hero-visual-wrap::before {
+    top: 14px;
+    left: 16px;
+  }
+
+  .hero-caption-card {
+    left: 12px;
+    bottom: 30px;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-caption-card {
+    position: static;
+    margin-top: 14px;
+  }
+
+  .hero-visual-wrap {
+    padding: 0;
+  }
+
+  .hero-visual-wrap::before {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Top: Concept — Asymmetric Editorial Spread + Hairline Pillars
+   ========================================================================== */
+.concept-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: clamp(40px, 7vw, 108px);
+  align-items: center;
+}
+
+.concept-figure-wrap {
+  position: relative;
+  padding: 28px 0 0 28px;
+}
+
+/* Offset tonal color block behind artwork */
+.concept-figure-wrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 78%;
+  height: 82%;
+  background-color: var(--bg-petal);
+  z-index: 0;
+}
+
+.concept-figure {
+  position: relative;
+  z-index: 1;
+  border-radius: 220px 220px var(--radius-sm) var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.concept-copy {
+  position: relative;
+}
+
+.concept-copy .display-script {
+  margin-bottom: -0.28em;
+}
+
+.concept-body {
+  margin-top: 32px;
+  padding-left: clamp(0px, 4vw, 48px);
+  border-left: 1px solid var(--line-subtle);
+  color: var(--ink-secondary);
+}
+
+.concept-body p + p {
+  margin-top: 1.25em;
+}
+
+/* Editorial 3-column hairline pillars (no generic cards or bows) */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 52px);
+  margin-top: clamp(64px, 8vw, 104px);
+}
+
+.pillar {
+  position: relative;
+  padding-top: 26px;
+  border-top: 1px solid var(--line-strong);
+  transition: border-color var(--duration-fast) var(--ease-soft);
+}
+
+.pillar:hover {
+  border-top-color: var(--accent-mauve);
+}
+
+.pillar-num {
+  display: block;
+  font-family: var(--font-serif-en);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 2.35rem;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+.pillar-title {
+  margin-top: 14px;
+  font-family: var(--font-serif-jp);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+.pillar-text {
+  margin-top: 12px;
+  font-size: 0.9375rem;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 900px) {
+  .concept-grid,
+  .pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .concept-figure-wrap {
+    max-width: 400px;
+    padding: 18px 0 0 18px;
+  }
+
+  .concept-body {
+    padding-left: 20px;
+  }
+}
+
+/* ==========================================================================
+   Top: Gallery Preview — Staggered Lookbook Grid
+   ========================================================================== */
+.preview-head {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px 32px;
+}
+
+.preview-head .section-head {
+  margin-bottom: 0;
+}
+
+.preview-head .display-script {
+  margin-bottom: -0.32em;
+}
+
+.preview-head + * {
+  margin-top: clamp(36px, 5vw, 64px);
+}
+
+.design-grid--stagger {
+  align-items: start;
+}
+
+@media (min-width: 961px) {
+  .design-grid--stagger {
+    padding-bottom: 56px;
+  }
+
+  .design-grid--stagger .design-card:nth-child(even) {
+    transform: translateY(56px);
+  }
+}
+
+/* ==========================================================================
+   Top: Menu Split — Reversed Asymmetric Composition
+   ========================================================================== */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(40px, 7vw, 96px);
+  align-items: center;
+}
+
+.split--reverse .split-figure-wrap {
+  order: 2;
+}
+
+.split--reverse .split-body {
+  order: 1;
+}
+
+.split-figure-wrap {
+  position: relative;
+  padding: 0 24px 24px 0;
+  max-width: 460px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.split-figure-wrap::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 82%;
+  height: 82%;
+  border: 1px solid var(--line-gold);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.split-figure {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.split-body .display-script {
+  margin-bottom: -0.3em;
+}
+
+.split-body p + p,
+.split-body .price-list {
+  margin-top: 28px;
+}
+
+@media (max-width: 900px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .split--reverse .split-figure-wrap {
+    order: 0;
+  }
+
+  .split--reverse .split-body {
+    order: 0;
+  }
+
+  .split-figure-wrap {
+    padding: 0 14px 14px 0;
+    max-width: 400px;
+  }
+}
+
+/* ==========================================================================
+   Top: Nail Artists — Minimal Espresso Plum Mode Band
+   ========================================================================== */
+.artist-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 48px);
+}
+
+.artist-card {
+  position: relative;
+  padding-top: 28px;
+  border-top: 1px solid var(--line-on-dark);
+  transition: border-color var(--duration-fast) var(--ease-soft);
+}
+
+.artist-card:hover {
+  border-top-color: var(--accent-gold-light);
+}
+
+.artist-monogram {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: 1px solid rgba(226, 197, 154, 0.52);
+  border-radius: 50%;
+  font-family: var(--font-serif-en);
+  font-style: italic;
+  font-size: 1.65rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: var(--accent-gold-light);
+}
+
+.artist-role {
+  margin-top: 22px;
+  font-size: 0.875rem;
+  letter-spacing: 0.16em;
+  color: var(--accent-gold-light);
+}
+
+.artist-name {
+  margin-top: 6px;
+  font-family: var(--font-serif-jp);
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+}
+
+.artist-text {
+  margin-top: 14px;
+  font-size: 0.9375rem;
+  color: var(--ink-on-dark-soft);
+}
+
+@media (max-width: 860px) {
+  .artist-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+/* ==========================================================================
+   Top: Access
+   ========================================================================== */
+.access-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(32px, 6vw, 76px);
+  align-items: start;
+}
+
+.access-map {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.info-table {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0 28px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.info-table dt,
+.info-table dd {
+  padding-block: 16px;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.info-table dt {
+  font-family: var(--font-serif-jp);
+  font-size: 0.9375rem;
+  color: var(--accent-gold);
+  letter-spacing: 0.12em;
+}
+
+.info-table dd {
+  font-size: 0.9375rem;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 860px) {
+  .access-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   CTA Band
+   ========================================================================== */
+.cta-band {
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(158, 70, 97, 0.2), rgba(42, 29, 36, 0) 65%),
+    var(--bg-plum);
+}
+
+.cta-band .display-script {
+  margin-bottom: -0.25em;
+}
+
+.cta-band .section-title {
+  margin-bottom: 16px;
+  font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.3rem);
+  text-wrap: balance;
+}
+
+.cta-band .btn {
+  margin-top: 34px;
+}
+
+/* ==========================================================================
+   Sub Page Hero
+   ========================================================================== */
+.page-hero {
+  position: relative;
+  overflow: clip;
+  padding: calc(var(--header-height) + clamp(48px, 7vw, 96px)) 0 clamp(44px, 6vw, 80px);
+  background:
+    radial-gradient(ellipse at 85% 0%, rgba(255, 253, 251, 0.88), rgba(255, 253, 251, 0) 58%),
+    linear-gradient(155deg, var(--bg-blush) 0%, var(--bg-petal) 100%);
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.page-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero-title {
+  margin-top: 16px;
+  font-family: var(--font-serif-jp);
+  font-size: var(--text-h1);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  line-height: 1.38;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-bottom: 24px;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+/* ==========================================================================
+   Menu Page
+   ========================================================================== */
+.menu-note {
+  margin-top: 32px;
+  padding: 22px 26px;
+  border-left: 2px solid var(--accent-gold);
+  background-color: var(--bg-surface);
+  font-size: 0.9375rem;
+  color: var(--ink-secondary);
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(28px, 5vw, 68px);
+}
+
+.option-grid .price-item {
+  padding-block: 22px;
+}
+
+.option-grid .price-name {
+  font-size: 1.0625rem;
+}
+
+@media (max-width: 760px) {
+  .option-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-tag {
+    font-size: 1.4rem;
+  }
+}
+
+/* ==========================================================================
+   Reserve Page
+   ========================================================================== */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 36px);
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.step::before {
+  counter-increment: step;
+  content: "0" counter(step);
+  display: block;
+  font-family: var(--font-serif-en);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 2.1rem;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+.step-title {
+  margin-top: 14px;
+  font-family: var(--font-serif-jp);
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+
+.step-text {
+  margin-top: 10px;
+  font-size: 0.9375rem;
+  color: var(--ink-secondary);
+}
+
+.reserve-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(32px, 6vw, 76px);
+  align-items: start;
+}
+
+.demo-badge {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 5px 14px;
+  border: 1px solid var(--accent-mauve);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  color: var(--accent-mauve);
+}
+
+.note-list li {
+  position: relative;
+  padding-left: 1.25em;
+  margin-top: 10px;
+  font-size: 0.9375rem;
+  color: var(--ink-secondary);
+}
+
+.note-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.85em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--accent-gold);
+}
+
+@media (max-width: 960px) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reserve-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .info-table {
+    grid-template-columns: 1fr;
+  }
+
+  .info-table dt {
+    padding-bottom: 2px;
+    border-bottom: 0;
+  }
+
+  .info-table dd {
+    padding-top: 2px;
+  }
+
+  .reserve-summary {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .reserve-summary dd {
+    margin-bottom: 10px;
+  }
+}

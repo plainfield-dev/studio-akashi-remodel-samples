@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="柔らかな間接照明とフルフラットシャンプー台の静謐なヘッドスパ空間イラスト">
+  <defs>
+    <linearGradient id="spaWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222825"/>
+      <stop offset="60%" stop-color="#2B332F"/>
+      <stop offset="100%" stop-color="#191D1B"/>
+    </linearGradient>
+    <radialGradient id="coveGlow" cx="50%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#E5CAA8" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#8A6447" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#191D1B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#spaWall)"/>
+  <rect width="1200" height="900" fill="url(#coveGlow)"/>
+
+  <!-- Recessed warm cove lighting arch -->
+  <path d="M 220 680 L 220 330 A 380 380 0 0 1 980 330 L 980 680" fill="#28302C" stroke="#C9A788" stroke-width="1.2" opacity="0.65"/>
+  <ellipse cx="600" cy="215" rx="220" ry="60" fill="#F0D8B8" opacity="0.22" filter="url(#glowBlur)"/>
+
+  <!-- Warm wood floor -->
+  <rect x="0" y="680" width="1200" height="220" fill="#1F2220"/>
+  <line x1="0" y1="680" x2="1200" y2="680" stroke="#4D544F" stroke-width="1.5"/>
+
+  <!-- Full-Flat YUME-style Spa Shampoo Chair & Ceramic Basin -->
+  <g transform="translate(245, 470)">
+    <!-- Ceramic basin -->
+    <path d="M 48 64 C 48 20, 178 20, 178 64 L 164 148 C 158 170, 68 170, 62 148 Z" fill="#F2EFE8" stroke="#B7AEA0" stroke-width="2"/>
+    <ellipse cx="113" cy="64" rx="64" ry="18" fill="#E3DDD2" stroke="#BDB4A5" stroke-width="1.4"/>
+    <!-- Basin pedestal -->
+    <rect x="74" y="146" width="78" height="104" rx="8" fill="#2E3431"/>
+    <!-- Full-flat reclining leather spa bed -->
+    <path d="M 164 102 C 194 94, 240 100, 310 112 L 548 112 C 626 112, 672 134, 672 162 C 672 184, 636 196, 566 196 L 246 196 C 188 196, 152 152, 164 102 Z" fill="#3C4641" stroke="#A8C0B1" stroke-width="1.2"/>
+    <!-- Linen blanket draped across leg rest -->
+    <path d="M 412 108 L 574 108 C 594 142, 588 196, 578 228 L 408 228 C 402 186, 404 146, 412 108 Z" fill="#E5DFD3" opacity="0.92"/>
+    <!-- Base support -->
+    <rect x="275" y="196" width="220" height="54" rx="6" fill="#181B19"/>
+  </g>
+
+  <!-- Aroma diffuser mist & apothecary shelf -->
+  <g transform="translate(830, 360)">
+    <rect x="0" y="96" width="128" height="8" rx="2" fill="#9A7959"/>
+    <rect x="24" y="42" width="32" height="54" rx="6" fill="#5D412C" stroke="#C9A788" stroke-width="1"/>
+    <rect x="70" y="54" width="28" height="42" rx="5" fill="#3D5A4C" stroke="#A8C0B1" stroke-width="1"/>
+    <!-- Gentle steam aroma wisps -->
+    <path d="M 40 32 C 32 10, 48 -8, 38 -32" fill="none" stroke="#F4F2EC" stroke-width="1.4" opacity="0.45" stroke-linecap="round"/>
+    <path d="M 84 44 C 92 22, 76 4, 86 -20" fill="none" stroke="#A8C0B1" stroke-width="1.2" opacity="0.4" stroke-linecap="round"/>
+  </g>
+</svg>

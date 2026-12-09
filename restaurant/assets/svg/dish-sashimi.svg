@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="黒釉の平皿に盛り付けた旬魚のお造り盛り合わせ">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#292622"/>
+      <stop offset="100%" stop-color="#151412"/>
+    </radialGradient>
+    <radialGradient id="glaze" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#383430"/>
+      <stop offset="68%" stop-color="#1E1C1A"/>
+      <stop offset="100%" stop-color="#11100F"/>
+    </radialGradient>
+    <linearGradient id="tai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF4EA"/>
+      <stop offset="65%" stop-color="#EAD8C5"/>
+      <stop offset="100%" stop-color="#D4AE9C"/>
+    </linearGradient>
+    <linearGradient id="maguro" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C84F3D"/>
+      <stop offset="55%" stop-color="#9A2D22"/>
+      <stop offset="100%" stop-color="#6B1B14"/>
+    </linearGradient>
+    <linearGradient id="sawara" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2E6D5"/>
+      <stop offset="70%" stop-color="#D8C8B4"/>
+      <stop offset="100%" stop-color="#6A5C52"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <!-- Subtle cedar counter band -->
+  <rect x="0" y="610" width="1200" height="290" fill="#1D1916" opacity="0.65"/>
+  <line x1="0" y1="610" x2="1200" y2="610" stroke="#9A7D4F" stroke-width="0.9" opacity="0.25"/>
+
+  <!-- Handcrafted oval black-glazed ceramic plate -->
+  <g filter="url(#shadow)">
+    <ellipse cx="600" cy="485" rx="410" ry="260" fill="url(#glaze)" stroke="#4C453D" stroke-width="1.5"/>
+    <ellipse cx="600" cy="485" rx="368" ry="222" fill="none" stroke="#A68B5B" stroke-width="0.8" opacity="0.26"/>
+  </g>
+
+  <!-- Bamboo leaf (Sasa) accent underneath -->
+  <path d="M 330 560 C 420 450, 560 405, 765 378 C 660 460, 520 535, 330 560 Z" fill="#2F4030" opacity="0.85"/>
+  <path d="M 345 554 Q 545 462 748 384" fill="none" stroke="#647D61" stroke-width="1" opacity="0.5"/>
+
+  <!-- Crushed ice translucent shards -->
+  <g fill="#E6EEF0" opacity="0.24">
+    <polygon points="460,395 510,378 532,412 478,424"/>
+    <polygon points="620,415 675,396 692,430 638,442"/>
+    <polygon points="540,542 595,526 610,558 556,568"/>
+  </g>
+
+  <!-- Stylized Sashimi cuts: Sea bream (Tai) -->
+  <g transform="translate(385, 425)">
+    <path d="M 10 45 C 35 12, 115 4, 148 34 C 122 70, 52 84, 10 45 Z" fill="url(#tai)"/>
+    <path d="M 28 38 Q 84 22 132 36" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.5"/>
+    <path d="M 55 76 C 84 44, 165 36, 198 68 C 170 104, 96 116, 55 76 Z" fill="url(#tai)"/>
+    <path d="M 75 70 Q 130 55 180 68" fill="none" stroke="#FFFFFF" stroke-width="1.4" opacity="0.5"/>
+  </g>
+
+  <!-- Stylized Sashimi cuts: Aged Tuna (Hon-Maguro) -->
+  <g transform="translate(565, 445)">
+    <path d="M 15 35 C 55 6, 138 14, 166 52 C 132 88, 52 86, 15 35 Z" fill="url(#maguro)"/>
+    <path d="M 45 28 C 78 24, 118 32, 142 50" fill="none" stroke="#E89A8A" stroke-width="1.3" opacity="0.45"/>
+    <path d="M 55 72 C 95 44, 178 52, 206 90 C 172 126, 92 124, 55 72 Z" fill="url(#maguro)"/>
+    <path d="M 88 66 C 120 62, 158 70, 182 88" fill="none" stroke="#E89A8A" stroke-width="1.3" opacity="0.45"/>
+  </g>
+
+  <!-- Lightly seared Spanish mackerel (Sawara Tataki) -->
+  <g transform="translate(515, 345)">
+    <path d="M 18 32 C 58 8, 128 16, 154 48 C 120 74, 50 74, 18 32 Z" fill="url(#sawara)"/>
+    <path d="M 24 28 C 62 8, 124 16, 148 44" fill="none" stroke="#4D3D33" stroke-width="3.2" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- Fresh grated Wasabi mound & Sudachi lime slice -->
+  <path d="M 465 566 Q 492 528 522 566 Z" fill="#7D9658"/>
+  <circle cx="775" cy="548" r="28" fill="#46653E" stroke="#C8D69B" stroke-width="2.5"/>
+  <circle cx="775" cy="548" r="21" fill="#89A45A" opacity="0.78"/>
+  <!-- Shiso blossom stem -->
+  <path d="M 730 432 C 770 400, 815 385, 855 370" fill="none" stroke="#687B5A" stroke-width="1.6"/>
+  <circle cx="775" cy="402" r="4.5" fill="#B67CA2"/>
+  <circle cx="798" cy="390" r="4" fill="#C48AB0"/>
+  <circle cx="822" cy="380" r="3.8" fill="#A66A91"/>
+
+  <!-- Small soy sauce dish (upper right) -->
+  <circle cx="945" cy="245" r="56" fill="#2A2623" stroke="#6B5E50" stroke-width="1.2"/>
+  <circle cx="945" cy="245" r="40" fill="#140D0B"/>
+  <path d="M 920 226 A 32 32 0 0 1 966 222" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.28" stroke-linecap="round"/>
+
+  <!-- Subtle editorial corner hairlines -->
+  <path d="M 52 84 V 52 H 84 M 1116 52 H 1148 V 84 M 52 816 V 848 H 84 M 1116 848 H 1148 V 816" fill="none" stroke="#A68B5B" stroke-width="1" opacity="0.4"/>
+</svg>

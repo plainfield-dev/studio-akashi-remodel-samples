@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="艶やかなニュアンスウェーブ・ロングのバックシルエットアート">
+  <defs>
+    <linearGradient id="bg04" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28302C"/>
+      <stop offset="100%" stop-color="#1C221F"/>
+    </linearGradient>
+    <radialGradient id="glow04" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#C9A788" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#3D5A4C" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1C221F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair04" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#5B483B"/>
+      <stop offset="42%" stop-color="#362A22"/>
+      <stop offset="80%" stop-color="#4A392E"/>
+      <stop offset="100%" stop-color="#251E19"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#bg04)"/>
+  <rect width="900" height="1125" fill="url(#glow04)"/>
+
+  <!-- Fine gold/sage arch frame -->
+  <path d="M 118 1030 L 118 390 A 332 332 0 0 1 782 390 L 782 1030" fill="none" stroke="#C9A788" stroke-width="1.1" opacity="0.45"/>
+
+  <!-- Graceful back shoulders -->
+  <path d="M 224 950 C 266 846, 344 804, 450 804 C 556 804, 634 846, 676 950 Z" fill="#EDEAE3" opacity="0.14"/>
+
+  <!-- Full Flowing Long Nuance Wave Silhouette (Back View) -->
+  <path d="M 450 186 C 538 186, 608 250, 622 356 C 634 452, 668 518, 650 612 C 632 706, 680 792, 632 908 C 584 952, 520 968, 450 960 C 380 968, 316 952, 268 908 C 220 792, 268 706, 250 612 C 232 518, 266 452, 278 356 C 292 250, 362 186, 450 186 Z" fill="url(#hair04)"/>
+
+  <!-- Luminous cascading S-wave strands -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 358 242 C 304 360, 344 470, 302 590 C 264 698, 326 802, 298 920" stroke="#DFC4A6" stroke-width="1.8" opacity="0.65"/>
+    <path d="M 404 224 C 362 354, 404 474, 364 606 C 328 724, 386 822, 368 938" stroke="#F4F2EC" stroke-width="1.2" opacity="0.38"/>
+    <path d="M 450 218 C 424 358, 476 480, 444 614 C 414 736, 472 832, 450 946" stroke="#C9A788" stroke-width="1.5" opacity="0.54"/>
+    <path d="M 496 224 C 538 354, 496 474, 536 606 C 572 724, 514 822, 532 938" stroke="#F4F2EC" stroke-width="1.2" opacity="0.38"/>
+    <path d="M 542 242 C 596 360, 556 470, 598 590 C 636 698, 574 802, 602 920" stroke="#A8C0B1" stroke-width="1.6" opacity="0.5"/>
+    <!-- Horizontal sheen ribbons -->
+    <path d="M 318 424 Q 450 388 582 424" stroke="#E8D2B7" stroke-width="3" opacity="0.28"/>
+    <path d="M 294 646 Q 450 612 606 646" stroke="#E8D2B7" stroke-width="2.4" opacity="0.22"/>
+  </g>
+
+  <text x="118" y="120" fill="#A8C0B1" font-family="serif" font-size="18" letter-spacing="5">STYLE 04 — LONG</text>
+  <text x="782" y="1010" text-anchor="end" fill="#CFD4CE" font-family="serif" font-size="16" letter-spacing="3.5">NUANCE WAVE LONG</text>
+</svg>

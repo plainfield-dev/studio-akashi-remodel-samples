@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="care-title">
+  <title id="care-title">ネイルオイルの小瓶と柔らかな光を描いたケアのイラスト</title>
+  <defs>
+    <linearGradient id="cc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9f3ee"/>
+      <stop offset="60%" stop-color="#efe0db"/>
+      <stop offset="100%" stop-color="#e4ced0"/>
+    </linearGradient>
+    <linearGradient id="cc-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="cc-oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#edd1c7"/>
+      <stop offset="100%" stop-color="#cfa4a8"/>
+    </linearGradient>
+    <linearGradient id="cc-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b9935f"/>
+      <stop offset="45%" stop-color="#e3c596"/>
+      <stop offset="100%" stop-color="#a6804e"/>
+    </linearGradient>
+    <filter id="cc-shadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#4e303c" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="760" fill="url(#cc-bg)"/>
+  <circle cx="195" cy="215" r="155" fill="#ffffff" opacity="0.34"/>
+  <rect x="64" y="64" width="472" height="632" fill="none" stroke="#b59469" stroke-width="0.9" opacity="0.42"/>
+  <!-- Pedestal line -->
+  <ellipse cx="300" cy="616" rx="146" ry="18" fill="#63424f" opacity="0.12"/>
+  <!-- Minimalist apothecary nail oil bottle -->
+  <g filter="url(#cc-shadow)">
+    <!-- Cap -->
+    <rect x="274" y="152" width="52" height="92" rx="4" fill="#3a2831"/>
+    <!-- Gold collar -->
+    <rect x="262" y="242" width="76" height="36" rx="3" fill="url(#cc-gold)"/>
+    <!-- Glass shoulders & body -->
+    <path d="M262 278 L338 278 L368 320 L368 588 C368 602 356 612 342 612 L258 612 C244 612 232 602 232 588 L232 320 Z" fill="#fffaf7" fill-opacity="0.58" stroke="#ffffff" stroke-width="1.5"/>
+    <!-- Oil liquid -->
+    <path d="M242 352 L358 352 L358 586 C358 595 350 602 340 602 L260 602 C250 602 242 595 242 586 Z" fill="url(#cc-oil)" opacity="0.88"/>
+    <!-- Glass sheen -->
+    <path d="M262 278 L338 278 L368 320 L368 588 C368 602 356 612 342 612 L258 612 C244 612 232 602 232 588 L232 320 Z" fill="url(#cc-glass)"/>
+    <!-- Editorial label -->
+    <rect x="256" y="408" width="88" height="122" fill="#fffdfb" opacity="0.94"/>
+    <rect x="262" y="414" width="76" height="110" fill="none" stroke="#c8ab86" stroke-width="0.8"/>
+    <line x1="278" y1="454" x2="322" y2="454" stroke="#3a2831" stroke-width="1.2" opacity="0.7"/>
+    <line x1="286" y1="470" x2="314" y2="470" stroke="#9c7a4c" stroke-width="1"/>
+    <line x1="274" y1="494" x2="326" y2="494" stroke="#3a2831" stroke-width="0.8" opacity="0.4"/>
+  </g>
+  <!-- Subtle botanical stem -->
+  <path d="M430 612 C455 545 480 492 508 446" fill="none" stroke="#9c7a4c" stroke-width="1.1" opacity="0.55"/>
+  <circle cx="445" cy="596" r="6" fill="#fffaf7" stroke="#d4ad73" stroke-width="0.8"/>
+</svg>

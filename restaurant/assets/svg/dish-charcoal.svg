@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="備長炭で焼き上げた和牛と季節根菜、炭塩添え">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="55%" r="68%">
+      <stop offset="0%" stop-color="#31211B"/>
+      <stop offset="55%" stop-color="#1B1715"/>
+      <stop offset="100%" stop-color="#11100F"/>
+    </radialGradient>
+    <radialGradient id="coalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC884E" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#9E3720" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#181412" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="slate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312E2B"/>
+      <stop offset="100%" stop-color="#171614"/>
+    </linearGradient>
+    <linearGradient id="wagyuOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4E2B20"/>
+      <stop offset="100%" stop-color="#2A1610"/>
+    </linearGradient>
+    <linearGradient id="wagyuRare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C95948"/>
+      <stop offset="55%" stop-color="#A1362A"/>
+      <stop offset="100%" stop-color="#76221B"/>
+    </linearGradient>
+    <filter id="glowBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <ellipse cx="600" cy="690" rx="430" ry="150" fill="url(#coalGlow)" filter="url(#glowBlur)"/>
+
+  <!-- Subtle rising aroma lines -->
+  <g fill="none" stroke="#E5D5BF" stroke-linecap="round" opacity="0.16">
+    <path d="M 480 390 C 455 310, 505 245, 478 160" stroke-width="2"/>
+    <path d="M 615 365 C 642 285, 592 215, 620 135" stroke-width="1.6"/>
+    <path d="M 730 395 C 708 320, 750 260, 728 185" stroke-width="1.4"/>
+  </g>
+
+  <!-- Rectangular black slate platter -->
+  <g filter="url(#shadow)">
+    <rect x="210" y="340" width="780" height="350" rx="6" fill="url(#slate)" stroke="#4C443B" stroke-width="1.4"/>
+    <rect x="228" y="358" width="744" height="314" rx="3" fill="none" stroke="#A68B5B" stroke-width="0.7" opacity="0.22"/>
+  </g>
+
+  <!-- Sliced Charcoal-grilled Wagyu (medium-rare crimson center & sear marks) -->
+  <g transform="translate(300, 425)">
+    <!-- Slice 1 -->
+    <rect x="0" y="34" width="135" height="96" rx="18" transform="rotate(-8 68 82)" fill="url(#wagyuOuter)"/>
+    <rect x="11" y="44" width="113" height="76" rx="13" transform="rotate(-8 68 82)" fill="url(#wagyuRare)"/>
+    <!-- Slice 2 -->
+    <rect x="86" y="18" width="142" height="102" rx="18" transform="rotate(-5 157 69)" fill="url(#wagyuOuter)"/>
+    <rect x="97" y="29" width="120" height="80" rx="13" transform="rotate(-5 157 69)" fill="url(#wagyuRare)"/>
+    <!-- Slice 3 -->
+    <rect x="178" y="14" width="144" height="104" rx="18" transform="rotate(-2 250 66)" fill="url(#wagyuOuter)"/>
+    <rect x="189" y="25" width="122" height="82" rx="13" transform="rotate(-2 250 66)" fill="url(#wagyuRare)"/>
+    <!-- Slice 4 -->
+    <rect x="272" y="24" width="138" height="98" rx="18" transform="rotate(3 341 73)" fill="url(#wagyuOuter)"/>
+    <rect x="283" y="35" width="116" height="76" rx="13" transform="rotate(3 341 73)" fill="url(#wagyuRare)"/>
+    <!-- Delicate sear lines & glossy highlight -->
+    <g stroke="#29150F" stroke-width="2" opacity="0.45">
+      <line x1="120" y1="30" x2="145" y2="106"/>
+      <line x1="215" y1="26" x2="242" y2="106"/>
+      <line x1="308" y1="34" x2="332" y2="108"/>
+    </g>
+    <g stroke="#F5C9BA" stroke-width="1.3" opacity="0.35" stroke-linecap="round">
+      <path d="M 118 46 Q 158 38 196 48"/>
+      <path d="M 212 42 Q 252 34 290 44"/>
+    </g>
+  </g>
+
+  <!-- Roasted seasonal root vegetables (Renkon & Kabu) -->
+  <g transform="translate(745, 435)">
+    <!-- Charred lotus root -->
+    <circle cx="58" cy="54" r="46" fill="#D8C7A8" stroke="#6E4E34" stroke-width="3.5"/>
+    <g fill="#26211D">
+      <circle cx="58" cy="30" r="6.5"/>
+      <circle cx="79" cy="43" r="6.5"/>
+      <circle cx="76" cy="68" r="6.5"/>
+      <circle cx="54" cy="79" r="6.5"/>
+      <circle cx="35" cy="65" r="6.5"/>
+      <circle cx="38" cy="41" r="6.5"/>
+      <circle cx="58" cy="54" r="4"/>
+    </g>
+    <!-- Roasted baby turnip with green stem -->
+    <ellipse cx="122" cy="128" rx="34" ry="28" fill="#EFE8D8" stroke="#856548" stroke-width="2"/>
+    <path d="M 142 108 C 162 84, 182 76, 200 72" fill="none" stroke="#536C49" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M 145 114 C 170 98, 190 96, 208 98" fill="none" stroke="#6B835E" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Charcoal salt & flaky sea salt pinch on corner -->
+  <path d="M 278 612 Q 305 580 332 612 Z" fill="#100F0E" stroke="#4D4843" stroke-width="1"/>
+  <path d="M 336 618 Q 360 594 384 618 Z" fill="#EAE3D5"/>
+
+  <!-- Subtle editorial corner hairlines -->
+  <path d="M 52 84 V 52 H 84 M 1116 52 H 1148 V 84 M 52 816 V 848 H 84 M 1116 848 H 1148 V 816" fill="none" stroke="#A68B5B" stroke-width="1" opacity="0.4"/>
+</svg>

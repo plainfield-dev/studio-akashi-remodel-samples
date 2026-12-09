@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="スタイリスト兼ヘッドスパスペシャリスト 高瀬 悠のミニマルポートレートイラスト">
+  <defs>
+    <linearGradient id="stTakaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6E7E2"/>
+      <stop offset="100%" stop-color="#D6D9D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#stTakaBg)"/>
+  <path d="M 85 690 L 85 280 A 215 215 0 0 1 515 280 L 515 690" fill="#F5F3EC" opacity="0.72"/>
+  <circle cx="422" cy="510" r="78" fill="#A8C0B1" opacity="0.28"/>
+
+  <!-- Minimalist linen overshirt silhouette: Stylist / Head Spa Specialist Yu Takase -->
+  <path d="M 114 750 C 142 612, 208 558, 300 558 C 392 558, 458 612, 486 750 Z" fill="#6F5E4E"/>
+  <path d="M 244 562 L 300 638 L 356 562 Z" fill="#EDEAE3"/>
+  <path d="M 264 494 L 264 568 L 336 568 L 336 494 Z" fill="#F2ECE2"/>
+
+  <!-- Soft wavy bob / low-bun silhouette -->
+  <circle cx="300" cy="436" r="46" fill="#2A2F2C"/>
+  <ellipse cx="300" cy="348" rx="82" ry="104" fill="#F4EEE5" stroke="#222523" stroke-width="1.2"/>
+  <path d="M 214 358 C 204 276, 240 212, 300 212 C 360 212, 396 276, 386 358 C 374 304, 344 276, 300 280 C 256 276, 226 304, 214 358 Z" fill="#2A2F2C"/>
+  <!-- Soft curved wisps -->
+  <path d="M 216 340 C 204 388, 222 430, 238 452" fill="none" stroke="#2A2F2C" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 384 340 C 396 388, 378 430, 362 452" fill="none" stroke="#2A2F2C" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Serene closed-eye botanical calm expression -->
+  <path d="M 262 348 Q 274 342 286 348" fill="none" stroke="#222523" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 314 348 Q 326 342 338 348" fill="none" stroke="#222523" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 286 404 Q 300 412 314 404" fill="none" stroke="#8A6447" stroke-width="1.4" stroke-linecap="round"/>
+
+  <text x="48" y="64" fill="#3D5A4C" font-family="serif" font-size="14" letter-spacing="4">SPA SPECIALIST</text>
+  <line x1="48" y1="78" x2="112" y2="78" stroke="#8A6447" stroke-width="1"/>
+</svg>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メニュー・料金｜ネイルアトリエ 花影（HANAKAGE）</title>
+  <meta name="description" content="ハンド・フット・ケアの定額コース料金表。オフやケア込みの明朗会計。花影（架空店舗）の見本サイト。">
+  <meta property="og:title" content="メニュー・料金｜ネイルアトリエ 花影（HANAKAGE）">
+  <meta property="og:description" content="ハンド・フット・ケアの定額コース料金表。オフやケア込みの明朗会計。花影（架空店舗）の見本サイト。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="nail">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="ネイルアトリエ 花影 トップページ">
+        <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text">
+          <span class="brand-name">花影</span>
+          <span class="brand-sub">HANAKAGE</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html#concept">こだわり</a></li>
+          <li><a class="nav-link" href="./menu.html" aria-current="page">メニュー・料金</a></li>
+          <li><a class="nav-link" href="./gallery.html">ギャラリー</a></li>
+          <li><a class="nav-link" href="./index.html#access">店舗情報</a></li>
+        </ul>
+        <a class="header-cta" href="./reserve.html">ご予約</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="./index.html#concept"><span>こだわり</span><span class="drawer-link-en">Concept</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>メニュー・料金</span><span class="drawer-link-en">Menu</span></a></li>
+        <li><a class="drawer-link" href="./gallery.html"><span>ギャラリー</span><span class="drawer-link-en">Gallery</span></a></li>
+        <li><a class="drawer-link" href="./index.html#access"><span>店舗情報</span><span class="drawer-link-en">Access</span></a></li>
+      </ul>
+    </nav>
+    <div class="drawer-cta-wrap">
+      <a class="btn btn-light" href="./reserve.html"><span>ご予約案内へ</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <span class="hero-backdrop-word" aria-hidden="true">Menu</span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><a href="./index.html">トップ</a><span aria-hidden="true">/</span><span>メニュー・料金</span></nav>
+        <p class="section-eyebrow">Menu &amp; Price</p>
+        <h1 class="page-hero-title">メニュー・料金</h1>
+        <p class="section-lead">オフ・ケア込みの定額コースです。表示はすべて税込。デザインの内容により追加料金が生じる場合は、施術前に必ずご案内します。</p>
+      </div>
+    </section>
+
+    <div class="section section-blush">
+      <div class="container-narrow">
+        <div data-tabs>
+          <div class="tab-list" role="tablist" aria-label="メニューの種類">
+            <button type="button" class="tab-btn" role="tab" id="tab-hand" aria-controls="hand" aria-selected="true">ハンド</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-foot" aria-controls="foot" aria-selected="false" tabindex="-1">フット</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-care" aria-controls="care" aria-selected="false" tabindex="-1">ケア・オフ</button>
+          </div>
+          <div id="hand" class="tab-panel" role="tabpanel" aria-labelledby="tab-hand">
+            <ul class="price-list">
+          <li class="price-item">
+            <div><p class="price-name">ワンカラーコース</p><span class="price-time">約 90 分</span></div>
+            <p class="price-tag">&yen;7,700 <small>税込</small></p>
+            <p class="price-desc">お好きなカラー1色。オフ・ケア・ベースコート／トップコート込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">グラデーション／フレンチコース</p><span class="price-time">約 100 分</span></div>
+            <p class="price-tag">&yen;8,800 <small>税込</small></p>
+            <p class="price-desc">グラデーションまたはフレンチ。オフ・ケア込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">デザインコース</p><span class="price-time">約 120 分</span></div>
+            <p class="price-tag">&yen;9,900 <small>税込</small></p>
+            <p class="price-desc">アート3本まで（フラワー・ニュアンス・ラインなど）。オフ・ケア込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">フルアートコース</p><span class="price-time">約 150 分</span></div>
+            <p class="price-tag">&yen;12,100 <small>税込</small></p>
+            <p class="price-desc">全指アート。パール・金箔などパーツ使用可。オフ・ケア込み。</p>
+          </li>
+
+            </ul>
+          </div>
+          <div id="foot" class="tab-panel" role="tabpanel" aria-labelledby="tab-foot" hidden>
+            <ul class="price-list">
+          <li class="price-item">
+            <div><p class="price-name">ワンカラーコース</p><span class="price-time">約 90 分</span></div>
+            <p class="price-tag">&yen;8,800 <small>税込</small></p>
+            <p class="price-desc">お好きなカラー1色。ケア・ベースコート／トップコート込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">デザインコース</p><span class="price-time">約 120 分</span></div>
+            <p class="price-tag">&yen;11,000 <small>税込</small></p>
+            <p class="price-desc">アート4本まで。ケア込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">ハンド＋フット ワンカラー</p><span class="price-time">約 170 分</span></div>
+            <p class="price-tag">&yen;15,400 <small>税込</small></p>
+            <p class="price-desc">ハンドとフットを同日に。おふたつでおよそ1,100円お得です。</p>
+          </li>
+
+            </ul>
+          </div>
+          <div id="care" class="tab-panel" role="tabpanel" aria-labelledby="tab-care" hidden>
+            <ul class="price-list">
+          <li class="price-item">
+            <div><p class="price-name">ハンドケアのみ</p><span class="price-time">約 50 分</span></div>
+            <p class="price-tag">&yen;4,400 <small>税込</small></p>
+            <p class="price-desc">形づくり・甘皮ケア・保湿パック。ジェルは行いません。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">育爪ケアコース</p><span class="price-time">約 60 分</span></div>
+            <p class="price-tag">&yen;5,500 <small>税込</small></p>
+            <p class="price-desc">二枚爪・薄い爪の方向け。補強ベースとケアオイル仕上げ。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">他店オフ（ジェル）</p><span class="price-time">約 30 分</span></div>
+            <p class="price-tag">&yen;2,200 <small>税込</small></p>
+            <p class="price-desc">他店でお付けになったジェルのオフ。ケア込み。コースと同時の場合は1,100円。</p>
+          </li>
+
+            </ul>
+          </div>
+        </div>
+        <p class="menu-note">初めての方は、施術前のカウンセリング（約10分）を無料で承ります。お好みの画像やお手持ちの写真をお持ちいただくとスムーズです。</p>
+      </div>
+    </div>
+
+    <section class="section section-petal">
+      <div class="container-narrow">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Options</p>
+          <h2 class="section-title">オプション</h2>
+        </div>
+        <ul class="price-list option-grid reveal">
+          <li class="price-item">
+            <div><p class="price-name">パーツ追加（1個）</p></div>
+            <p class="price-tag">&yen;220 <small>税込</small></p>
+            <p class="price-desc">パール・スタッズ・ストーンなど。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">ミラー／マグネット</p></div>
+            <p class="price-tag">&yen;550 <small>税込</small></p>
+            <p class="price-desc">1本あたり。ひかりの質感を加えます。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">ロングチップ</p></div>
+            <p class="price-tag">&yen;1,650 <small>税込</small></p>
+            <p class="price-desc">10本まで。長さ出し・形づくり込み。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">ハンドパック</p></div>
+            <p class="price-tag">&yen;1,100 <small>税込</small></p>
+            <p class="price-desc">保湿パックで潤いを閉じ込めます。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">1本リペア</p></div>
+            <p class="price-tag">&yen;550 <small>税込</small></p>
+            <p class="price-desc">爪が欠けた、割れたときのお直し。</p>
+          </li>
+          <li class="price-item">
+            <div><p class="price-name">パラフィンパック</p></div>
+            <p class="price-tag">&yen;1,650 <small>税込</small></p>
+            <p class="price-desc">ハンド用。しっとりとなめらかに。</p>
+          </li>
+
+        </ul>
+        <p class="menu-note">お支払いは現金・各種カード・QR決済に対応（見本のためダミー表記）。コースの料金は2026年12月時点の想定です。</p>
+      </div>
+    </section>
+
+    <section class="section section-dark cta-band">
+      <div class="container-narrow reveal">
+        <p class="section-eyebrow">Reservation</p>
+        <h2 class="section-title">指先から、ご自身をいたわる時間を。</h2>
+        <p class="section-lead" style="margin-inline:auto;">ご予約・初回カウンセリングのご案内はこちらです。デザインが決まっていなくてもお気軽にどうぞ。</p>
+        <a class="btn btn-light" href="./reserve.html"><span>ご予約案内を見る</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">花影 <span class="font-en">HANAKAGE</span></p>
+          <address class="footer-address">
+            〒000-0000 琴浦市白河通り 4-6-12 花影ビル 2F<br>
+            TEL 000-000-0000<br>
+            Mail info@hanakage-sample.example
+          </address>
+        </div>
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            営業時間：10:00 – 19:00（最終受付 17:00）<br>
+            定休日：毎週水曜日・第2火曜日
+          </p>
+        </div>
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul>
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">メニュー・料金</a></li>
+            <li><a class="footer-nav-link" href="./gallery.html">ギャラリー</a></li>
+            <li><a class="footer-nav-link" href="./reserve.html">ご予約案内</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 HANAKAGE (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空店舗見本サイトです。実在の店舗・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sp-floating-bar" data-floating-bar>
+    <a class="sp-floating-btn" href="./menu.html">メニュー</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="./reserve.html">ご予約</a>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

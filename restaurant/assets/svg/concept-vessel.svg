@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="作家ものの黒備前平皿と粉引酒器、季節の枝葉の俯瞰アート">
+  <defs>
+    <linearGradient id="tableBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFEAE0"/>
+      <stop offset="55%" stop-color="#E4DDD0"/>
+      <stop offset="100%" stop-color="#D5CCB9"/>
+    </linearGradient>
+    <radialGradient id="bizenPlate" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#45403B"/>
+      <stop offset="55%" stop-color="#292623"/>
+      <stop offset="100%" stop-color="#191715"/>
+    </radialGradient>
+    <radialGradient id="kohikiCup" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="62%" stop-color="#EAE3D5"/>
+      <stop offset="100%" stop-color="#CFC4B0"/>
+    </radialGradient>
+    <radialGradient id="sakeLiquid" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F7F1E2"/>
+      <stop offset="100%" stop-color="#DFD2B7"/>
+    </radialGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="14" dy="22" stdDeviation="20" flood-color="#24201B" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#tableBg)"/>
+
+  <!-- Subtle architectural wood grain lines -->
+  <g stroke="#B5A891" stroke-width="1" opacity="0.22">
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="0" y1="760" x2="1200" y2="760"/>
+  </g>
+
+  <!-- Soft window light diagonal overlay -->
+  <polygon points="0,0 740,0 420,900 0,900" fill="#FFFFFF" opacity="0.18"/>
+
+  <!-- Main Kuro-Bizen flat ceramic plate (top-down) -->
+  <g filter="url(#dropShadow)">
+    <circle cx="470" cy="465" r="260" fill="url(#bizenPlate)"/>
+    <circle cx="470" cy="465" r="245" fill="none" stroke="#6E6458" stroke-width="1.2" opacity="0.4"/>
+    <circle cx="470" cy="465" r="196" fill="none" stroke="#141210" stroke-width="2" opacity="0.5"/>
+    <!-- Subtle potter wheel rings -->
+    <circle cx="470" cy="465" r="142" fill="none" stroke="#5E554B" stroke-width="0.7" opacity="0.32"/>
+    <circle cx="470" cy="465" r="88" fill="none" stroke="#5E554B" stroke-width="0.6" opacity="0.26"/>
+    <!-- Gold kintsugi accent on rim -->
+    <path d="M 650 282 L 622 318 L 605 335 L 584 368" fill="none" stroke="#BFA06C" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Small Kohiki Guinomi sake cup -->
+  <g filter="url(#dropShadow)">
+    <circle cx="855" cy="340" r="102" fill="url(#kohikiCup)"/>
+    <circle cx="855" cy="340" r="82" fill="url(#sakeLiquid)" stroke="#C6B89F" stroke-width="1"/>
+    <!-- Gentle light reflection crescent in sake -->
+    <path d="M 812 296 A 56 56 0 0 1 886 284" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.62"/>
+  </g>
+
+  <!-- Sculpted ceramic chopstick rest & cypress chopsticks -->
+  <g filter="url(#dropShadow)">
+    <rect x="752" y="608" width="66" height="26" rx="13" fill="#9E3E2B"/>
+    <rect x="650" y="612" width="380" height="7" rx="3.5" fill="#C9B38D"/>
+    <rect x="650" y="625" width="380" height="7" rx="3.5" fill="#BE9F73"/>
+  </g>
+
+  <!-- Seasonal botanical branch (Nanten / Japanese foliage) across the plate -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 275 380 C 375 415, 455 462, 595 545" fill="none" stroke="#4D4337" stroke-width="2.6"/>
+    <!-- Elegant stylized leaves -->
+    <path d="M 380 422 C 350 375, 395 335, 428 380 C 412 405, 396 416, 380 422 Z" fill="#465441"/>
+    <path d="M 438 456 C 468 408, 522 415, 502 458 C 482 470, 456 466, 438 456 Z" fill="#53644D"/>
+    <path d="M 426 458 C 385 480, 388 532, 432 516 C 446 496, 442 476, 426 458 Z" fill="#3C4A38"/>
+    <path d="M 518 498 C 546 462, 596 472, 578 510 C 558 518, 536 512, 518 498 Z" fill="#465441"/>
+    <!-- Subtle vermilion winter berries -->
+    <circle cx="482" cy="492" r="9.5" fill="#A63F2B"/>
+    <circle cx="479" cy="489" r="2.6" fill="#E39782" opacity="0.6"/>
+    <circle cx="504" cy="506" r="8" fill="#8E3221"/>
+    <circle cx="496" cy="476" r="7" fill="#B54B35"/>
+  </g>
+
+  <!-- Minimalist border -->
+  <rect x="34" y="34" width="1132" height="832" fill="none" stroke="#24221F" stroke-width="0.8" opacity="0.14"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="ディレクター 蒼井 律のミニマルポートレートイラスト">
+  <defs>
+    <linearGradient id="stAoiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7EAE5"/>
+      <stop offset="100%" stop-color="#D4DCD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#stAoiBg)"/>
+  <path d="M 85 690 L 85 280 A 215 215 0 0 1 515 280 L 515 690" fill="#F4F2EC" opacity="0.72"/>
+  <circle cx="430" cy="210" r="64" fill="#3D5A4C" opacity="0.16"/>
+
+  <!-- Minimalist portrait silhouette: Director Ritsu Aoi -->
+  <path d="M 110 750 C 138 612, 204 558, 300 558 C 396 558, 462 612, 490 750 Z" fill="#222624"/>
+  <!-- High minimalist turtleneck collar -->
+  <path d="M 248 564 L 248 492 L 352 492 L 352 564 C 324 584, 276 584, 248 564 Z" fill="#2B312E"/>
+  <!-- Neck & jaw -->
+  <path d="M 262 496 L 262 444 L 338 444 L 338 496 Z" fill="#EFE8DD"/>
+  <ellipse cx="300" cy="348" rx="84" ry="108" fill="#F3EDE3" stroke="#222523" stroke-width="1.3"/>
+  <!-- Clean center-parted dark hair -->
+  <path d="M 212 356 C 204 274, 240 212, 300 212 C 360 212, 396 274, 388 356 C 378 308, 356 274, 300 268 C 244 274, 222 308, 212 356 Z" fill="#1E2220"/>
+  <path d="M 214 334 C 210 388, 220 426, 232 454 C 228 408, 228 372, 236 336 Z" fill="#1E2220"/>
+  <path d="M 386 334 C 390 388, 380 426, 368 454 C 372 408, 372 372, 364 336 Z" fill="#1E2220"/>
+  <!-- Minimalist thin round eyeglasses & calm expression -->
+  <circle cx="268" cy="348" r="21" fill="none" stroke="#8A6447" stroke-width="1.5"/>
+  <circle cx="332" cy="348" r="21" fill="none" stroke="#8A6447" stroke-width="1.5"/>
+  <line x1="289" y1="348" x2="311" y2="348" stroke="#8A6447" stroke-width="1.4"/>
+  <path d="M 284 404 Q 300 410 316 404" fill="none" stroke="#5D635E" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Subtle scissor geometric emblem -->
+  <text x="48" y="64" fill="#3D5A4C" font-family="serif" font-size="14" letter-spacing="4">DIRECTOR</text>
+  <line x1="48" y1="78" x2="112" y2="78" stroke="#8A6447" stroke-width="1"/>
+</svg>

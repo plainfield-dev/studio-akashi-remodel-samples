@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ギャラリー｜ネイルアトリエ 花影（HANAKAGE）</title>
+  <meta name="description" content="シンプル・フラワー・ニュアンス・華やかのデザインカタログ。カテゴリで絞り込めます。花影（架空店舗）の見本サイト。">
+  <meta property="og:title" content="ギャラリー｜ネイルアトリエ 花影（HANAKAGE）">
+  <meta property="og:description" content="シンプル・フラワー・ニュアンス・華やかのデザインカタログ。カテゴリで絞り込めます。花影（架空店舗）の見本サイト。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="nail">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="ネイルアトリエ 花影 トップページ">
+        <img class="brand-mark" src="./assets/svg/logo-mark.svg" width="38" height="38" alt="">
+        <span class="brand-text">
+          <span class="brand-name">花影</span>
+          <span class="brand-sub">HANAKAGE</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html#concept">こだわり</a></li>
+          <li><a class="nav-link" href="./menu.html">メニュー・料金</a></li>
+          <li><a class="nav-link" href="./gallery.html" aria-current="page">ギャラリー</a></li>
+          <li><a class="nav-link" href="./index.html#access">店舗情報</a></li>
+        </ul>
+        <a class="header-cta" href="./reserve.html">ご予約</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="./index.html#concept"><span>こだわり</span><span class="drawer-link-en">Concept</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>メニュー・料金</span><span class="drawer-link-en">Menu</span></a></li>
+        <li><a class="drawer-link" href="./gallery.html"><span>ギャラリー</span><span class="drawer-link-en">Gallery</span></a></li>
+        <li><a class="drawer-link" href="./index.html#access"><span>店舗情報</span><span class="drawer-link-en">Access</span></a></li>
+      </ul>
+    </nav>
+    <div class="drawer-cta-wrap">
+      <a class="btn btn-light" href="./reserve.html"><span>ご予約案内へ</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <span class="hero-backdrop-word" aria-hidden="true">Lookbook</span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくず"><a href="./index.html">トップ</a><span aria-hidden="true">/</span><span>ギャラリー</span></nav>
+        <p class="section-eyebrow">Gallery</p>
+        <h1 class="page-hero-title">デザインギャラリー</h1>
+        <p class="section-lead">季節の花や光をモチーフにした定番デザインをご紹介します。気になるデザインを選ぶと、詳細と料金の目安が表示されます。</p>
+      </div>
+    </section>
+
+    <div class="section section-blush">
+      <div class="container">
+        <div class="filter-bar" data-filter-bar role="group" aria-label="デザインの絞り込み">
+          <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">すべて</button>
+          <button type="button" class="filter-chip" data-filter="simple" aria-pressed="false">シンプル</button>
+          <button type="button" class="filter-chip" data-filter="flower" aria-pressed="false">フラワー</button>
+          <button type="button" class="filter-chip" data-filter="nuance" aria-pressed="false">ニュアンス</button>
+          <button type="button" class="filter-chip" data-filter="glam" aria-pressed="false">華やか</button>
+        </div>
+        <p class="filter-status" data-filter-status role="status" aria-live="polite">8 件のデザインを表示中</p>
+        <ul class="design-grid">
+        <li class="design-card" data-design-card data-category="simple">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-01-milky.svg" data-alt="ミルキーヌードのネイルデザイン" data-cat="シンプル" data-title="ミルキーヌード" data-body="ミルクを溶かしたようなピンクベージュ。肌なじみがよく、オフィスにも冬のお出かけにも。" data-price="ワンカラー ¥7,700〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-01-milky.svg" width="400" height="500" alt="ミルキーヌードのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">シンプル</span><br><span class="design-name">ミルキーヌード</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="simple">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-02-gradient.svg" data-alt="ひかりのグラデーションのネイルデザイン" data-cat="シンプル" data-title="ひかりのグラデーション" data-body="根元から指先へ、淡く溶けていくグラデーション。伸びてきても目立ちにくく長持ちです。" data-price="グラデーション ¥8,800〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-02-gradient.svg" width="400" height="500" alt="ひかりのグラデーションのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">シンプル</span><br><span class="design-name">ひかりのグラデーション</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="flower">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-03-camellia.svg" data-alt="白椿のネイルデザイン" data-cat="フラワー" data-title="白椿" data-body="白い椿を指先に一輪。金の小さなしべが、静かな華やぎを添えます。" data-price="フラワーアート ¥9,900〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-03-camellia.svg" width="400" height="500" alt="白椿のネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">フラワー</span><br><span class="design-name">白椿</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="flower">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-04-lily.svg" data-alt="すずらんのネイルデザイン" data-cat="フラワー" data-title="すずらん" data-body="淡いグリーンに揺れるすずらん。春先の装いにも、落ち着いた季節にも似合う一枚。" data-price="フラワーアート ¥9,900〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-04-lily.svg" width="400" height="500" alt="すずらんのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">フラワー</span><br><span class="design-name">すずらん</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="nuance">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-05-marble.svg" data-alt="大理石ニュアンスのネイルデザイン" data-cat="ニュアンス" data-title="大理石ニュアンス" data-body="大理石の揺らぎに、金の細線をひとすじ。洗練された大人のニュアンスです。" data-price="ニュアンス ¥9,900〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-05-marble.svg" width="400" height="500" alt="大理石ニュアンスのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">ニュアンス</span><br><span class="design-name">大理石ニュアンス</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="nuance">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-06-mauve-french.svg" data-alt="くすみモーヴフレンチのネイルデザイン" data-cat="ニュアンス" data-title="くすみモーヴフレンチ" data-body="くすんだモーヴの先端ラインが、手元をすっと上品に見せるフレンチ。" data-price="フレンチ ¥8,800〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-06-mauve-french.svg" width="400" height="500" alt="くすみモーヴフレンチのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">ニュアンス</span><br><span class="design-name">くすみモーヴフレンチ</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="glam">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-07-champagne.svg" data-alt="シャンパンパールのネイルデザイン" data-cat="華やか" data-title="シャンパンパール" data-body="金箔とパールをちりばめた、ひかりをまとうシャンパンベージュ。記念日に。" data-price="パール・箔 ¥11,000〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-07-champagne.svg" width="400" height="500" alt="シャンパンパールのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">華やか</span><br><span class="design-name">シャンパンパール</span></span>
+          </button>
+        </li>
+        <li class="design-card" data-design-card data-category="glam">
+          <button type="button" class="design-trigger" data-design-trigger data-img="./assets/svg/design-08-night-sakura.svg" data-alt="夜桜ゴールドのネイルデザイン" data-cat="華やか" data-title="夜桜ゴールド" data-body="深いプラムに桜と金のラインを重ねて。夜の灯りに映える特別な一組です。" data-price="フルアート ¥12,100〜" aria-haspopup="dialog">
+            <span class="design-thumb"><img src="./assets/svg/design-08-night-sakura.svg" width="400" height="500" alt="夜桜ゴールドのネイルデザイン" loading="lazy"></span>
+            <span class="design-meta"><span class="design-cat">華やか</span><br><span class="design-name">夜桜ゴールド</span></span>
+          </button>
+        </li>
+        </ul>
+        <p class="menu-note">掲載のデザインはすべて見本用のオリジナルイラストです。実際の仕上がりは爪の形や色味により多少異なります。</p>
+      </div>
+    </div>
+
+    <section class="section section-dark cta-band">
+      <div class="container-narrow reveal">
+        <p class="section-eyebrow">Reservation</p>
+        <h2 class="section-title">指先から、ご自身をいたわる時間を。</h2>
+        <p class="section-lead" style="margin-inline:auto;">ご予約・初回カウンセリングのご案内はこちらです。デザインが決まっていなくてもお気軽にどうぞ。</p>
+        <a class="btn btn-light" href="./reserve.html"><span>ご予約案内を見る</span><svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">花影 <span class="font-en">HANAKAGE</span></p>
+          <address class="footer-address">
+            〒000-0000 琴浦市白河通り 4-6-12 花影ビル 2F<br>
+            TEL 000-000-0000<br>
+            Mail info@hanakage-sample.example
+          </address>
+        </div>
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            営業時間：10:00 – 19:00（最終受付 17:00）<br>
+            定休日：毎週水曜日・第2火曜日
+          </p>
+        </div>
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul>
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">メニュー・料金</a></li>
+            <li><a class="footer-nav-link" href="./gallery.html">ギャラリー</a></li>
+            <li><a class="footer-nav-link" href="./reserve.html">ご予約案内</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 HANAKAGE (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空店舗見本サイトです。実在の店舗・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sp-floating-bar" data-floating-bar>
+    <a class="sp-floating-btn" href="./menu.html">メニュー</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="./reserve.html">ご予約</a>
+  </div>
+
+  <div class="modal-backdrop" data-design-modal role="dialog" aria-modal="true" aria-labelledby="design-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-modal-close aria-label="閉じる">&times;</button>
+      <div class="modal-figure"><img src="./assets/svg/logo-mark.svg" width="400" height="500" alt="" data-modal-img></div>
+      <div class="modal-text">
+        <p class="design-cat" data-modal-cat></p>
+        <p id="design-modal-title" class="modal-heading" data-modal-title></p>
+        <p class="modal-body" data-modal-body></p>
+        <p class="modal-price" data-modal-price></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

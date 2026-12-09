@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="inst-haru">
+  <title id="inst-haru">K-POPダンス講師 水瀬ハル（架空）のイラストポートレート</title>
+  <rect width="400" height="400" fill="#231f33"/>
+  <polygon points="0,0 180,0 110,400 0,400" fill="#d94635" opacity="0.24"/>
+  <circle cx="318" cy="108" r="88" fill="#f0b443" opacity="0.22"/>
+  <!-- Long Sleek Hair Back -->
+  <path d="M118 164 C112 246, 108 320, 126 376 L274 376 C292 320, 288 246, 282 164 Z" fill="#171f2e"/>
+  <!-- Street Hoodie Shoulders -->
+  <path d="M84 400 C98 312, 146 286, 200 286 C254 286, 302 312, 316 400 Z" fill="#d94635"/>
+  <path d="M148 294 L200 338 L252 294" fill="none" stroke="#fcfaf5" stroke-width="5" stroke-linecap="round"/>
+  <line x1="184" y1="326" x2="184" y2="378" stroke="#fcfaf5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="216" y1="326" x2="216" y2="378" stroke="#fcfaf5" stroke-width="4" stroke-linecap="round"/>
+  <!-- Neck & Head -->
+  <rect x="181" y="232" width="38" height="60" rx="18" fill="#f6cfb5"/>
+  <ellipse cx="200" cy="182" rx="62" ry="72" fill="#f6cfb5"/>
+  <!-- Stylish Bangs & Accent Highlight -->
+  <path d="M136 174 C140 108, 260 108, 264 174 C244 152, 224 146, 204 156 C182 146, 156 154, 136 174 Z" fill="#171f2e"/>
+  <path d="M236 134 C258 158, 264 202, 262 248" fill="none" stroke="#f0b443" stroke-width="7" stroke-linecap="round"/>
+  <!-- Face -->
+  <g stroke="#142438" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <circle cx="176" cy="184" r="4" fill="#142438"/>
+    <circle cx="224" cy="184" r="4" fill="#142438"/>
+    <path d="M188 218 Q200 228 216 216" stroke="#c84c3d"/>
+  </g>
+</svg>

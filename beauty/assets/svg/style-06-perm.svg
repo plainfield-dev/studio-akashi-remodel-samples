@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="大人ニュアンスパーマ・ミディアムの無造作ウェーブアート">
+  <defs>
+    <linearGradient id="bg06" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE5DC"/>
+      <stop offset="100%" stop-color="#D7CFC1"/>
+    </linearGradient>
+    <linearGradient id="hair06" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#383430"/>
+      <stop offset="50%" stop-color="#232220"/>
+      <stop offset="100%" stop-color="#4A423B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#bg06)"/>
+  <circle cx="450" cy="480" r="290" fill="#F7F5F0" opacity="0.56"/>
+  <path d="M 120 1020 L 120 395 A 330 330 0 0 1 780 395 L 780 1020" fill="none" stroke="#3D5A4C" stroke-width="1.1" opacity="0.35"/>
+
+  <!-- Neck & shoulders -->
+  <path d="M 384 656 L 384 768 C 314 794, 240 842, 206 948 L 694 948 C 660 842, 586 794, 516 768 L 516 656 Z" fill="#F6F1E9" stroke="#222523" stroke-width="1.4"/>
+  <path d="M 290 948 C 344 872, 404 852, 450 864 C 496 852, 556 872, 610 948" fill="#222624" opacity="0.86"/>
+
+  <!-- Effortless Permed Medium Silhouette -->
+  <path d="M 254 780 C 210 732, 244 658, 224 584 C 204 510, 248 442, 258 370 C 270 282, 344 214, 450 214 C 556 214, 630 282, 642 370 C 652 442, 696 510, 676 584 C 656 658, 690 732, 646 780 C 606 814, 556 794, 532 760 C 500 792, 400 792, 368 760 C 344 794, 294 814, 254 780 Z" fill="url(#hair06)"/>
+
+  <!-- Face oval & airy curled fringe -->
+  <path d="M 358 432 C 354 522, 386 652, 450 652 C 514 652, 546 522, 542 432 C 512 400, 480 388, 450 388 C 420 388, 388 400, 358 432 Z" fill="#F6F1E9"/>
+  <path d="M 356 436 C 370 398, 404 380, 450 380 C 496 380, 530 398, 544 436 C 524 416, 504 422, 490 452 C 482 418, 466 410, 450 442 C 434 410, 418 418, 410 452 C 396 422, 376 416, 356 436 Z" fill="url(#hair06)" opacity="0.92"/>
+  <path d="M 400 518 Q 414 524 426 518" fill="none" stroke="#222523" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 474 518 Q 486 524 500 518" fill="none" stroke="#222523" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 436 594 Q 450 599 464 594" fill="none" stroke="#8A6447" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Loose sculptural perm wave ribbons -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 310 318 C 258 386, 308 456, 260 536 C 224 596, 296 668, 266 756" stroke="#C9A788" stroke-width="1.7" opacity="0.62"/>
+    <path d="M 342 356 C 296 430, 336 504, 298 584 C 266 650, 332 710, 316 778" stroke="#A8C0B1" stroke-width="1.3" opacity="0.52"/>
+    <path d="M 590 318 C 642 386, 592 456, 640 536 C 676 596, 604 668, 634 756" stroke="#C9A788" stroke-width="1.7" opacity="0.62"/>
+    <path d="M 558 356 C 604 430, 564 504, 602 584 C 634 650, 568 710, 584 778" stroke="#A8C0B1" stroke-width="1.3" opacity="0.52"/>
+  </g>
+
+  <text x="118" y="120" fill="#8A6447" font-family="serif" font-size="18" letter-spacing="5">STYLE 06 — PERM</text>
+  <text x="782" y="1010" text-anchor="end" fill="#5D635E" font-family="serif" font-size="16" letter-spacing="3.5">SOFT NUANCE PERM</text>
+</svg>

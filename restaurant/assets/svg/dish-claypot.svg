@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="炊きたての季節の土鍋ご飯と立ち上る湯気">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#2F2923"/>
+      <stop offset="60%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </radialGradient>
+    <radialGradient id="donabeRim" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#48413A"/>
+      <stop offset="65%" stop-color="#272320"/>
+      <stop offset="100%" stop-color="#151312"/>
+    </radialGradient>
+    <radialGradient id="riceBed" cx="45%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FBF7EE"/>
+      <stop offset="65%" stop-color="#ECE2CF"/>
+      <stop offset="100%" stop-color="#CFC0A4"/>
+    </radialGradient>
+    <linearGradient id="steamGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F2E9D8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#F6F3EC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F6F3EC" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shamoji" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFC8A0"/>
+      <stop offset="100%" stop-color="#B09062"/>
+    </linearGradient>
+    <filter id="steamBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg)"/>
+
+  <!-- Woven bamboo trivet under clay pot -->
+  <circle cx="570" cy="540" r="282" fill="none" stroke="#8C7351" stroke-width="14" stroke-dasharray="12 8" opacity="0.35"/>
+
+  <!-- Clay pot (Donabe) handles & body -->
+  <g filter="url(#shadow)">
+    <rect x="275" y="498" width="66" height="84" rx="22" fill="#2A2622" stroke="#53493F" stroke-width="1.2"/>
+    <rect x="800" y="498" width="66" height="84" rx="22" fill="#2A2622" stroke="#53493F" stroke-width="1.2"/>
+    <circle cx="570" cy="540" r="248" fill="url(#donabeRim)" stroke="#5A5046" stroke-width="2"/>
+    <circle cx="570" cy="540" r="206" fill="url(#riceBed)"/>
+  </g>
+
+  <!-- Subtle golden crispy okoge edge & sea bream flakes / mitsuba herbs -->
+  <circle cx="570" cy="540" r="198" fill="none" stroke="#C59C63" stroke-width="5" stroke-dasharray="28 18 14 22" opacity="0.52"/>
+
+  <!-- Stylized sea bream fillet & ginger julienne atop rice -->
+  <g transform="translate(465, 455)">
+    <path d="M 24 85 C 58 34, 152 24, 198 68 C 166 122, 74 132, 24 85 Z" fill="#E3CEB4" stroke="#B6926A" stroke-width="1.8"/>
+    <path d="M 52 72 Q 112 52 172 72" fill="none" stroke="#9B754E" stroke-width="1.5" opacity="0.55"/>
+    <!-- Fresh Mitsuba green leaves -->
+    <path d="M 96 62 C 84 42, 108 32, 114 54 Z" fill="#4E6F46"/>
+    <path d="M 118 58 C 134 40, 152 54, 132 68 Z" fill="#638558"/>
+    <path d="M 110 72 C 118 92, 94 98, 96 76 Z" fill="#46643F"/>
+    <!-- Fine ginger & yuzu zest threads -->
+    <line x1="78" y1="96" x2="104" y2="86" stroke="#E8C25B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="128" y1="92" x2="152" y2="84" stroke="#E8C25B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="88" y1="108" x2="118" y2="102" stroke="#F0D892" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle rice grain texture highlights -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <ellipse cx="455" cy="485" rx="6" ry="3" transform="rotate(24 455 485)"/>
+    <ellipse cx="495" cy="618" rx="6" ry="3" transform="rotate(-18 495 618)"/>
+    <ellipse cx="645" cy="625" rx="6" ry="3" transform="rotate(35 645 625)"/>
+    <ellipse cx="688" cy="492" rx="6" ry="3" transform="rotate(-28 688 492)"/>
+    <ellipse cx="568" cy="402" rx="6" ry="3" transform="rotate(12 568 402)"/>
+    <ellipse cx="578" cy="664" rx="6" ry="3" transform="rotate(-10 578 664)"/>
+  </g>
+
+  <!-- Hinoki wooden rice paddle (Shamoji) resting on right -->
+  <g transform="translate(815, 295) rotate(28)" filter="url(#shadow)">
+    <path d="M 48 0 C 82 0, 96 58, 86 128 C 78 168, 62 184, 58 242 L 56 355 C 56 368, 40 368, 40 355 L 38 242 C 34 184, 18 168, 10 128 C 0 58, 14 0, 48 0 Z" fill="url(#shamoji)"/>
+  </g>
+
+  <!-- Billowing warm steam rising upwards -->
+  <g filter="url(#steamBlur)">
+    <path d="M 495 450 C 445 340, 535 255, 488 145 C 468 95, 502 55, 490 15" fill="none" stroke="url(#steamGrad)" stroke-width="44" stroke-linecap="round"/>
+    <path d="M 610 435 C 668 330, 578 235, 628 125 C 652 72, 616 38, 632 5" fill="none" stroke="url(#steamGrad)" stroke-width="52" stroke-linecap="round"/>
+  </g>
+  <path d="M 556 420 C 532 330, 584 260, 558 175" fill="none" stroke="#F4ECDC" stroke-width="1.3" opacity="0.26" stroke-linecap="round"/>
+
+  <!-- Subtle editorial corner hairlines -->
+  <path d="M 52 84 V 52 H 84 M 1116 52 H 1148 V 84 M 52 816 V 848 H 84 M 1116 848 H 1148 V 816" fill="none" stroke="#A68B5B" stroke-width="1" opacity="0.4"/>
+</svg>

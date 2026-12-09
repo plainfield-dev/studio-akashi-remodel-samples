@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お品書き｜炭火と旬菜 宵凪（YOINAGI）</title>
+  <meta name="description" content="炭火と旬菜 宵凪のお品書き。季節のおまかせコース、昼の炭火御膳、炭火焼き・お造り・土鍋ご飯、純米酒と自然派ワインのご案内（Studio AKASHI 見本サイト）。">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="restaurant">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--solid" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="炭火と旬菜 宵凪 トップページ">
+        <svg class="brand-mark" viewBox="0 0 120 120" width="34" height="34" aria-hidden="true">
+          <path d="M 60 12 A 48 48 0 1 1 24 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="60" cy="60" r="40" fill="none" stroke="#8C7351" stroke-width="1" opacity="0.78"/>
+          <path d="M 28 74 Q 44 68 60 74 T 92 74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="60" cy="46" r="11" fill="#9E3E2B"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">宵凪</span>
+          <span class="brand-sub">YOINAGI</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="./index.html#concept">こだわり</a></li>
+          <li><a class="nav-link" href="./index.html#signature">季節の逸品</a></li>
+          <li><a class="nav-link" href="./menu.html" aria-current="page">お品書き</a></li>
+          <li><a class="nav-link" href="./index.html#space">空間と器</a></li>
+          <li><a class="nav-link" href="./index.html#access">店舗情報</a></li>
+        </ul>
+        <a class="header-cta" href="./reserve.html">ご予約</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="./index.html#concept"><span>こだわり</span><span class="drawer-link-en">Philosophy</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>お品書き</span><span class="drawer-link-en">Menu</span></a></li>
+        <li><a class="drawer-link" href="./index.html#space"><span>空間と器</span><span class="drawer-link-en">Space</span></a></li>
+        <li><a class="drawer-link" href="./index.html#access"><span>店舗情報</span><span class="drawer-link-en">Access</span></a></li>
+      </ul>
+    </nav>
+    <div class="drawer-cta-wrap">
+      <a class="btn btn-light" href="./reserve.html">
+        <span>Web予約へ進む</span>
+        <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="./index.html">トップ</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">お品書き</span>
+        </nav>
+        <p class="section-eyebrow">Seasonal Menu</p>
+        <h1 class="page-hero-title">お品書き</h1>
+        <p class="page-hero-lead">
+          その日の海と畑の表情に耳を澄ませ、備長炭と一番出汁で仕立てる季節の献立。<br>
+          仕入れ状況により内容が一部変わる場合がございます。表示価格はすべて税込です。
+        </p>
+      </div>
+    </section>
+
+    <!-- Sticky Category Subnav -->
+    <nav class="subnav-bar" aria-label="お品書きカテゴリ移動">
+      <div class="container">
+        <ul class="subnav-list">
+          <li><a class="subnav-link" href="#dinner-course">夜のおまかせコース</a></li>
+          <li><a class="subnav-link" href="#lunch">昼の炭火御膳</a></li>
+          <li><a class="subnav-link" href="#alacarte">炭火・一品料理</a></li>
+          <li><a class="subnav-link" href="#drinks">和酒・自然派ワイン</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Dinner Courses -->
+    <section id="dinner-course" class="section section-washi">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Dinner Course</p>
+          <h2 class="section-title">夜のおまかせコース</h2>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-panel course-panel--featured reveal">
+            <div class="course-panel-head">
+              <h3 class="course-name">宵凪 季節のおまかせ（全8品）</h3>
+              <span class="course-price">¥7,800</span>
+            </div>
+            <ul class="course-items">
+              <li><span class="course-item-label">先付</span><span>聖護院蕪のすり流し 柚子の香り</span></li>
+              <li><span class="course-item-label">八寸</span><span>季節の酒肴三種盛り合わせ</span></li>
+              <li><span class="course-item-label">お造り</span><span>近海旬魚三種と鰆の炭炙り</span></li>
+              <li><span class="course-item-label">お椀</span><span>一番出汁の真丈椀 旬菜添え</span></li>
+              <li><span class="course-item-label">炭火 魚</span><span>本日の鮮魚 備長炭塩焼き</span></li>
+              <li><span class="course-item-label">炭火 肉</span><span>黒毛和牛イチボ炭火焼きと焼き根菜</span></li>
+              <li><span class="course-item-label">お食事</span><span>真鯛と新生姜の土鍋炊き込みご飯・赤出汁</span></li>
+              <li><span class="course-item-label">甘味</span><span>自家製ほうじ茶の冷菓</span></li>
+            </ul>
+            <p class="course-footnote">※当日16時までご予約可能。二名様より承ります。</p>
+          </article>
+
+          <article class="course-panel reveal reveal-delay-1">
+            <div class="course-panel-head">
+              <h3 class="course-name">特選 炭火と旬味（全9品）</h3>
+              <span class="course-price">¥11,000</span>
+            </div>
+            <ul class="course-items">
+              <li><span class="course-item-label">先付</span><span>炙り雲丹と湯葉の出汁ジュレ</span></li>
+              <li><span class="course-item-label">八寸</span><span>季節の酒肴五種盛り合わせ</span></li>
+              <li><span class="course-item-label">お造り</span><span>近海特選五種盛り 本山葵添え</span></li>
+              <li><span class="course-item-label">お椀</span><span>甘鯛と季節茸の清汁仕立て</span></li>
+              <li><span class="course-item-label">炭火 魚</span><span>喉黒の備長炭焼き 酢橘おろし</span></li>
+              <li><span class="course-item-label">箸休め</span><span>季節果実の白和え</span></li>
+              <li><span class="course-item-label">炭火 肉</span><span>黒毛和牛シャトーブリアン炭火焼き</span></li>
+              <li><span class="course-item-label">お食事</span><span>ずわい蟹と三つ葉の特選土鍋ご飯</span></li>
+              <li><span class="course-item-label">甘味</span><span>季節の水菓子とお薄（抹茶）</span></li>
+            </ul>
+            <p class="course-footnote">※仕入れの都合上、前日20時までの要予約となります。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lunch -->
+    <section id="lunch" class="section section-stone">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">Lunch（Wed – Sun）</p>
+          <h2 class="section-title">昼の炭火御膳</h2>
+          <p class="section-lead">11:30 – 14:30（L.O. 13:45）。炊きたての土鍋白飯と備長炭焼きの主菜で、静かな昼のひとときを。</p>
+        </div>
+
+        <ul class="menu-list reveal reveal-delay-1" style="margin-top: 36px;">
+          <li class="menu-item">
+            <span class="menu-item-name">季節の炭焼き魚御膳</span>
+            <span class="menu-item-price">¥2,600</span>
+            <p class="menu-item-desc">本日の備長炭焼き鮮魚・お造り二種・季節小鉢三品・土鍋白飯・赤出汁・香の物</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">丹波地鶏もも肉の炭火焼き御膳</span>
+            <span class="menu-item-price">¥2,400</span>
+            <p class="menu-item-desc">皮目をパリッと焼き上げた地鶏を自家製柚子胡椒と炭塩で。小鉢三品・土鍋白飯・赤出汁付き</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">昼のミニおまかせコース（全6品・要予約）</span>
+            <span class="menu-item-price">¥4,800</span>
+            <p class="menu-item-desc">お顔合わせや少し贅沢な週末ランチに。前菜・お造り・炭火焼き二種・季節の土鍋ご飯・甘味</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- A la carte -->
+    <section id="alacarte" class="section section-washi">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">A La Carte</p>
+          <h2 class="section-title">炭火・一品料理</h2>
+          <p class="section-lead">夜のカウンターではお好きな一皿と一杯からご注文いただけます。</p>
+        </div>
+
+        <ul class="menu-list reveal reveal-delay-1" style="margin-top: 36px;">
+          <li class="menu-item">
+            <span class="menu-item-name">近海旬魚のお造り五種盛り合わせ（一人前）</span>
+            <span class="menu-item-price">¥1,980</span>
+            <p class="menu-item-desc">熟成白身・本鮪赤身・鰆炭炙りなど、その朝の最良の五種</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">黒毛和牛イチボの備長炭焼き</span>
+            <span class="menu-item-price">¥3,400</span>
+            <p class="menu-item-desc">自家製炭塩・藻塩・生黒胡椒・季節の焼き根菜添え</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">喉黒の備長炭塩焼き</span>
+            <span class="menu-item-price">¥2,900</span>
+            <p class="menu-item-desc">遠火で旨味を閉じ込めたふっくらとした焼き上がり</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">有機蓮根と百合根の炭焼き 味噌バーニャ</span>
+            <span class="menu-item-price">¥1,250</span>
+            <p class="menu-item-desc">白味噌と胡麻油で仕上げた和の温ソースとともに</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">一番出汁のだし巻き玉子 いくら添え</span>
+            <span class="menu-item-price">¥1,380</span>
+            <p class="menu-item-desc">たっぷりの昆布鰹出汁を含ませてふわりと焼き上げます</p>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item-name">真鯛と新生姜の土鍋炊き込みご飯（二合）</span>
+            <span class="menu-item-price">¥2,600</span>
+            <p class="menu-item-desc">ご注文後に生米から炊き上げます（約35分）。お持ち帰り包み対応</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Drinks -->
+    <section id="drinks" class="section section-dark">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">Sake, Natural Wine &amp; Tea</p>
+          <h2 class="section-title">和酒・自然派ワイン・お茶</h2>
+          <p class="section-lead">出汁と炭の香りに寄り添う銘柄を、店主が全国各地の小規模蔵・ワイナリーから厳選しています。</p>
+        </div>
+
+        <ul class="menu-list reveal reveal-delay-1" style="margin-top: 36px; border-top-color: var(--line-on-dark);">
+          <li class="menu-item" style="border-bottom-color: var(--line-on-dark);">
+            <span class="menu-item-name">五杯ペアリング（和酒×自然派ワイン）</span>
+            <span class="menu-item-price" style="color: var(--accent-ochre-dark);">¥4,400</span>
+            <p class="menu-item-desc" style="color: var(--ink-on-dark-muted);">コースの各皿に合わせて温度・酒器を変えてご提供いたします</p>
+          </li>
+          <li class="menu-item" style="border-bottom-color: var(--line-on-dark);">
+            <span class="menu-item-name">純米・生酛・山廃 各種（半合 / 一合）</span>
+            <span class="menu-item-price" style="color: var(--accent-ochre-dark);">¥680 / ¥1,280 –</span>
+            <p class="menu-item-desc" style="color: var(--ink-on-dark-muted);">冷酒・常温・錫ちろりのぬる燗まで、お好みの温度帯でお楽しみください</p>
+          </li>
+          <li class="menu-item" style="border-bottom-color: var(--line-on-dark);">
+            <span class="menu-item-name">自然派ワイン グラス（白・オレンジ・赤）</span>
+            <span class="menu-item-price" style="color: var(--accent-ochre-dark);">¥1,100 –</span>
+            <p class="menu-item-desc" style="color: var(--ink-on-dark-muted);">ボトルワイン（¥6,800〜）もセラーに約40種ご用意しております</p>
+          </li>
+          <li class="menu-item" style="border-bottom-color: var(--line-on-dark);">
+            <span class="menu-item-name">自家製 燻製山椒ハイボール ／ クラフトジン</span>
+            <span class="menu-item-price" style="color: var(--accent-ochre-dark);">¥920 –</span>
+            <p class="menu-item-desc" style="color: var(--ink-on-dark-muted);">和ボタニカルと季節柑橘を用いた爽やかな食中酒</p>
+          </li>
+          <li class="menu-item" style="border-bottom-color: var(--line-on-dark);">
+            <span class="menu-item-name">ノンアルコール茶ペアリング（四杯）</span>
+            <span class="menu-item-price" style="color: var(--accent-ochre-dark);">¥3,200</span>
+            <p class="menu-item-desc" style="color: var(--ink-on-dark-muted);">水出し玉露・釜炒り番茶・焙煎ほうじ茶・季節果実のボタニカルティー</p>
+          </li>
+        </ul>
+
+        <div class="reveal" style="margin-top: 48px;">
+          <a class="btn btn-light" href="./reserve.html">
+            <span>この献立でお席を予約する</span>
+            <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 120 120" width="36" height="36" aria-hidden="true">
+              <path d="M 60 12 A 48 48 0 1 1 24 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="40" fill="none" stroke="#B89B6A" stroke-width="1" opacity="0.78"/>
+              <path d="M 28 74 Q 44 68 60 74 T 92 74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="60" cy="46" r="11" fill="#9E3E2B"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">炭火と旬菜 宵凪</span>
+              <span class="brand-sub">SUMIBI &amp; SEASONAL CUISINE YOINAGI</span>
+            </div>
+          </div>
+          <address class="footer-address">
+            〒000-0000 港南市潮見町 2-14-8 翠ビル 1F<br>
+            TEL 000-000-0000 ／ Mail info@yoinagi-sample.example
+          </address>
+        </div>
+
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            ランチ：11:30 – 14:30（L.O. 13:45 / 水〜日）<br>
+            ディナー：17:30 – 23:00（L.O. 22:00）<br>
+            定休日：毎週火曜日・第3水曜日
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-nav-list">
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">お品書き</a></li>
+            <li><a class="footer-nav-link" href="./reserve.html">ご予約・お問い合わせ</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 YOINAGI (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空店舗見本サイトです。実在の店舗・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Bar -->
+  <div class="sp-floating-bar" data-floating-bar aria-label="クイック操作">
+    <a class="sp-floating-btn" href="./index.html">トップへ</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="./reserve.html">Web予約</a>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

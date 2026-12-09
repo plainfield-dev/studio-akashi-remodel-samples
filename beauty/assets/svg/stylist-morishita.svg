@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-label="クリエイティブスタイリスト 森下 栞のミニマルポートレートイラスト">
+  <defs>
+    <linearGradient id="stMoriBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2ECE4"/>
+      <stop offset="100%" stop-color="#E4DACB"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#stMoriBg)"/>
+  <path d="M 85 690 L 85 280 A 215 215 0 0 1 515 280 L 515 690" fill="#FAF8F3" opacity="0.74"/>
+  <circle cx="176" cy="224" r="72" fill="#C9A788" opacity="0.22"/>
+
+  <!-- Minimalist portrait silhouette: Creative Stylist Shiori Morishita -->
+  <path d="M 118 750 C 146 616, 212 562, 300 562 C 388 562, 454 616, 482 750 Z" fill="#3D5A4C"/>
+  <path d="M 248 564 C 266 594, 334 594, 352 564 L 336 480 L 264 480 Z" fill="#F5EFE6"/>
+
+  <!-- Soft shoulder-length warm brown hair -->
+  <path d="M 192 504 C 188 386, 204 222, 300 212 C 396 222, 412 386, 408 504 C 386 520, 360 518, 344 504 L 344 352 L 256 352 L 256 504 C 240 518, 214 520, 192 504 Z" fill="#524034"/>
+  <!-- Face -->
+  <ellipse cx="300" cy="348" rx="80" ry="102" fill="#F5EFE6" stroke="#222523" stroke-width="1.2"/>
+  <!-- Sheer bangs -->
+  <path d="M 224 316 C 248 266, 352 266, 376 316 C 350 296, 326 292, 300 302 C 274 292, 250 296, 224 316 Z" fill="#524034"/>
+  <!-- Gentle expression & pearl earring -->
+  <path d="M 262 346 Q 274 352 286 346" fill="none" stroke="#362C25" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 314 346 Q 326 352 338 346" fill="none" stroke="#362C25" stroke-width="1.3" stroke-linecap="round"/>
+  <path d="M 284 402 Q 300 412 316 402" fill="none" stroke="#8A6447" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="220" cy="396" r="5" fill="#FAF8F3" stroke="#8A6447" stroke-width="1"/>
+  <circle cx="380" cy="396" r="5" fill="#FAF8F3" stroke="#8A6447" stroke-width="1"/>
+
+  <text x="48" y="64" fill="#8A6447" font-family="serif" font-size="14" letter-spacing="4">CREATIVE STYLIST</text>
+  <line x1="48" y1="78" x2="112" y2="78" stroke="#3D5A4C" stroke-width="1"/>
+</svg>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ネイルアトリエ 花影（HANAKAGE）｜大人のためのネイルサロン</title>
+<meta name="description" content="季節の花や木漏れ日をモチーフに、ひとりひとりの手元に似合う一組をご提案する、完全予約制のネイルアトリエです。">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: 'rgb(var(--paper) / <alpha-value>)',
+        cream: 'rgb(var(--cream) / <alpha-value>)',
+        ink: 'rgb(var(--ink) / <alpha-value>)',
+        inksoft: 'rgb(var(--ink-soft) / <alpha-value>)',
+        rose: 'rgb(var(--rose) / <alpha-value>)',
+        rosedeep: 'rgb(var(--rose-deep) / <alpha-value>)',
+        rosepale: 'rgb(var(--rose-pale) / <alpha-value>)',
+        sage: 'rgb(var(--sage) / <alpha-value>)',
+        sagedark: 'rgb(var(--sage-dark) / <alpha-value>)',
+        gold: 'rgb(var(--gold) / <alpha-value>)',
+        line: 'rgb(var(--line) / <alpha-value>)'
+      },
+      fontFamily: {
+        display: ['var(--font-display)'],
+        body: ['var(--font-body)']
+      }
+    }
+  }
+}
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+/* Hallmark · v2.0.0 · stamp — shape: editorial split hero, job: book, genre: editorial, theme: custom botanical paper (warm white, deep rose, sage), signature: vertical 花影 wordmark beside the hero illustration */
+/* critique: no eyebrows, no tracked caps, no card rows, no gradient washes; the page is built from the salon's own anatomy — concept prose, a numbered index of care, a price list, a gallery, the artists, access — and ends on the booking action */
+:root{
+  --paper: 251 247 240;
+  --cream: 244 236 224;
+  --ink: 51 45 38;
+  --ink-soft: 92 82 70;
+  --rose: 156 84 98;
+  --rose-deep: 128 62 76;
+  --rose-pale: 243 226 222;
+  --sage: 125 140 111;
+  --sage-dark: 79 94 62;
+  --gold: 168 134 63;
+  --line: 216 203 186;
+  --font-display: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
+}
+html, body{ overflow-x: clip; }
+body{ background: rgb(var(--paper)); color: rgb(var(--ink)); font-family: var(--font-body); }
+::selection{ background: rgb(var(--rose-pale)); }
+a, button{ -webkit-tap-highlight-color: transparent; }
+:focus-visible{ outline: 3px solid rgb(var(--rose)); outline-offset: 3px; border-radius: 4px; }
+
+/* — motion (Motion / Magic UI の考え方を CSS で再現) — */
+@keyframes rise-in{ from{ opacity: 0; transform: translateY(34px); filter: blur(6px); } to{ opacity: 1; transform: translateY(0); filter: blur(0); } }
+.hero-in{ animation: rise-in .9s cubic-bezier(.22,.8,.3,1) both; }
+.hero-in-d1{ animation-delay: .12s; } .hero-in-d2{ animation-delay: .26s; } .hero-in-d3{ animation-delay: .42s; }
+.reveal{ opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s cubic-bezier(.22,.8,.3,1); }
+.reveal.in{ opacity: 1; transform: translateY(0); }
+@keyframes marquee-x{ from{ transform: translateX(0); } to{ transform: translateX(-50%); } }
+.marquee-track{ animation: marquee-x 36s linear infinite; }
+@keyframes drift{ 0%,100%{ transform: translateY(0) rotate(0deg); } 50%{ transform: translateY(-12px) rotate(3deg); } }
+.drift{ animation: drift 7s ease-in-out infinite; }
+.btn-shine{ position: relative; overflow: hidden; }
+.btn-shine::after{ content:""; position:absolute; inset:0; background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.45) 50%, transparent 60%); transform: translateX(-120%); transition: transform .7s ease; }
+.btn-shine:hover::after{ transform: translateX(120%); }
+.menu-row{ transition: background-color .35s ease, transform .35s ease; }
+.menu-row:hover{ background: rgb(var(--cream)); transform: translateX(6px); }
+.lift{ transition: transform .45s cubic-bezier(.22,.8,.3,1), box-shadow .45s ease; }
+.lift:hover{ transform: translateY(-6px); box-shadow: 0 22px 40px -18px rgba(51,45,38,.28); }
+.snap-track{ scroll-snap-type: x mandatory; scrollbar-width: none; }
+.snap-track::-webkit-scrollbar{ display: none; }
+.snap-track > *{ scroll-snap-align: center; }
+.v-text{ writing-mode: vertical-rl; }
+@media (prefers-reduced-motion: reduce){
+  .hero-in, .marquee-track, .drift{ animation: none; }
+  .reveal{ opacity: 1; transform: none; transition: none; }
+  .btn-shine::after{ display: none; }
+  html{ scroll-behavior: auto; }
+}
+html{ scroll-behavior: smooth; }
+</style>
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="nail" class="font-body antialiased">
+
+<header class="max-w-6xl mx-auto px-5 sm:px-8 pt-6 pb-2 flex items-center justify-between gap-4">
+  <a href="#" class="flex items-baseline gap-3">
+    <span class="font-display font-bold text-3xl tracking-wide">花影</span>
+    <span class="text-sm text-inksoft">ネイルアトリエ</span>
+  </a>
+  <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="主な案内">
+    <a class="hover:text-rosedeep transition-colors" href="#concept">コンセプト</a>
+    <a class="hover:text-rosedeep transition-colors" href="#menu">メニュー</a>
+    <a class="hover:text-rosedeep transition-colors" href="#artists">ネイリスト</a>
+    <a class="hover:text-rosedeep transition-colors" href="#access">店舗情報</a>
+  </nav>
+  <a href="./reserve.html" class="btn-shine inline-flex items-center gap-2 bg-rose text-white font-bold rounded-full px-5 py-2.5 text-[15px] shadow-lg shadow-rose/25 hover:bg-rosedeep transition-colors">
+    <i data-lucide="calendar-check" class="w-4.5 h-4.5 w-5 h-5"></i>ご予約
+  </a>
+</header>
+
+<main>
+  <!-- ヒーロー：非対称スプリット＋縦書きの店名がシグネチャ -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-10 pb-14">
+    <div class="grid md:grid-cols-12 gap-8 md:gap-6 items-center">
+      <div class="md:col-span-6 relative z-10">
+        <h1 class="hero-in font-display font-bold text-[2.3rem] leading-[1.3] sm:text-6xl sm:leading-[1.2]">
+          指先に、<br>やわらかな花影を。
+        </h1>
+        <p class="hero-in hero-in-d1 mt-6 text-[17px] leading-relaxed text-inksoft max-w-md">
+          季節の花や木漏れ日をモチーフに、ひとりひとりの手元に似合う一組をご提案する、完全予約制のネイルアトリエです。
+        </p>
+        <div class="hero-in hero-in-d2 mt-8 flex flex-wrap items-center gap-4">
+          <a href="./reserve.html" class="btn-shine inline-flex items-center gap-2 bg-rose text-white font-bold rounded-full px-7 py-3.5 text-base shadow-xl shadow-rose/30 hover:bg-rosedeep transition-colors">
+            <i data-lucide="calendar-heart" class="w-5 h-5"></i>ご予約案内を見る
+          </a>
+          <a href="#menu" class="inline-flex items-center gap-2 font-bold text-rosedeep px-2 py-3 hover:gap-3.5 transition-all">
+            メニューを見る<i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+        </div>
+        <ul class="hero-in hero-in-d3 mt-10 space-y-3 text-[15.5px] font-medium">
+          <li class="flex items-center gap-3"><i data-lucide="door-closed" class="w-5 h-5 text-sagedark"></i>完全予約制・個室風ブース</li>
+          <li class="flex items-center gap-3"><i data-lucide="receipt-text" class="w-5 h-5 text-sagedark"></i>定額コースで明朗会計</li>
+          <li class="flex items-center gap-3"><i data-lucide="heart-handshake" class="w-5 h-5 text-sagedark"></i>爪にやさしいケア重視</li>
+        </ul>
+      </div>
+      <div class="md:col-span-6 relative">
+        <div class="hero-in hero-in-d1 relative ml-auto w-[92%] sm:w-[84%]">
+          <img id="hero-img" src="./assets/svg/hero-nail.svg" alt="柔らかな光の背景に、ニュアンスカラーのネイルチップと繊細なボタニカル線画を配した花影のメインビジュアル" class="w-full rounded-t-[999px] rounded-b-[28px] shadow-2xl shadow-rose/20 will-change-transform">
+          <span class="v-text font-display font-bold text-2xl sm:text-3xl text-rosedeep absolute -left-9 sm:-left-12 top-6 tracking-[.35em] select-none" aria-hidden="true">花影</span>
+          <i data-lucide="flower-2" class="drift w-10 h-10 text-rose absolute -right-3 -top-3 bg-paper rounded-full p-1.5 shadow-md"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流れる帯（Magic UI の marquee の考え方） -->
+  <div class="bg-sagedark text-paper py-3.5 overflow-hidden" aria-hidden="true">
+    <div class="marquee-track flex whitespace-nowrap gap-0 w-max">
+      <div class="flex items-center gap-8 pr-8 font-display text-lg">
+        <span>季節の花</span><i data-lucide="flower" class="w-4 h-4"></i>
+        <span>木漏れ日</span><i data-lucide="sun" class="w-4 h-4"></i>
+        <span>ニュアンスカラー</span><i data-lucide="palette" class="w-4 h-4"></i>
+        <span>フラワーアート</span><i data-lucide="flower-2" class="w-4 h-4"></i>
+        <span>育爪ケア</span><i data-lucide="leaf" class="w-4 h-4"></i>
+        <span>完全予約制</span><i data-lucide="calendar-check" class="w-4 h-4"></i>
+      </div>
+      <div class="flex items-center gap-8 pr-8 font-display text-lg">
+        <span>季節の花</span><i data-lucide="flower" class="w-4 h-4"></i>
+        <span>木漏れ日</span><i data-lucide="sun" class="w-4 h-4"></i>
+        <span>ニュアンスカラー</span><i data-lucide="palette" class="w-4 h-4"></i>
+        <span>フラワーアート</span><i data-lucide="flower-2" class="w-4 h-4"></i>
+        <span>育爪ケア</span><i data-lucide="leaf" class="w-4 h-4"></i>
+        <span>完全予約制</span><i data-lucide="calendar-check" class="w-4 h-4"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- コンセプト：編集記事型 -->
+  <section id="concept" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+    <div class="grid md:grid-cols-12 gap-10 items-start">
+      <div class="md:col-span-7 reveal">
+        <h2 class="font-display font-bold text-3xl sm:text-[2.6rem] leading-snug">飾りすぎない、<br>ゆるやかな華やぎ。</h2>
+        <p class="mt-7 text-[17px] leading-[1.95] text-inksoft">
+          「花影（はなかげ）」とは、花の下にできるやわらかな影のこと。主張しすぎず、けれど目にした人がふと心をゆるめる。そんな佇まいを、爪先に託しました。
+        </p>
+        <p class="mt-5 text-[17px] leading-[1.95] text-inksoft">
+          お仕事や家事の合間にも気持ちよく過ごしていただけるよう、シンプルで上品なデザインを得意としています。もちろん、特別な日のための華やかな一組もお任せください。
+        </p>
+      </div>
+      <figure class="md:col-span-5 reveal">
+        <img src="./assets/svg/concept-botanical.svg" alt="淡い緑の枝と白い花を描いたボタニカルのイラスト" class="lift w-full rounded-[28px] shadow-xl shadow-sage/20" loading="lazy">
+        <figcaption class="mt-3 text-sm text-inksoft flex items-center gap-2"><i data-lucide="leaf" class="w-4 h-4 text-sagedark"></i>季節の花と木漏れ日が、デザインの源です</figcaption>
+      </figure>
+    </div>
+
+    <!-- こだわり：カードではなく番号付きの索引 -->
+    <ol class="mt-16 sm:mt-20 border-t border-line">
+      <li class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-start">
+        <span class="sm:col-span-2 font-display font-bold text-4xl text-rose">01</span>
+        <h3 class="sm:col-span-3 font-display font-bold text-xl flex items-center gap-2.5"><i data-lucide="shield-check" class="w-6 h-6 text-sagedark shrink-0"></i>爪を守るケアから</h3>
+        <p class="sm:col-span-7 text-[16.5px] leading-[1.9] text-inksoft">施術の前に甘皮と表面を丁寧に整え、必要以上に削りません。ジェルのオフも専用の手順で行います。</p>
+      </li>
+      <li class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-start">
+        <span class="sm:col-span-2 font-display font-bold text-4xl text-rose">02</span>
+        <h3 class="sm:col-span-3 font-display font-bold text-xl flex items-center gap-2.5"><i data-lucide="palette" class="w-6 h-6 text-sagedark shrink-0"></i>似合わせの提案</h3>
+        <p class="sm:col-span-7 text-[16.5px] leading-[1.9] text-inksoft">手の形や肌のトーン、普段のお洋服を伺い、長く気に入っていただける色と形をご一緒に選びます。</p>
+      </li>
+      <li class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-start">
+        <span class="sm:col-span-2 font-display font-bold text-4xl text-rose">03</span>
+        <h3 class="sm:col-span-3 font-display font-bold text-xl flex items-center gap-2.5"><i data-lucide="receipt-text" class="w-6 h-6 text-sagedark shrink-0"></i>明朗な定額コース</h3>
+        <p class="sm:col-span-7 text-[16.5px] leading-[1.9] text-inksoft">オフ代やケア代込みのコース料金。当日の追加は、ご希望をうかがってからのみご案内します。</p>
+      </li>
+    </ol>
+    <figure class="reveal mt-10 flex items-center gap-5">
+      <img src="./assets/svg/concept-care.svg" alt="ネイルオイルの小瓶と花びらを描いたケアのイラスト" class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover shadow-lg shadow-rose/20 shrink-0" loading="lazy">
+      <p class="font-display text-lg sm:text-xl leading-relaxed">仕上げのオイルまで、<br class="sm:hidden">手元をいたわる手順で。</p>
+    </figure>
+  </section>
+
+  <!-- メニュー：カードではなく価格表 -->
+  <section id="menu" class="bg-cream/60 py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="reveal flex flex-wrap items-end justify-between gap-4">
+        <h2 class="font-display font-bold text-3xl sm:text-[2.6rem] leading-snug">定額コースで、<br>安心してお任せを。</h2>
+        <p class="text-[15.5px] text-inksoft flex items-center gap-2"><i data-lucide="badge-check" class="w-5 h-5 text-sagedark"></i>表示はすべて税込、オフ・ケア込みです</p>
+      </div>
+      <div class="reveal mt-10 bg-paper rounded-[24px] shadow-xl shadow-rose/10 px-5 sm:px-8 py-2">
+        <article class="menu-row grid sm:grid-cols-12 gap-1.5 sm:gap-4 items-baseline py-6 border-b border-line rounded-lg px-2 sm:px-3">
+          <h3 class="sm:col-span-4 font-display font-bold text-xl">ハンド ワンカラーコース</h3>
+          <p class="sm:col-span-4 text-[15.5px] text-inksoft">オフ・ケア・カラー込み。</p>
+          <p class="sm:col-span-2 text-[15px] text-inksoft flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4"></i>約 90 分</p>
+          <p class="sm:col-span-2 font-display font-bold text-2xl text-rosedeep sm:text-right">¥7,700</p>
+        </article>
+        <article class="menu-row grid sm:grid-cols-12 gap-1.5 sm:gap-4 items-baseline py-6 border-b border-line rounded-lg px-2 sm:px-3">
+          <h3 class="sm:col-span-4 font-display font-bold text-xl">ハンド デザインコース</h3>
+          <p class="sm:col-span-4 text-[15.5px] text-inksoft">アート3本まで。オフ・ケア込み。</p>
+          <p class="sm:col-span-2 text-[15px] text-inksoft flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4"></i>約 120 分</p>
+          <p class="sm:col-span-2 font-display font-bold text-2xl text-rosedeep sm:text-right">¥9,900</p>
+        </article>
+        <article class="menu-row grid sm:grid-cols-12 gap-1.5 sm:gap-4 items-baseline py-6 rounded-lg px-2 sm:px-3">
+          <h3 class="sm:col-span-4 font-display font-bold text-xl">フット ワンカラーコース</h3>
+          <p class="sm:col-span-4 text-[15.5px] text-inksoft">ケア込み。夏のサンダルの季節にも。</p>
+          <p class="sm:col-span-2 text-[15px] text-inksoft flex items-center gap-1.5"><i data-lucide="clock" class="w-4 h-4"></i>約 90 分</p>
+          <p class="sm:col-span-2 font-display font-bold text-2xl text-rosedeep sm:text-right">¥8,800</p>
+        </article>
+      </div>
+      <div class="reveal mt-8 text-right">
+        <a href="./menu.html" class="inline-flex items-center gap-2 font-bold text-rosedeep hover:gap-3.5 transition-all">メニュー・料金の詳細へ<i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ギャラリー：Embla 風カルーセル（scroll-snap + 素のJS） -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24" aria-label="デザインのモチーフ">
+    <div class="reveal flex items-end justify-between gap-4">
+      <h2 class="font-display font-bold text-3xl sm:text-[2.6rem] leading-snug">季節を映す、<br>モチーフたち。</h2>
+      <div class="flex gap-2.5 shrink-0">
+        <button id="gal-prev" type="button" aria-label="前の画像へ" class="w-12 h-12 rounded-full border-2 border-rose text-rosedeep grid place-items-center hover:bg-rose hover:text-white transition-colors"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+        <button id="gal-next" type="button" aria-label="次の画像へ" class="w-12 h-12 rounded-full border-2 border-rose text-rosedeep grid place-items-center hover:bg-rose hover:text-white transition-colors"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="gal-track" class="reveal snap-track mt-9 flex gap-5 overflow-x-auto pb-2 -mx-5 px-5 sm:mx-0 sm:px-0">
+      <figure class="lift shrink-0 w-[82%] sm:w-[46%] bg-white rounded-[24px] shadow-lg shadow-sage/15 overflow-hidden">
+        <img src="./assets/svg/hero-nail.svg" alt="柔らかな光の背景に、ニュアンスカラーのネイルチップと繊細なボタニカル線画を配した花影のメインビジュアル" class="w-full h-60 sm:h-72 object-cover" loading="lazy">
+        <figcaption class="p-5 font-display font-bold text-lg flex items-center gap-2.5"><i data-lucide="sparkles" class="w-5 h-5 text-rose"></i>ニュアンスカラーとボタニカル</figcaption>
+      </figure>
+      <figure class="lift shrink-0 w-[82%] sm:w-[46%] bg-white rounded-[24px] shadow-lg shadow-sage/15 overflow-hidden">
+        <img src="./assets/svg/concept-botanical.svg" alt="淡い緑の枝と白い花を描いたボタニカルのイラスト" class="w-full h-60 sm:h-72 object-cover" loading="lazy">
+        <figcaption class="p-5 font-display font-bold text-lg flex items-center gap-2.5"><i data-lucide="flower-2" class="w-5 h-5 text-rose"></i>季節の花と白い小花</figcaption>
+      </figure>
+      <figure class="lift shrink-0 w-[82%] sm:w-[46%] bg-white rounded-[24px] shadow-lg shadow-sage/15 overflow-hidden">
+        <img src="./assets/svg/concept-care.svg" alt="ネイルオイルの小瓶と花びらを描いたケアのイラスト" class="w-full h-60 sm:h-72 object-cover" loading="lazy">
+        <figcaption class="p-5 font-display font-bold text-lg flex items-center gap-2.5"><i data-lucide="droplets" class="w-5 h-5 text-rose"></i>オイルで仕上げるケア</figcaption>
+      </figure>
+    </div>
+    <div id="gal-dots" class="mt-5 flex justify-center gap-2.5" role="tablist" aria-label="ギャラリーの位置"></div>
+  </section>
+
+  <!-- ネイリスト：名簿型の行リスト -->
+  <section id="artists" class="max-w-6xl mx-auto px-5 sm:px-8 pb-16 sm:pb-24">
+    <h2 class="reveal font-display font-bold text-3xl sm:text-[2.6rem] leading-snug">お迎えするネイリスト</h2>
+    <div class="mt-10 border-t border-line">
+      <article class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-center">
+        <div class="sm:col-span-1"><span class="w-14 h-14 rounded-full bg-rosepale text-rosedeep font-display font-bold text-2xl grid place-items-center">藤</span></div>
+        <div class="sm:col-span-3">
+          <h3 class="font-display font-bold text-2xl">藤波 澪</h3>
+          <p class="text-[15px] text-sagedark font-medium mt-1">代表ネイリスト</p>
+        </div>
+        <p class="sm:col-span-8 text-[16.5px] leading-[1.9] text-inksoft">ニュアンスとフラワーアートが得意。「普段の手元に似合うこと」を大切に提案します。</p>
+      </article>
+      <article class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-center">
+        <div class="sm:col-span-1"><span class="w-14 h-14 rounded-full bg-rosepale text-rosedeep font-display font-bold text-2xl grid place-items-center">若</span></div>
+        <div class="sm:col-span-3">
+          <h3 class="font-display font-bold text-2xl">若槻 千景</h3>
+          <p class="text-[15px] text-sagedark font-medium mt-1">ネイリスト</p>
+        </div>
+        <p class="sm:col-span-8 text-[16.5px] leading-[1.9] text-inksoft">シンプルなワンカラーとグラデーションが得意。爪の形づくりに定評があります。</p>
+      </article>
+      <article class="reveal grid sm:grid-cols-12 gap-3 sm:gap-6 py-8 border-b border-line items-center">
+        <div class="sm:col-span-1"><span class="w-14 h-14 rounded-full bg-rosepale text-rosedeep font-display font-bold text-2xl grid place-items-center">御</span></div>
+        <div class="sm:col-span-3">
+          <h3 class="font-display font-bold text-2xl">御影 凪沙</h3>
+          <p class="text-[15px] text-sagedark font-medium mt-1">ネイルケアスペシャリスト</p>
+        </div>
+        <p class="sm:col-span-8 text-[16.5px] leading-[1.9] text-inksoft">育爪・ケア担当。傷みやすい爪の方や、初めてジェルを試す方もお気軽にご相談ください。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section id="access" class="bg-cream/60 py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid md:grid-cols-12 gap-10 items-start">
+      <figure class="md:col-span-5 reveal">
+        <img src="./assets/svg/access-map.svg" alt="架空の街区の簡易地図。琴浦駅から白河通りを北へ徒歩5分の位置に花影があります" class="lift w-full rounded-[24px] shadow-xl shadow-sage/20" loading="lazy">
+      </figure>
+      <div class="md:col-span-7 reveal">
+        <h2 class="font-display font-bold text-3xl sm:text-[2.6rem] leading-snug">店舗情報</h2>
+        <dl class="mt-8 text-[16.5px] leading-relaxed">
+          <div class="flex gap-4 py-4 border-b border-line">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="store" class="w-5 h-5 text-sagedark"></i>店名</dt>
+            <dd>ネイルアトリエ 花影（HANAKAGE）</dd>
+          </div>
+          <div class="flex gap-4 py-4 border-b border-line">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="map-pin" class="w-5 h-5 text-sagedark"></i>住所</dt>
+            <dd>〒000-0000 琴浦市白河通り 4-6-12 花影ビル 2F（架空）</dd>
+          </div>
+          <div class="flex gap-4 py-4 border-b border-line">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="footprints" class="w-5 h-5 text-sagedark"></i>アクセス</dt>
+            <dd>琴浦駅 東口より徒歩5分</dd>
+          </div>
+          <div class="flex gap-4 py-4 border-b border-line">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="clock" class="w-5 h-5 text-sagedark"></i>営業時間</dt>
+            <dd>10:00 – 19:00（最終受付 17:00）</dd>
+          </div>
+          <div class="flex gap-4 py-4 border-b border-line">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="calendar-x" class="w-5 h-5 text-sagedark"></i>定休日</dt>
+            <dd>毎週水曜日・第2火曜日</dd>
+          </div>
+          <div class="flex gap-4 py-4">
+            <dt class="w-24 shrink-0 font-bold flex items-center gap-2"><i data-lucide="phone" class="w-5 h-5 text-sagedark"></i>電話</dt>
+            <dd>000-000-0000</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 予約で終わる -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 text-center">
+    <i data-lucide="flower-2" class="reveal w-10 h-10 text-rose mx-auto"></i>
+    <h2 class="reveal font-display font-bold text-3xl sm:text-[2.8rem] leading-snug mt-5">指先から、ご自身を<br>いたわる時間を。</h2>
+    <p class="reveal mt-6 text-[17px] leading-[1.95] text-inksoft max-w-xl mx-auto">ご予約・初回カウンセリングのご案内はこちらです。デザインが決まっていなくてもお気軽にどうぞ。</p>
+    <div class="reveal mt-9">
+      <a href="./reserve.html" class="btn-shine inline-flex items-center gap-2.5 bg-rose text-white font-bold rounded-full px-9 py-4 text-lg shadow-xl shadow-rose/30 hover:bg-rosedeep transition-colors">
+        <i data-lucide="calendar-heart" class="w-5 h-5"></i>ご予約案内を見る
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-ink text-paper">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14">
+    <p class="font-display font-bold text-5xl">花影</p>
+    <p class="mt-3 text-[15px] text-paper/70">ネイルアトリエ 花影（HANAKAGE）大人のためのネイルサロン</p>
+    <nav class="mt-8 flex flex-wrap gap-x-7 gap-y-3 text-[15px]" aria-label="末尾の案内">
+      <a class="hover:text-rosepale transition-colors" href="#concept">コンセプト</a>
+      <a class="hover:text-rosepale transition-colors" href="#menu">メニュー</a>
+      <a class="hover:text-rosepale transition-colors" href="#artists">ネイリスト</a>
+      <a class="hover:text-rosepale transition-colors" href="#access">店舗情報</a>
+      <a class="hover:text-rosepale transition-colors" href="./reserve.html">ご予約</a>
+    </nav>
+    <p class="mt-10 pt-6 border-t border-paper/20 text-sm text-paper/60">このページは Studio AKASHI の制作見本（リデザイン比較版）です。店名・住所・料金は架空のサンプルです。</p>
+  </div>
+</footer>
+
+<script>
+lucide.createIcons();
+
+/* スクロールで現れる演出（Motion の考え方を素のJSで） */
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ヒーロー画像のゆるやかな視差（transform のみ） */
+  var hero = document.getElementById('hero-img');
+  if (hero && !reduce) {
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if (!ticking) {
+        window.requestAnimationFrame(function(){
+          var y = window.scrollY;
+          if (y < 700) hero.style.transform = 'translateY(' + (y * 0.05) + 'px)';
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
+  }
+})();
+
+/* ギャラリー：Embla 風カルーセル（scroll-snap + ボタン + ドット） */
+(function(){
+  var track = document.getElementById('gal-track');
+  var dotsWrap = document.getElementById('gal-dots');
+  if (!track) return;
+  var slides = Array.prototype.slice.call(track.children);
+  slides.forEach(function(_, i){
+    var d = document.createElement('button');
+    d.type = 'button';
+    d.className = 'w-2.5 h-2.5 rounded-full bg-line transition-colors';
+    d.setAttribute('aria-label', (i + 1) + '枚目へ移動');
+    d.addEventListener('click', function(){
+      track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+    });
+    dotsWrap.appendChild(d);
+  });
+  var dots = Array.prototype.slice.call(dotsWrap.children);
+  function current(){
+    var center = track.scrollLeft + track.clientWidth / 2;
+    var best = 0, bd = Infinity;
+    slides.forEach(function(s, i){
+      var c = s.offsetLeft - track.offsetLeft + s.clientWidth / 2;
+      var d = Math.abs(c - center);
+      if (d < bd) { bd = d; best = i; }
+    });
+    return best;
+  }
+  function paint(){
+    var c = current();
+    dots.forEach(function(d, i){
+      d.style.background = i === c ? 'rgb(var(--rose))' : 'rgb(var(--line))';
+      d.style.width = i === c ? '26px' : '10px';
+      d.style.borderRadius = '999px';
+      d.style.transition = 'background-color .3s ease, width .3s ease';
+    });
+  }
+  function go(dir){
+    var c = current();
+    var n = Math.min(slides.length - 1, Math.max(0, c + dir));
+    track.scrollTo({ left: slides[n].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  }
+  document.getElementById('gal-prev').addEventListener('click', function(){ go(-1); });
+  document.getElementById('gal-next').addEventListener('click', function(){ go(1); });
+  track.addEventListener('scroll', function(){ window.requestAnimationFrame(paint); }, { passive: true });
+  paint();
+})();
+</script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

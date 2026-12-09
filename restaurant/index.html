@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>炭火と旬菜 宵凪（YOINAGI）｜現代和食・炭火小料理ビストロ</title>
+  <meta name="description" content="備長炭の香り、旬の魚菜、静かな夜の余韻。港南市潮見町（架空）の現代和食・炭火小料理ビストロ「炭火と旬菜 宵凪」の公式サイト見本（Studio AKASHI 制作）。">
+  <meta property="og:title" content="炭火と旬菜 宵凪（YOINAGI）｜現代和食・炭火小料理ビストロ">
+  <meta property="og:description" content="備長炭のぬくもりと季節の移ろいを一皿に映す大人の隠れ家ダイニング。Studio AKASHI ポートフォリオ見本サイト。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/svg/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@300;400;500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+  <link rel="stylesheet" href="../assets/remodel.css">
+</head>
+<body data-remodel-site="restaurant">
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <!-- Header -->
+  <header class="site-header site-header--overlay" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="炭火と旬菜 宵凪 トップページ">
+        <svg class="brand-mark" viewBox="0 0 120 120" width="34" height="34" aria-hidden="true">
+          <path d="M 60 12 A 48 48 0 1 1 24 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="60" cy="60" r="40" fill="none" stroke="#B89B6A" stroke-width="1" opacity="0.78"/>
+          <path d="M 28 74 Q 44 68 60 74 T 92 74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="60" cy="46" r="11" fill="#9E3E2B"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">宵凪</span>
+          <span class="brand-sub">YOINAGI</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="グローバルナビゲーション">
+        <ul class="header-nav-list">
+          <li><a class="nav-link" href="#concept">こだわり</a></li>
+          <li><a class="nav-link" href="#signature">季節の逸品</a></li>
+          <li><a class="nav-link" href="./menu.html">お品書き</a></li>
+          <li><a class="nav-link" href="#space">空間と器</a></li>
+          <li><a class="nav-link" href="#access">店舗情報</a></li>
+        </ul>
+        <a class="header-cta" href="./reserve.html">ご予約</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="メニューを開く">
+        <span class="menu-toggle-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen Mobile Drawer -->
+  <div id="mobile-drawer" class="drawer-nav" data-drawer aria-hidden="true">
+    <nav aria-label="モバイルナビゲーション">
+      <ul class="drawer-list">
+        <li><a class="drawer-link" href="./index.html"><span>トップ</span><span class="drawer-link-en">Top</span></a></li>
+        <li><a class="drawer-link" href="#concept"><span>こだわり</span><span class="drawer-link-en">Philosophy</span></a></li>
+        <li><a class="drawer-link" href="#signature"><span>季節の逸品</span><span class="drawer-link-en">Signature</span></a></li>
+        <li><a class="drawer-link" href="./menu.html"><span>お品書き</span><span class="drawer-link-en">Menu</span></a></li>
+        <li><a class="drawer-link" href="#space"><span>空間と器</span><span class="drawer-link-en">Space</span></a></li>
+        <li><a class="drawer-link" href="#access"><span>店舗情報</span><span class="drawer-link-en">Access</span></a></li>
+      </ul>
+    </nav>
+    <div class="drawer-cta-wrap">
+      <a class="btn btn-light" href="./reserve.html">
+        <span>Web予約へ進む</span>
+        <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      </a>
+    </div>
+    <p class="drawer-meta">
+      港南市潮見町 2-14-8 翠ビル 1F（架空住所）<br>
+      昼 11:30–14:30（L.O. 13:45）／ 夜 17:30–23:00（L.O. 22:00）<br>
+      火曜定休・TEL 000-000-0000
+    </p>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Hero -->
+    <section class="hero" aria-label="メインビジュアル">
+      <div class="hero-bg">
+        <img src="./assets/svg/hero-charcoal.svg" width="1600" height="900" fetchpriority="high" alt="備長炭の熾火と静かな宵の余韻を描いたアートビジュアル">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-main">
+          <div class="hero-copy-block">
+            <p class="hero-kicker">Sumibi &amp; Seasonal Cuisine — Yoinagi</p>
+            <h1 class="hero-title">火の記憶、<br>旬の余韻。</h1>
+            <p class="hero-desc">
+              夕暮れの海が凪ぐころ、備長炭に静かに火が入る。<br>
+              その日の魚と土の香り、自然派ワインと純米酒。<br>
+              飾らない一皿に季節の輪郭を映す、大人のための小さな炭火和食店です。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="./reserve.html">
+                <span>お席のご予約</span>
+                <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+              </a>
+              <a class="text-link" href="./menu.html">
+                <span>季節のお品書き</span>
+                <span class="text-link-line" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+
+          <p class="hero-vertical-poem tategaki" aria-hidden="true">
+            炭の香に季節を聴き、<br>
+            一献の余白を味わう夜。
+          </p>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-status">
+            <span><strong>LUNCH</strong>11:30 – 14:30（水–日）</span>
+            <span><strong>DINNER</strong>17:30 – 23:00（火曜定休）</span>
+            <span><strong>ACCESS</strong>潮見公園駅 東口 徒歩4分</span>
+          </div>
+          <a class="scroll-cue" href="#concept" aria-label="こだわりセクションへスクロール">
+            <span>Scroll</span>
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Concept / Philosophy -->
+    <section id="concept" class="section section-washi">
+      <div class="container">
+        <div class="concept-grid">
+          <div class="reveal">
+            <div class="concept-header-row">
+              <div>
+                <p class="section-eyebrow">Philosophy</p>
+                <h2 class="section-title">引き算の火入れと、<br>余白のあるもてなし。</h2>
+              </div>
+              <p class="concept-vertical-note tategaki" aria-hidden="true">宵凪の三つの柱</p>
+            </div>
+
+            <div class="concept-body">
+              <p>
+                「宵凪（よいなぎ）」の名には、一日を終えた夕刻に風がふっと静まるひとときのように、
+                肩の力を抜いて季節の恵みと向き合っていただきたいという想いを込めました。
+              </p>
+              <p>
+                近海の漁港から届く鮮魚、有機農園の根菜や葉物、そして香り高い紀州備長炭。
+                過度な装飾はせず、火と塩と出汁だけで素材の輪郭を澄み渡らせます。
+              </p>
+            </div>
+
+            <ol class="concept-pillars">
+              <li class="concept-pillar">
+                <span class="concept-pillar-num">01</span>
+                <h3 class="concept-pillar-title">備長炭の遠赤外線</h3>
+                <p class="concept-pillar-text">熾火の距離をミリ単位で調整し、表面は香ばしく中心はしっとりと旨味を閉じ込めます。</p>
+              </li>
+              <li class="concept-pillar">
+                <span class="concept-pillar-num">02</span>
+                <h3 class="concept-pillar-title">一番出汁と旬菜</h3>
+                <p class="concept-pillar-text">毎朝引く真昆布と本枯節の透き通る出汁が、季節の野菜と魚介の甘みを静かに引き立てます。</p>
+              </li>
+              <li class="concept-pillar">
+                <span class="concept-pillar-num">03</span>
+                <h3 class="concept-pillar-title">和酒と自然派ワインの調和</h3>
+                <p class="concept-pillar-text">小規模蔵の純米酒から、出汁に寄り添う軽やかな自然派ワインまでソムリエ兼店主が厳選します。</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="concept-visuals">
+            <figure class="concept-figure-main reveal-media">
+              <img src="./assets/svg/concept-craft.svg" width="900" height="1200" decoding="async" alt="備長炭と鉄瓶、金継ぎの器を描いた静物アート">
+              <figcaption class="figure-caption">炉の火入れと鉄瓶の湯気 — 丁寧な下仕事から一夜は始まる</figcaption>
+            </figure>
+            <figure class="concept-figure-sub reveal-media reveal-delay-1">
+              <img src="./assets/svg/concept-vessel.svg" width="1200" height="900" decoding="async" alt="黒備前の平皿と粉引の酒器、季節の枝葉の俯瞰アート">
+              <figcaption class="figure-caption">国内陶芸家の黒備前・粉引の器</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Signature Dishes -->
+    <section id="signature" class="section section-dark">
+      <div class="container">
+        <div class="signature-head reveal">
+          <div class="signature-head-copy">
+            <p class="section-eyebrow">Signature Dishes</p>
+            <h2 class="section-title">季節を味わう、<br>四つの表情。</h2>
+          </div>
+          <p class="section-lead">
+            その朝の仕入れに合わせて、少しずつ姿を変える宵凪の定番。<br>
+            コースの軸としても、お好みの一皿としてもお愉しみいただけます。
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <article class="dish-card dish-card--1 reveal">
+            <div class="dish-media reveal-media">
+              <img src="./assets/svg/dish-sashimi.svg" width="1200" height="900" decoding="async" alt="黒釉の平皿に盛られた旬魚のお造り盛り合わせ">
+            </div>
+            <div class="dish-meta">
+              <span class="dish-num">01</span>
+              <span class="dish-tag">お造り・藁炙り</span>
+            </div>
+            <h3 class="dish-title">近海旬魚の盛り合わせと鰆の炭炙り</h3>
+            <p class="dish-desc">熟成で旨味を引き出した白身と、皮目を備長炭でさっと香ばしく炙った旬魚。自家製土佐醤油と本山葵、すだちを添えて。</p>
+          </article>
+
+          <article class="dish-card dish-card--2 reveal reveal-delay-1">
+            <div class="dish-media reveal-media">
+              <img src="./assets/svg/dish-sake.svg" width="900" height="1200" decoding="async" alt="自然派ワインのグラスと錫のちろり・ぐい呑み">
+            </div>
+            <div class="dish-meta">
+              <span class="dish-num">02</span>
+              <span class="dish-tag">ペアリング</span>
+            </div>
+            <h3 class="dish-title">純米燗酒と自然派ワインの調和</h3>
+            <p class="dish-desc">錫のちろりで柔らかく温める生酛純米と、繊細な酸を持つ自然派白・オレンジワイン。一皿ごとに寄り添う五杯コースもご用意。</p>
+          </article>
+
+          <article class="dish-card dish-card--3 reveal">
+            <div class="dish-media reveal-media">
+              <img src="./assets/svg/dish-charcoal.svg" width="1200" height="900" decoding="async" alt="備長炭で焼き上げた和牛と季節根菜、炭塩添え">
+            </div>
+            <div class="dish-meta">
+              <span class="dish-num">03</span>
+              <span class="dish-tag">炭火焼き</span>
+            </div>
+            <h3 class="dish-title">黒毛和牛イチボと季節根菜の炭焼き</h3>
+            <p class="dish-desc">赤身の澄んだ旨味を炭火でゆっくり休ませながら焼き上げ、甘みの増した蓮根と小蕪を添えました。自家製の炭塩と藻塩でどうぞ。</p>
+          </article>
+
+          <article class="dish-card dish-card--4 reveal reveal-delay-1">
+            <div class="dish-media reveal-media">
+              <img src="./assets/svg/dish-claypot.svg" width="1200" height="900" decoding="async" alt="炊きたての季節の土鍋ご飯と立ち上る湯気">
+            </div>
+            <div class="dish-meta">
+              <span class="dish-num">04</span>
+              <span class="dish-tag">〆の土鍋</span>
+            </div>
+            <h3 class="dish-title">真鯛と新生姜の土鍋炊き込みご飯</h3>
+            <p class="dish-desc">ご注文をいただいてから一番出汁で炊き上げる名物の土鍋ご飯。蓋を開けた瞬間に立ち上る三つ葉と柚子の香りまでご馳走です。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Menu Preview (Interactive Tabs) -->
+    <section id="menu-preview" class="section section-washi">
+      <div class="container">
+        <div class="menu-preview-grid">
+          <div class="menu-preview-sticky reveal">
+            <p class="section-eyebrow">Seasonal Menu</p>
+            <h2 class="section-title">お品書き</h2>
+            <p class="section-lead">
+              初めての方には季節の流れを一通り味わえる「宵凪おまかせコース」をおすすめしております。カウンターでのアラカルト利用もお気軽にどうぞ。
+            </p>
+            <p class="menu-note">
+              ※表示価格はすべて税込です。<br>
+              ※ディナータイムは別途お通し代 660円を頂戴しております（コースには含まれます）。
+            </p>
+            <div class="menu-preview-cta">
+              <a class="btn" href="./menu.html">
+                <span>お品書き一覧を見る</span>
+                <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-1" data-tabs>
+            <div class="tab-list" role="tablist" aria-label="お品書きカテゴリ">
+              <button type="button" class="tab-btn" role="tab" id="tab-course" aria-controls="panel-course" aria-selected="true" tabindex="0">おまかせコース</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-alacarte" aria-controls="panel-alacarte" aria-selected="false" tabindex="-1">炭火・一品料理</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-drink" aria-controls="panel-drink" aria-selected="false" tabindex="-1">和酒・自然派ワイン</button>
+            </div>
+
+            <div id="panel-course" class="tab-panel" role="tabpanel" aria-labelledby="tab-course">
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item-name">宵凪 季節のおまかせコース（全8品）</span>
+                  <span class="menu-item-price">¥7,800</span>
+                  <p class="menu-item-desc">先付・季節の前菜三種・旬魚のお造り・お椀・炭火焼き二種（魚・和牛）・土鍋ご飯・甘味</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">特選 炭火と旬味コース（全9品）</span>
+                  <span class="menu-item-price">¥11,000</span>
+                  <p class="menu-item-desc">記念日やご会食に。希少部位の炭火焼きと季節の特選土鍋ご飯を据えた特別献立（前日迄要予約）</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">昼の炭火御膳（水〜日限定）</span>
+                  <span class="menu-item-price">¥2,600</span>
+                  <p class="menu-item-desc">本日の炭焼き魚または鶏もも炭焼き・小鉢三品・お造り・土鍋白飯・赤出汁・香の物</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">料理に寄り添う五杯ペアリング</span>
+                  <span class="menu-item-price">¥4,400</span>
+                  <p class="menu-item-desc">自然派ワインと純米酒を織り交ぜた5種構成。ノンアルコール茶ペアリング（¥3,200）も承ります</p>
+                </li>
+              </ul>
+            </div>
+
+            <div id="panel-alacarte" class="tab-panel" role="tabpanel" aria-labelledby="tab-alacarte" hidden>
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item-name">本日のお造り五種盛り合わせ（一人前）</span>
+                  <span class="menu-item-price">¥1,980</span>
+                  <p class="menu-item-desc">近海直送の鮮魚と炭炙りの盛り合わせ。二名様より承ります</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">黒毛和牛イチボの備長炭焼き</span>
+                  <span class="menu-item-price">¥3,400</span>
+                  <p class="menu-item-desc">季節の焼き根菜、自家製炭塩、生黒胡椒を添えて</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">喉黒（のどぐろ）の炭火塩焼き</span>
+                  <span class="menu-item-price">¥2,900</span>
+                  <p class="menu-item-desc">脂の乗った白身を皮目パリッと遠火でじっくりと焼き上げます</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">真鯛と新生姜の土鍋ご飯（二合）</span>
+                  <span class="menu-item-price">¥2,600</span>
+                  <p class="menu-item-desc">炊き上がりまで約35分。食べきれない分はおにぎりにしてお包みいたします</p>
+                </li>
+              </ul>
+            </div>
+
+            <div id="panel-drink" class="tab-panel" role="tabpanel" aria-labelledby="tab-drink" hidden>
+              <ul class="menu-list">
+                <li class="menu-item">
+                  <span class="menu-item-name">季節の純米・純米吟醸（半合 / 一合）</span>
+                  <span class="menu-item-price">¥680 –</span>
+                  <p class="menu-item-desc">常時14銘柄前後。冷酒からぬる燗まで銘柄に合わせた温度でご提供</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">自然派ワイン グラス（白・オレンジ・赤）</span>
+                  <span class="menu-item-price">¥1,100 –</span>
+                  <p class="menu-item-desc">国産ナチュラルワインや欧州の小規模生産者を中心に抜栓しております</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">自家製 燻製山椒ハイボール</span>
+                  <span class="menu-item-price">¥920</span>
+                  <p class="menu-item-desc">ほのかに炭の香りを移した和山椒と爽やかな柑橘の食中酒</p>
+                </li>
+                <li class="menu-item">
+                  <span class="menu-item-name">釜炒り茶と水出し和紅茶（ノンアルコール）</span>
+                  <span class="menu-item-price">¥750</span>
+                  <p class="menu-item-desc">お酒を召し上がらない方にも料理の余韻を愉しんでいただける単一農園茶</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Space & Craft -->
+    <section id="space" class="section section-stone">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-eyebrow">Space &amp; Atmosphere</p>
+          <h2 class="section-title">無垢の木肌と陰影が包む、<br>わずか十八席の静寂。</h2>
+        </div>
+
+        <div class="space-layout" style="margin-top: 40px;">
+          <figure class="space-primary-media reveal-media">
+            <img src="./assets/svg/space-counter.svg" width="1600" height="900" decoding="async" alt="無垢材の一枚板カウンターと和紙ペンダントライトの店内空間">
+          </figure>
+
+          <div class="space-secondary-stack reveal reveal-delay-1">
+            <figure class="reveal-media">
+              <img src="./assets/svg/space-private.svg" width="1200" height="900" decoding="async" alt="組子障子越しの柔らかな光が差し込む半個室テーブル席">
+            </figure>
+
+            <p class="section-lead" style="margin-top: 0;">
+              炭のはぜる音と立ち上る香りを間近に感じる十席の檜一枚板カウンターと、
+              組子障子でやわらかく仕切られた二室の半個室をご用意しております。
+              記念日や大切な方との語らい、ビジネスでのご会食にも気兼ねなくお過ごしいただけます。
+            </p>
+
+            <div class="space-specs">
+              <div>
+                <p class="space-spec-label">Counter</p>
+                <p class="space-spec-val">無垢檜カウンター 10席</p>
+              </div>
+              <div>
+                <p class="space-spec-label">Private Room</p>
+                <p class="space-spec-val">組子半個室 4名×2室</p>
+              </div>
+              <div>
+                <p class="space-spec-label">Atmosphere</p>
+                <p class="space-spec-val">全席禁煙・貸切相談可</p>
+              </div>
+              <div>
+                <p class="space-spec-label">Vessels</p>
+                <p class="space-spec-val">備前・信楽・唐津の作家器</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. News / Seasonal Notice -->
+    <section id="news" class="section section-washi">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="section-eyebrow">News</p>
+          <h2 class="section-title">季節の便り・お知らせ</h2>
+        </div>
+
+        <ul class="news-list reveal reveal-delay-1" style="margin-top: 36px;">
+          <li class="news-row">
+            <button type="button" class="news-trigger" data-news-trigger
+              data-date="2026.12.01"
+              data-cat="季節献立"
+              data-title="冬のおまかせコース「寒凪の献立」を開始いたしました"
+              data-body="12月より、寒鰤の炭火炙りや聖護院蕪のすり流し、ずわい蟹と柚子の土鍋ご飯を組み込んだ冬のおまかせコース（7,800円／11,000円）をご提供しております。脂の乗った冬の魚介に寄り添う生酛燗酒も多数入荷しております。">
+              <span class="news-date">2026.12.01</span>
+              <span class="news-cat">季節献立</span>
+              <span class="news-title">冬のおまかせコース「寒凪の献立」を開始いたしました</span>
+              <span class="news-plus" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="news-row">
+            <button type="button" class="news-trigger" data-news-trigger
+              data-date="2026.11.18"
+              data-cat="営業案内"
+              data-title="年末年始の営業日程とご予約受付について"
+              data-body="年内は12月29日（火・特別営業）まで、年始は1月5日（火）より営業いたします。12月30日〜1月4日は冬季休業を頂戴いたします。年末年始の半個室は埋まりやすいため、お早めのWeb予約をおすすめいたします。">
+              <span class="news-date">2026.11.18</span>
+              <span class="news-cat">営業案内</span>
+              <span class="news-title">年末年始の営業日程とご予約受付について</span>
+              <span class="news-plus" aria-hidden="true">+</span>
+            </button>
+          </li>
+          <li class="news-row">
+            <button type="button" class="news-trigger" data-news-trigger
+              data-date="2026.11.04"
+              data-cat="酒・器"
+              data-title="新酒しぼりたてと国産自然派ワインの冬ペアリング入荷"
+              data-body="この季節だけのフレッシュな新酒生原酒と、長野・山梨の小規模ワイナリーから届いた自然派白・オレンジワインをペアリング構成に加えました。炭の香りとの調和をぜひお愉しみください。">
+              <span class="news-date">2026.11.04</span>
+              <span class="news-cat">酒・器</span>
+              <span class="news-title">新酒しぼりたてと国産自然派ワインの冬ペアリング入荷</span>
+              <span class="news-plus" aria-hidden="true">+</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Access & Information -->
+    <section id="access" class="section section-stone">
+      <div class="container">
+        <div class="access-grid">
+          <div class="reveal">
+            <p class="section-eyebrow">Information &amp; Access</p>
+            <h2 class="section-title">店舗情報・アクセス</h2>
+
+            <dl class="info-dl">
+              <div class="info-dl-row">
+                <dt>店名</dt>
+                <dd>炭火と旬菜 宵凪（YOINAGI）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>所在地</dt>
+                <dd>〒000-0000 港南市潮見町 2-14-8 翠ビル 1F<br>（潮見公園駅 東口より徒歩4分）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>営業時間</dt>
+                <dd>昼 11:30 – 14:30（L.O. 13:45 / 水〜日）<br>夜 17:30 – 23:00（L.O. 22:00）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>定休日</dt>
+                <dd>毎週火曜日・第3水曜日</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>席数</dt>
+                <dd>全18席（カウンター10席／半個室 4名×2室）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>電話番号</dt>
+                <dd>000-000-0000（受付 10:30 – 22:00）</dd>
+              </div>
+              <div class="info-dl-row">
+                <dt>お支払い</dt>
+                <dd>現金・各種クレジットカード・電子マネー対応</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <div class="access-map-frame">
+              <img src="./assets/svg/access-map.svg" width="1200" height="750" decoding="async" alt="潮見公園駅東口から潮見大通りを経由して炭火と旬菜 宵凪へ至るオリジナルアクセスマップ">
+            </div>
+            <p class="access-map-note">
+              ※潮見公園駅 東口を出て南へ進み、潮見大通りを左折。潮見郵便局（架空）の角を右折し30m先の左手「翠ビル 1F」です。<br>
+              ※記載の住所・駅名・地図はポートフォリオ見本用の完全架空情報です。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Reservation CTA Band -->
+    <section class="section cta-band" aria-label="ご予約のご案内">
+      <div class="container cta-band-inner">
+        <div class="reveal">
+          <p class="section-eyebrow">Reservation</p>
+          <h2 class="section-title">今宵のお席を、<br>静かにご用意してお待ちしております。</h2>
+          <p class="section-lead">
+            Web予約は24時間承っております。アレルギーや苦手な食材、記念日プレートのご相談もご予約時にお知らせください。
+          </p>
+        </div>
+
+        <div class="cta-band-actions reveal reveal-delay-1">
+          <a class="btn btn-light" href="./reserve.html">
+            <span>Web予約フォームへ</span>
+            <svg class="btn-arrow" viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <p class="cta-tel">TEL 000-000-0000</p>
+          <p class="cta-tel-note">当日のお席確認はお電話でも承ります（10:30 – 22:00 / ダミー番号）</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 120 120" width="36" height="36" aria-hidden="true">
+              <path d="M 60 12 A 48 48 0 1 1 24 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="60" cy="60" r="40" fill="none" stroke="#B89B6A" stroke-width="1" opacity="0.78"/>
+              <path d="M 28 74 Q 44 68 60 74 T 92 74" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="60" cy="46" r="11" fill="#9E3E2B"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name">炭火と旬菜 宵凪</span>
+              <span class="brand-sub">SUMIBI &amp; SEASONAL CUISINE YOINAGI</span>
+            </div>
+          </div>
+          <address class="footer-address">
+            〒000-0000 港南市潮見町 2-14-8 翠ビル 1F<br>
+            TEL 000-000-0000 ／ Mail info@yoinagi-sample.example
+          </address>
+        </div>
+
+        <div>
+          <p class="footer-heading">Hours</p>
+          <p class="footer-hours">
+            ランチ：11:30 – 14:30（L.O. 13:45 / 水〜日）<br>
+            ディナー：17:30 – 23:00（L.O. 22:00）<br>
+            定休日：毎週火曜日・第3水曜日
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-nav-list">
+            <li><a class="footer-nav-link" href="./index.html">トップ</a></li>
+            <li><a class="footer-nav-link" href="./menu.html">お品書き</a></li>
+            <li><a class="footer-nav-link" href="./reserve.html">ご予約・お問い合わせ</a></li>
+            <li><a class="footer-nav-link" href="../index.html">Studio AKASHI 見本一覧へ戻る</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 YOINAGI (Portfolio Sample). All Rights Reserved.</p>
+        <p>Crafted by Studio AKASHI</p>
+      </div>
+
+      <div class="portfolio-notice">
+        <span>※本サイトは受託開発「Studio AKASHI」のポートフォリオ用・架空店舗見本サイトです。実在の店舗・住所・電話番号とは一切関係ありません。</span>
+        <a href="../index.html">業種別見本一覧を見る</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Action Bar -->
+  <div class="sp-floating-bar" data-floating-bar aria-label="クイック操作">
+    <a class="sp-floating-btn" href="./menu.html">お品書き</a>
+    <a class="sp-floating-btn sp-floating-btn--accent" href="./reserve.html">Web予約</a>
+  </div>
+
+  <!-- News Detail Modal -->
+  <div class="modal-backdrop" data-news-modal role="dialog" aria-modal="true" aria-labelledby="news-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-modal-close aria-label="閉じる">&times;</button>
+      <div class="modal-meta">
+        <span class="news-date" data-modal-date></span>
+        <span class="news-cat" data-modal-cat></span>
+      </div>
+      <h3 id="news-modal-title" class="modal-heading" data-modal-title></h3>
+      <p class="modal-body" data-modal-body></p>
+    </div>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="../assets/remodel.js" defer></script>
+</body>
+</html>

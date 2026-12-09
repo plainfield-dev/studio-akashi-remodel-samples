@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" width="900" height="1125" role="img" aria-label="切りっぱなしタッセルミニマルボブの端正なラインアート">
+  <defs>
+    <linearGradient id="bg02" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5E9E4"/>
+      <stop offset="100%" stop-color="#D4DCD4"/>
+    </linearGradient>
+    <linearGradient id="hair02" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3C322B"/>
+      <stop offset="55%" stop-color="#28221E"/>
+      <stop offset="100%" stop-color="#4B3E35"/>
+    </linearGradient>
+    <linearGradient id="sheen02" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5CBB0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5CBB0" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#E5CBB0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#bg02)"/>
+  <circle cx="320" cy="310" r="190" fill="#F7F5F0" opacity="0.55"/>
+
+  <!-- Geometric editorial border -->
+  <rect x="64" y="64" width="772" height="997" fill="none" stroke="#3D5A4C" stroke-width="0.9" opacity="0.28"/>
+  <line x1="110" y1="692" x2="790" y2="692" stroke="#8A6447" stroke-width="0.9" opacity="0.45"/>
+
+  <!-- Shoulders & neckline (three-quarter front/back poise) -->
+  <path d="M 382 652 L 382 770 C 318 796, 232 842, 198 948 L 702 948 C 668 842, 582 796, 518 770 L 518 652 Z" fill="#F5F0E8" stroke="#222523" stroke-width="1.5"/>
+  <path d="M 272 948 C 324 868, 396 844, 450 844 C 504 844, 576 868, 628 948" fill="#EFEBE2" stroke="#8A6447" stroke-width="1.2"/>
+
+  <!-- Chin & delicate jaw reveal -->
+  <path d="M 340 538 C 344 610, 392 670, 450 670 C 508 670, 556 610, 560 538" fill="#F5F0E8" stroke="#222523" stroke-width="1.3"/>
+  <!-- Minimal lips accent -->
+  <path d="M 432 612 Q 450 618 468 612" fill="none" stroke="#8A6447" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Crisp Straight Tassel Bob Silhouette -->
+  <path d="M 272 694 C 266 560, 274 416, 304 334 C 338 242, 404 218, 450 218 C 496 218, 562 242, 596 334 C 626 416, 634 560, 628 694 L 552 694 C 556 592, 554 480, 534 398 C 510 384, 482 374, 450 374 C 418 374, 390 384, 366 398 C 346 480, 344 592, 348 694 Z" fill="url(#hair02)"/>
+  <!-- Sheer see-through bangs -->
+  <path d="M 358 394 C 386 382, 420 376, 450 376 C 480 376, 514 382, 542 394 C 534 432, 518 456, 504 468 C 498 430, 488 416, 474 410 C 468 446, 458 464, 450 472 C 442 464, 432 446, 426 410 C 412 416, 402 430, 396 468 C 382 456, 366 432, 358 394 Z" fill="url(#hair02)" opacity="0.9"/>
+
+  <!-- Glossy horizontal halo highlight typical of sleek bob -->
+  <path d="M 304 392 Q 450 356 596 392" fill="none" stroke="url(#sheen02)" stroke-width="18" stroke-linecap="round"/>
+  <!-- Crisp vertical sleek strands -->
+  <g fill="none" stroke-linecap="round" opacity="0.45">
+    <path d="M 314 360 C 296 472, 294 584, 298 686" stroke="#C9A788" stroke-width="1.2"/>
+    <path d="M 338 380 C 324 484, 322 590, 326 686" stroke="#F7F5F0" stroke-width="0.9"/>
+    <path d="M 586 360 C 604 472, 606 584, 602 686" stroke="#C9A788" stroke-width="1.2"/>
+    <path d="M 562 380 C 576 484, 578 590, 574 686" stroke="#F7F5F0" stroke-width="0.9"/>
+  </g>
+  <!-- Crisp cut bottom ticks -->
+  <g stroke="#E5E9E4" stroke-width="1.4" opacity="0.65">
+    <line x1="292" y1="694" x2="294" y2="672"/>
+    <line x1="318" y1="694" x2="318" y2="676"/>
+    <line x1="582" y1="694" x2="582" y2="676"/>
+    <line x1="608" y1="694" x2="606" y2="672"/>
+  </g>
+
+  <text x="110" y="120" fill="#3D5A4C" font-family="serif" font-size="18" letter-spacing="5">STYLE 02 — BOB</text>
+  <text x="790" y="1010" text-anchor="end" fill="#5D635E" font-family="serif" font-size="16" letter-spacing="3.5">SLEEK TASSEL BOB</text>
+</svg>

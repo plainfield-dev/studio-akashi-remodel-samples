@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="無垢白樺カウンターとアーチミラーを備えた全席半個室セット面のサロン空間イラスト">
+  <defs>
+    <linearGradient id="plasterWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F2EB"/>
+      <stop offset="65%" stop-color="#EAE5DA"/>
+      <stop offset="100%" stop-color="#DCD5C7"/>
+    </linearGradient>
+    <linearGradient id="floorOak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFC4B2"/>
+      <stop offset="100%" stop-color="#B9AA95"/>
+    </linearGradient>
+    <linearGradient id="mirrorSurf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F5"/>
+      <stop offset="48%" stop-color="#E5ECE6"/>
+      <stop offset="100%" stop-color="#D4DDD6"/>
+    </linearGradient>
+    <linearGradient id="windowSun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F5F2EB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Plaster walls & pale Nordic oak floor -->
+  <rect width="1600" height="680" fill="url(#plasterWall)"/>
+  <rect x="0" y="680" width="1600" height="220" fill="url(#floorOak)"/>
+  <line x1="0" y1="680" x2="1600" y2="680" stroke="#B6A893" stroke-width="1.6"/>
+
+  <!-- Natural sunlight from tall left window -->
+  <polygon points="0,0 440,0 780,900 0,900" fill="url(#windowSun)"/>
+  <g stroke="#C5BBAE" stroke-width="2" fill="none">
+    <rect x="44" y="54" width="190" height="580" fill="#FAF8F2" opacity="0.72"/>
+    <line x1="44" y1="250" x2="234" y2="250"/>
+    <line x1="44" y1="446" x2="234" y2="446"/>
+  </g>
+
+  <!-- Semi-private vertical birch slat partition (center-left & right) -->
+  <g fill="#CBB89D" stroke="#B59F82" stroke-width="1">
+    <rect x="295" y="0" width="16" height="680"/>
+    <rect x="325" y="0" width="16" height="680"/>
+    <rect x="355" y="0" width="16" height="680"/>
+    <rect x="1210" y="0" width="16" height="680"/>
+    <rect x="1240" y="0" width="16" height="680"/>
+    <rect x="1270" y="0" width="16" height="680"/>
+  </g>
+
+  <!-- Two Semi-Private Arch Mirror Stations -->
+  <!-- Station 1 (Center-Left) -->
+  <g transform="translate(465, 130)">
+    <path d="M 0 430 L 0 135 A 135 135 0 0 1 270 135 L 270 430 Z" fill="url(#mirrorSurf)" stroke="#8A6447" stroke-width="3"/>
+    <line x1="42" y1="120" x2="180" y2="48" stroke="#FFFFFF" stroke-width="2" opacity="0.65"/>
+    <line x1="36" y1="210" x2="236" y2="110" stroke="#FFFFFF" stroke-width="1.4" opacity="0.45"/>
+    <!-- Birch desk -->
+    <rect x="-24" y="426" width="318" height="22" rx="3" fill="#B99978" stroke="#9A7C5D" stroke-width="1.2"/>
+    <!-- Pendant lamp -->
+    <line x1="135" y1="-130" x2="135" y2="-38" stroke="#222624" stroke-width="1.5"/>
+    <path d="M 105 -20 C 105 -42, 165 -42, 165 -20 Z" fill="#222624"/>
+    <ellipse cx="135" cy="-18" rx="22" ry="6" fill="#F2DEC0"/>
+    <!-- Minimal styling chair -->
+    <path d="M 70 500 L 200 500 C 216 500, 224 514, 224 532 L 214 585 L 56 585 L 46 532 C 46 514, 54 500, 70 500 Z" fill="#3D5A4C"/>
+    <rect x="126" y="585" width="18" height="72" fill="#222624"/>
+    <ellipse cx="135" cy="658" rx="64" ry="12" fill="#222624"/>
+  </g>
+
+  <!-- Station 2 (Center-Right) -->
+  <g transform="translate(855, 130)">
+    <path d="M 0 430 L 0 135 A 135 135 0 0 1 270 135 L 270 430 Z" fill="url(#mirrorSurf)" stroke="#8A6447" stroke-width="3"/>
+    <line x1="42" y1="120" x2="180" y2="48" stroke="#FFFFFF" stroke-width="2" opacity="0.65"/>
+    <rect x="-24" y="426" width="318" height="22" rx="3" fill="#B99978" stroke="#9A7C5D" stroke-width="1.2"/>
+    <line x1="135" y1="-130" x2="135" y2="-38" stroke="#222624" stroke-width="1.5"/>
+    <path d="M 105 -20 C 105 -42, 165 -42, 165 -20 Z" fill="#222624"/>
+    <ellipse cx="135" cy="-18" rx="22" ry="6" fill="#F2DEC0"/>
+    <path d="M 70 500 L 200 500 C 216 500, 224 514, 224 532 L 214 585 L 56 585 L 46 532 C 46 514, 54 500, 70 500 Z" fill="#3D5A4C"/>
+    <rect x="126" y="585" width="18" height="72" fill="#222624"/>
+    <ellipse cx="135" cy="658" rx="64" ry="12" fill="#222624"/>
+  </g>
+
+  <!-- Potted indoor olive / eucalyptus plant on far right -->
+  <g transform="translate(1360, 440)">
+    <path d="M 46 250 L 34 150 L 146 150 L 134 250 Z" fill="#DFD7C9" stroke="#BDB2A0" stroke-width="1.5"/>
+    <path d="M 90 150 C 88 90, 96 40, 114 -30" fill="none" stroke="#6E5A48" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 92 108 C 66 72, 48 34, 42 -12" fill="none" stroke="#6E5A48" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#4E6F5E" opacity="0.9">
+      <ellipse cx="46" cy="14" rx="26" ry="13" transform="rotate(-32 46 14)"/>
+      <ellipse cx="76" cy="52" rx="28" ry="14" transform="rotate(20 76 52)"/>
+      <ellipse cx="116" cy="-16" rx="26" ry="13" transform="rotate(-18 116 -16)"/>
+      <ellipse cx="132" cy="36" rx="28" ry="14" transform="rotate(28 132 36)"/>
+      <ellipse cx="88" cy="-42" rx="24" ry="12" transform="rotate(-10 88 -42)"/>
+    </g>
+  </g>
+</svg>

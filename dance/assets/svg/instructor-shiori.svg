@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="inst-shiori">
+  <title id="inst-shiori">大人ジャズ＆ストレッチ講師 桐生栞（架空）のイラストポートレート</title>
+  <rect width="400" height="400" fill="#efe7da"/>
+  <circle cx="294" cy="106" r="106" fill="#0f6f7a" opacity="0.16"/>
+  <path d="M28 320 C140 270, 250 350, 372 284" fill="none" stroke="#d94635" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <!-- Bob Hair Back -->
+  <path d="M126 164 C118 228, 128 264, 152 274 L248 274 C272 264, 282 228, 274 164 Z" fill="#2c2420"/>
+  <!-- Knit Studio Top -->
+  <path d="M92 400 C104 316, 148 288, 200 288 C252 288, 296 316, 308 400 Z" fill="#142438"/>
+  <path d="M158 292 Q200 326 242 292" fill="none" stroke="#f0b443" stroke-width="4"/>
+  <!-- Neck & Head -->
+  <rect x="181" y="232" width="38" height="60" rx="18" fill="#f5ccb0"/>
+  <ellipse cx="200" cy="182" rx="62" ry="72" fill="#f5ccb0"/>
+  <!-- Soft Side-Parted Bob -->
+  <path d="M136 178 C138 110, 262 110, 264 178 C242 152, 210 138, 178 144 C156 150, 144 164, 136 178 Z" fill="#2c2420"/>
+  <!-- Calm Smile -->
+  <g stroke="#142438" stroke-width="3.2" stroke-linecap="round" fill="none">
+    <path d="M168 184 Q178 178 188 184"/>
+    <path d="M212 184 Q222 178 232 184"/>
+    <path d="M188 218 Q200 227 212 218" stroke="#c85948"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-labelledby="c-little">
+  <title id="c-little">リトル＆キッズリズムクラスの元気なジャンプのイラスト</title>
+  <defs>
+    <linearGradient id="cl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4db"/>
+      <stop offset="1" stop-color="#f7dfc0"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="360" fill="url(#cl-bg)"/>
+  <circle cx="96" cy="84" r="54" fill="#f0b443" opacity="0.32"/>
+  <circle cx="424" cy="284" r="68" fill="#6ec4cc" opacity="0.28"/>
+  <!-- Confetti Rhythm Dots -->
+  <g fill="#d94635" opacity="0.7">
+    <circle cx="152" cy="70" r="7"/>
+    <circle cx="366" cy="76" r="9" fill="#0f6f7a"/>
+    <circle cx="420" cy="144" r="6" fill="#f0b443"/>
+    <path d="M84 220 L89 232 L101 237 L89 242 L84 254 L79 242 L67 237 L79 232 Z" fill="#d94635"/>
+  </g>
+  <!-- Jumping Kid 1 -->
+  <g transform="translate(185 186)">
+    <ellipse cx="0" cy="116" rx="48" ry="9" fill="#c79e6b" opacity="0.35"/>
+    <circle cx="0" cy="-66" r="24" fill="#f5c7a8"/>
+    <path d="M-24 -72 C-20 -96, 22 -96, 24 -70 Z" fill="#142438"/>
+    <circle cx="-22" cy="-84" r="10" fill="#142438"/>
+    <circle cx="22" cy="-84" r="10" fill="#142438"/>
+    <path d="M-22 -36 L22 -36 L28 32 L-28 32 Z" fill="#d94635"/>
+    <path d="M-20 -30 L-62 -70 L-50 -84 L-12 -46 Z" fill="#f5c7a8"/>
+    <path d="M20 -30 L64 -66 L74 -52 L24 -14 Z" fill="#f5c7a8"/>
+    <path d="M-22 32 L-48 84 L-28 92 L-4 42 Z" fill="#142438"/>
+    <path d="M8 32 L46 82 L28 92 L-2 42 Z" fill="#142438"/>
+    <rect x="-54" y="84" width="28" height="10" rx="5" fill="#f0b443"/>
+    <rect x="26" y="84" width="28" height="10" rx="5" fill="#f0b443"/>
+  </g>
+  <!-- Jumping Kid 2 -->
+  <g transform="translate(328 196)">
+    <ellipse cx="0" cy="108" rx="46" ry="9" fill="#c79e6b" opacity="0.35"/>
+    <circle cx="0" cy="-62" r="23" fill="#f5c7a8"/>
+    <path d="M-24 -68 C-20 -90, 22 -90, 25 -66 Z" fill="#142438"/>
+    <path d="M-22 -34 L22 -34 L24 30 L-24 30 Z" fill="#0f6f7a"/>
+    <path d="M-20 -26 L-58 -60 L-46 -74 L-12 -42 Z" fill="#f5c7a8"/>
+    <path d="M20 -26 L60 -68 L72 -54 L26 -10 Z" fill="#f5c7a8"/>
+    <path d="M-18 30 L-42 82 L-22 88 L-2 40 Z" fill="#fcfaf5"/>
+    <path d="M6 30 L42 80 L24 88 L-2 40 Z" fill="#fcfaf5"/>
+    <rect x="-46" y="80" width="26" height="10" rx="5" fill="#d94635"/>
+    <rect x="22" y="80" width="26" height="10" rx="5" fill="#d94635"/>
+  </g>
+</svg>

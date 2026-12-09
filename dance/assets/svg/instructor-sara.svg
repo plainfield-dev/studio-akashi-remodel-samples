@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="inst-sara">
+  <title id="inst-sara">代表・ジャズダンス講師 結城紗良（架空）のイラストポートレート</title>
+  <rect width="400" height="400" fill="#173549"/>
+  <circle cx="296" cy="96" r="110" fill="#6ec4cc" opacity="0.22"/>
+  <path d="M24 316 Q190 250 378 308" fill="none" stroke="#f0b443" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <!-- Hair Back -->
+  <circle cx="200" cy="94" r="34" fill="#131e2c"/>
+  <!-- Shoulders & Wrap Top -->
+  <path d="M92 400 C102 316, 146 286, 200 286 C254 286, 298 316, 308 400 Z" fill="#0f6f7a"/>
+  <path d="M150 296 L200 356 L250 296" fill="none" stroke="#6ec4cc" stroke-width="4"/>
+  <!-- Neck -->
+  <rect x="180" y="232" width="40" height="62" rx="18" fill="#f5ccb0"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="182" rx="64" ry="74" fill="#f5ccb0"/>
+  <!-- Hair Front -->
+  <path d="M134 176 C136 112, 264 112, 266 176 C244 146, 214 140, 194 142 C170 144, 150 156, 134 176 Z" fill="#131e2c"/>
+  <!-- Earrings -->
+  <circle cx="134" cy="198" r="6" fill="#f0b443"/>
+  <circle cx="266" cy="198" r="6" fill="#f0b443"/>
+  <!-- Face Features -->
+  <g stroke="#142438" stroke-width="3.5" stroke-linecap="round" fill="none">
+    <path d="M168 184 Q178 176 188 184"/>
+    <path d="M212 184 Q222 176 232 184"/>
+    <path d="M186 218 Q200 230 214 218" stroke="#c85948"/>
+  </g>
+  <circle cx="164" cy="204" r="10" fill="#e68a7c" opacity="0.32"/>
+  <circle cx="236" cy="204" r="10" fill="#e68a7c" opacity="0.32"/>
+</svg>

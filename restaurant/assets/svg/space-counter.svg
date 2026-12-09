@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="無垢材の一枚板カウンターと柔らかな間接照明の静謐な店内空間">
+  <defs>
+    <linearGradient id="plasterWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#201E1B"/>
+      <stop offset="48%" stop-color="#2A2622"/>
+      <stop offset="100%" stop-color="#191715"/>
+    </linearGradient>
+    <linearGradient id="woodTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B5B3E"/>
+      <stop offset="32%" stop-color="#9B7550"/>
+      <stop offset="68%" stop-color="#8A6746"/>
+      <stop offset="100%" stop-color="#60462F"/>
+    </linearGradient>
+    <linearGradient id="woodFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3625"/>
+      <stop offset="100%" stop-color="#231A13"/>
+    </linearGradient>
+    <radialGradient id="lampCone" cx="50%" cy="0%" r="88%">
+      <stop offset="0%" stop-color="#F7DFB3" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#D8A769" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1E1B18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="alcoveLight" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E7C286" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#201D1A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <!-- Warm charcoal plaster interior wall -->
+  <rect width="1600" height="900" fill="url(#plasterWall)"/>
+
+  <!-- Recessed Tokonoma / ceramic display niche on back wall -->
+  <rect x="190" y="155" width="440" height="330" fill="#171513" stroke="#53473B" stroke-width="1"/>
+  <ellipse cx="410" cy="310" rx="190" ry="145" fill="url(#alcoveLight)" filter="url(#soft)"/>
+  <!-- Hanging scroll (Kakejiku) minimalism inside niche -->
+  <rect x="335" y="195" width="150" height="245" fill="#E8E1D4" opacity="0.88"/>
+  <rect x="350" y="218" width="120" height="196" fill="#F5F1E8"/>
+  <circle cx="410" cy="305" r="36" fill="none" stroke="#24221F" stroke-width="4" stroke-dasharray="185 32" stroke-linecap="round"/>
+  <rect x="328" y="438" width="164" height="6" rx="3" fill="#3B2F25"/>
+
+  <!-- Subtle wooden louver partition on right wall -->
+  <g stroke="#3A3129" stroke-width="10">
+    <line x1="1120" y1="80" x2="1120" y2="590"/>
+    <line x1="1156" y1="80" x2="1156" y2="590"/>
+    <line x1="1192" y1="80" x2="1192" y2="590"/>
+    <line x1="1228" y1="80" x2="1228" y2="590"/>
+    <line x1="1264" y1="80" x2="1264" y2="590"/>
+    <line x1="1300" y1="80" x2="1300" y2="590"/>
+    <line x1="1336" y1="80" x2="1336" y2="590"/>
+    <line x1="1372" y1="80" x2="1372" y2="590"/>
+    <line x1="1408" y1="80" x2="1408" y2="590"/>
+  </g>
+  <!-- Warm hidden cove lighting behind louver -->
+  <rect x="1115" y="80" width="300" height="510" fill="#E8B979" opacity="0.06"/>
+
+  <!-- Three pendant Washi lamps & their soft cones of warm light -->
+  <g>
+    <!-- Light cones -->
+    <polygon points="480,220 260,645 700,645" fill="url(#lampCone)"/>
+    <polygon points="810,220 590,645 1030,645" fill="url(#lampCone)"/>
+    <polygon points="1140,220 920,645 1360,645" fill="url(#lampCone)"/>
+    <!-- Cords -->
+    <g stroke="#6D6154" stroke-width="1.5">
+      <line x1="480" y1="0" x2="480" y2="178"/>
+      <line x1="810" y1="0" x2="810" y2="178"/>
+      <line x1="1140" y1="0" x2="1140" y2="178"/>
+    </g>
+    <!-- Lamp shades -->
+    <g>
+      <path d="M 455 178 Q 480 165 505 178 L 520 222 Q 480 232 440 222 Z" fill="#EFE4CE"/>
+      <ellipse cx="480" cy="222" rx="40" ry="7" fill="#FBE6BC"/>
+      <path d="M 785 178 Q 810 165 835 178 L 850 222 Q 810 232 770 222 Z" fill="#EFE4CE"/>
+      <ellipse cx="810" cy="222" rx="40" ry="7" fill="#FBE6BC"/>
+      <path d="M 1115 178 Q 1140 165 1165 178 L 1180 222 Q 1140 232 1100 222 Z" fill="#EFE4CE"/>
+      <ellipse cx="1140" cy="222" rx="40" ry="7" fill="#FBE6BC"/>
+    </g>
+  </g>
+
+  <!-- Solid Hinoki / Keyaki single-slab wooden counter -->
+  <polygon points="90,590 1510,590 1600,670 0,670" fill="url(#woodTop)"/>
+  <!-- Subtle wood grain highlight on counter -->
+  <path d="M 140 622 Q 620 612 1080 624 T 1520 620" fill="none" stroke="#C59D70" stroke-width="1.2" opacity="0.34"/>
+  <path d="M 80 648 Q 560 640 1020 650 T 1560 646" fill="none" stroke="#533B27" stroke-width="1" opacity="0.35"/>
+  <!-- Counter vertical apron -->
+  <rect x="0" y="670" width="1600" height="230" fill="url(#woodFront)"/>
+  <line x1="0" y1="670" x2="1600" y2="670" stroke="#C8A274" stroke-width="1.4" opacity="0.45"/>
+
+  <!-- Minimalist table settings along the counter (3 place mats & vessels) -->
+  <g>
+    <!-- Place 1 -->
+    <polygon points="390,608 570,608 590,656 370,656" fill="#23201D" opacity="0.88"/>
+    <rect x="442" y="642" width="76" height="3" rx="1.5" fill="#C9B38D"/>
+    <ellipse cx="528" cy="624" rx="16" ry="7" fill="#EAE2D2"/>
+    <!-- Place 2 -->
+    <polygon points="720,608 900,608 916,656 704,656" fill="#23201D" opacity="0.88"/>
+    <rect x="772" y="642" width="76" height="3" rx="1.5" fill="#C9B38D"/>
+    <ellipse cx="858" cy="624" rx="16" ry="7" fill="#EAE2D2"/>
+    <!-- Place 3 -->
+    <polygon points="1050,608 1230,608 1244,656 1036,656" fill="#23201D" opacity="0.88"/>
+    <rect x="1102" y="642" width="76" height="3" rx="1.5" fill="#C9B38D"/>
+    <ellipse cx="1188" cy="624" rx="16" ry="7" fill="#EAE2D2"/>
+  </g>
+
+  <!-- Sculpted wooden counter stools in foreground -->
+  <g fill="#191512" stroke="#4D3D30" stroke-width="1.2">
+    <path d="M 415 730 Q 480 718 545 730 L 538 756 Q 480 746 422 756 Z"/>
+    <line x1="435" y1="755" x2="424" y2="900" stroke-width="9"/>
+    <line x1="525" y1="755" x2="536" y2="900" stroke-width="9"/>
+
+    <path d="M 745 730 Q 810 718 875 730 L 868 756 Q 810 746 752 756 Z"/>
+    <line x1="765" y1="755" x2="754" y2="900" stroke-width="9"/>
+    <line x1="855" y1="755" x2="866" y2="900" stroke-width="9"/>
+
+    <path d="M 1075 730 Q 1140 718 1205 730 L 1198 756 Q 1140 746 1082 756 Z"/>
+    <line x1="1095" y1="755" x2="1084" y2="900" stroke-width="9"/>
+    <line x1="1185" y1="755" x2="1196" y2="900" stroke-width="9"/>
+  </g>
+</svg>

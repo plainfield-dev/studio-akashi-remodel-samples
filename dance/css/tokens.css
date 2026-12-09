@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Design Tokens — DANCE STUDIO AOLA (アオラ)
+   Studio AKASHI Sample #04 (Dance School — K-POP & Jazz, Akashi)
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Sunlit Ivory, Akashi Navy, Stage Coral, Coastal Teal, Spotlight Amber */
+  --bg-ivory: #fcfaf5;
+  --bg-sand: #f3ede2;
+  --bg-mist: #e8f0f2;
+  --bg-navy: #142438;
+  --bg-navy-soft: #1d334d;
+  --bg-navy-deep: #0e1a29;
+
+  --ink-primary: #172330;
+  --ink-secondary: #394a5b;
+  --ink-muted: #536475;
+
+  --ink-on-dark: #f7f8fa;
+  --ink-on-dark-soft: #d6e1eb;
+  --ink-on-dark-muted: #a6b8c9;
+
+  --accent-coral: #d94635;          /* Brand energetic coral (buttons/visuals) */
+  --accent-coral-text: #b43223;     /* WCAG AA (>=5.6:1) on ivory & sand */
+  --accent-coral-hover: #a52c1e;
+  --accent-teal: #0f6f7a;           /* WCAG AA (>=5.4:1) on ivory & sand */
+  --accent-teal-hover: #0b565f;
+  --accent-teal-light: #6ec4cc;     /* WCAG AA (>=8.5:1) on navy */
+  --accent-amber: #f0b443;          /* WCAG AA (>=9.2:1) on navy */
+  --accent-amber-dark: #875806;     /* WCAG AA (>=5.8:1) on ivory */
+
+  --line-subtle: rgba(20, 36, 56, 0.12);
+  --line-strong: rgba(20, 36, 56, 0.28);
+  --line-on-dark: rgba(247, 248, 250, 0.16);
+
+  /* Typography */
+  --font-display: "Outfit", "Zen Kaku Gothic New", sans-serif;
+  --font-sans-jp: "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  /* Fluid Type Scale — body never below 16px */
+  --text-sm: 1rem;
+  --text-base: 1rem;
+  --text-lead: clamp(1.0625rem, 1rem + 0.32vw, 1.2rem);
+  --text-h3: clamp(1.2rem, 1.1rem + 0.45vw, 1.48rem);
+  --text-h2: clamp(1.65rem, 1.3rem + 1.5vw, 2.55rem);
+  --text-h1: clamp(2rem, 1.4rem + 2.3vw, 3.35rem);
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --container-narrow: 920px;
+  --gutter: clamp(20px, 4.5vw, 60px);
+  --section-pad-y: clamp(72px, 9.5vw, 132px);
+  --header-height: 76px;
+
+  /* Motion — Energetic, rhythmic dance choreography curves */
+  --ease-choreo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-pop: cubic-bezier(0.28, 1.42, 0.56, 1);
+  --duration-fast: 0.28s;
+  --duration-base: 0.65s;
+  --duration-reveal: 0.78s;
+  --duration-hero: 0.88s;
+  --beat-tempo: 0.96s;
+
+  /* Elevation & Radius */
+  --shadow-card: 0 18px 44px rgba(20, 36, 56, 0.1);
+  --shadow-lift: 0 26px 60px rgba(20, 36, 56, 0.16);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-skip: 400;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 64px;
+  }
+}

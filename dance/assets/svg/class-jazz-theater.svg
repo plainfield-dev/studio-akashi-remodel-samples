@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" role="img" aria-labelledby="c-jt">
+  <title id="c-jt">シアタージャズクラスのスポットライト表現イラスト</title>
+  <rect width="500" height="360" fill="#152b3b"/>
+  <polygon points="150,0 350,0 440,360 60,360" fill="#f0b443" opacity="0.16"/>
+  <path d="M40 310 C150 220, 320 260, 464 114" fill="none" stroke="#f0b443" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <g transform="translate(248 184)">
+    <ellipse cx="0" cy="126" rx="76" ry="11" fill="#09151e" opacity="0.55"/>
+    <circle cx="0" cy="-92" r="22" fill="#f5c7a8"/>
+    <path d="M-24 -98 L28 -108 L34 -94 L-20 -86 Z" fill="#d94635"/>
+    <path d="M-18 -104 L18 -110 L14 -128 L-14 -124 Z" fill="#142438"/>
+    <path d="M-24 -64 L24 -64 L32 34 L-32 34 Z" fill="#fcfaf5"/>
+    <path d="M-20 -58 L-86 -82 L-78 -98 L-16 -72 Z" fill="#f5c7a8"/>
+    <path d="M22 -58 L92 -96 L100 -80 L28 -40 Z" fill="#f5c7a8"/>
+    <path d="M-22 34 L-48 124 L-26 126 L-2 46 Z" fill="#142438"/>
+    <path d="M8 34 L62 118 L40 126 L-2 46 Z" fill="#142438"/>
+  </g>
+</svg>

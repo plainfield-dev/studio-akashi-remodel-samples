@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio AKASHI 業種別見本サイト｜格上げ見本コレクション</title>
+  <meta name="description" content="Studio AKASHI 業種別見本サイトの代表4業種（飲食・美容院・ネイル・ダンス教室）の格上げ見本一覧。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/remodel.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: var(--isaac-ink);
+      background: var(--isaac-bg);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .portal-container {
+      width: min(1160px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    /* Frosted Glass Header + Dock Nav */
+    .portal-header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(249, 248, 245, 0.78);
+      backdrop-filter: blur(22px) saturate(1.55);
+      -webkit-backdrop-filter: blur(22px) saturate(1.55);
+      border-bottom: 1px solid var(--isaac-border-subtle);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.85),
+        inset 0 -1px 0 rgba(23, 90, 228, 0.08),
+        0 10px 28px -12px rgba(43, 29, 26, 0.12);
+    }
+
+    .portal-header-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .portal-brand {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 2px;
+      min-height: 48px;
+      justify-content: center;
+    }
+
+    .portal-brand-main {
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--isaac-ink);
+      line-height: 1.2;
+    }
+
+    .portal-brand-sub {
+      font-size: 0.78rem;
+      color: var(--isaac-ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .portal-nav {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .portal-nav a {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--isaac-ink);
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .portal-hero {
+      padding: clamp(56px, 8vw, 108px) 0 clamp(40px, 6vw, 72px);
+    }
+
+    .portal-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: var(--badge-cobalt-bg);
+      color: var(--badge-cobalt-ink);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 18px;
+    }
+
+    .portal-title {
+      font-family: "Shippori Mincho", serif;
+      font-size: clamp(2rem, 1.4rem + 2.4vw, 3.35rem);
+      font-weight: 600;
+      line-height: 1.28;
+      letter-spacing: 0.02em;
+      color: var(--isaac-ink);
+      max-width: 18ch;
+    }
+
+    .portal-lead {
+      margin-top: 20px;
+      max-width: 62ch;
+      font-size: clamp(1rem, 0.95rem + 0.2vw, 1.08rem);
+      color: var(--isaac-ink-soft);
+    }
+
+    /* Samples Grid */
+    .portal-section {
+      padding: 0 0 clamp(72px, 9vw, 120px);
+    }
+
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .portal-card {
+      background: var(--isaac-surface-white);
+      border: 1px solid var(--isaac-border-subtle);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--isaac-shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.5s var(--dg-ease), box-shadow 0.5s var(--dg-ease);
+    }
+
+    .portal-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--isaac-shadow-lg);
+    }
+
+    .portal-card-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: var(--isaac-surface-gesso);
+      overflow: hidden;
+    }
+
+    .portal-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s var(--dg-ease);
+    }
+
+    .portal-card:hover .portal-card-media img {
+      transform: scale(1.03);
+    }
+
+    .portal-card-body {
+      padding: 24px 26px 28px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+    }
+
+    .portal-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .portal-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .portal-badge--warm { background: var(--badge-warm-bg); color: var(--badge-warm-ink); }
+    .portal-badge--sage { background: var(--badge-sage-bg); color: var(--badge-sage-ink); }
+    .portal-badge--rose { background: var(--badge-rose-bg); color: var(--badge-rose-ink); }
+    .portal-badge--cobalt { background: var(--badge-cobalt-bg); color: var(--badge-cobalt-ink); }
+
+    .portal-card-title {
+      font-family: "Shippori Mincho", serif;
+      font-size: clamp(1.3rem, 1.15rem + 0.5vw, 1.55rem);
+      font-weight: 700;
+      color: var(--isaac-ink);
+      line-height: 1.35;
+    }
+
+    .portal-card-desc {
+      font-size: 0.96rem;
+      color: var(--isaac-ink-soft);
+      flex: 1;
+    }
+
+    .portal-card-actions {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .portal-card-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: 9999px;
+      background: var(--isaac-ink);
+      color: #FFFFFF;
+      font-size: 0.96rem;
+      font-weight: 600;
+      box-shadow: 0 10px 24px -8px rgba(43, 29, 26, 0.34);
+    }
+
+    .portal-card-cta:hover {
+      background: #3D2B27;
+    }
+
+    .portal-sublinks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+
+    .portal-sublink {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--isaac-accent);
+    }
+
+    .portal-sublink:hover {
+      color: var(--isaac-accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Surface note band */
+    .portal-note-band {
+      background: var(--isaac-surface-linen);
+      border-top: 1px solid var(--isaac-border-subtle);
+      border-bottom: 1px solid var(--isaac-border-subtle);
+      padding: 40px 0;
+    }
+
+    .portal-note-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .portal-note-item {
+      background: var(--isaac-surface-white);
+      border: 1px solid var(--isaac-border-subtle);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--isaac-shadow-sm);
+    }
+
+    .portal-note-item h3 {
+      font-family: "Shippori Mincho", serif;
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--isaac-ink);
+    }
+
+    .portal-note-item p {
+      font-size: 0.93rem;
+      color: var(--isaac-ink-soft);
+    }
+
+    /* Footer */
+    .portal-footer {
+      background: var(--isaac-ink);
+      color: #F9F8F5;
+      padding: 44px 0;
+    }
+
+    .portal-footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .portal-footer p {
+      font-size: 0.9rem;
+      color: #DDD4CE;
+    }
+
+    @media (max-width: 820px) {
+      .portal-nav {
+        display: none;
+      }
+
+      .portal-grid,
+      .portal-note-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portal-card-body {
+        padding: 20px 20px 24px;
+      }
+    }
+  </style>
+</head>
+<body data-remodel-site="portal">
+  <header class="portal-header">
+    <div class="portal-container portal-header-inner">
+      <a class="portal-brand" href="./index.html">
+        <span class="portal-brand-main">Studio AKASHI</span>
+        <span class="portal-brand-sub">REMODEL SAMPLES</span>
+      </a>
+      <nav class="portal-nav" aria-label="業種別ショートカット">
+        <a href="./restaurant/">飲食</a>
+        <a href="./beauty/">美容院</a>
+        <a href="./nail/">ネイル</a>
+        <a href="./dance/">ダンス教室</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portal-hero">
+      <div class="portal-container">
+        <span class="portal-pill">代表4業種 格上げ見本</span>
+        <h1 class="portal-title">文章と写真はそのままに、<br>質感と動きを格上げする。</h1>
+        <p class="portal-lead">
+          Studio AKASHI の業種別見本サイトから代表4業種を選び、暖かいオフホワイト基調の配色体系、屈折ガラスと自然なバネの動き、手になじむタップ設計を共通適用した比較用コレクションです。
+        </p>
+      </div>
+    </section>
+
+    <section class="portal-section" aria-label="4業種の格上げ見本一覧">
+      <div class="portal-container">
+        <div class="portal-grid">
+          <!-- 1. Restaurant -->
+          <article class="portal-card">
+            <div class="portal-card-media">
+              <img src="./restaurant/assets/svg/hero-charcoal.svg" alt="炭火と旬菜 宵凪のメインビジュアル" loading="eager">
+            </div>
+            <div class="portal-card-body">
+              <div class="portal-badges">
+                <span class="portal-badge portal-badge--warm">飲食・和食ビストロ</span>
+                <span class="portal-badge portal-badge--cobalt">restaurant</span>
+              </div>
+              <h2 class="portal-card-title">炭火と旬菜 宵凪（YOINAGI）</h2>
+              <p class="portal-card-desc">
+                備長炭のぬくもりと季節の料理を伝える現代和食見本。お品書きの料金表示やご予約導線を、落ち着いた明暗と滑らかな光学質感で整えています。
+              </p>
+              <div class="portal-card-actions">
+                <a class="portal-card-cta" href="./restaurant/index.html">見本を開く</a>
+                <div class="portal-sublinks">
+                  <a class="portal-sublink" href="./restaurant/menu.html">お品書き</a>
+                  <a class="portal-sublink" href="./restaurant/reserve.html">ご予約</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Beauty -->
+          <article class="portal-card">
+            <div class="portal-card-media">
+              <img src="./beauty/assets/svg/hero-salon.svg" alt="HAIR & HEAD SPA 梢のメインビジュアル" loading="eager">
+            </div>
+            <div class="portal-card-body">
+              <div class="portal-badges">
+                <span class="portal-badge portal-badge--sage">美容院・ヘッドスパ</span>
+                <span class="portal-badge portal-badge--cobalt">beauty</span>
+              </div>
+              <h2 class="portal-card-title">HAIR &amp; HEAD SPA 梢（KOZUE）</h2>
+              <p class="portal-card-desc">
+                やわらかな自然光と余白を活かした美容室見本。スタイルギャラリーの絞り込みやメニュー料金に、心地よい手触りと見やすい選択状態を備えました。
+              </p>
+              <div class="portal-card-actions">
+                <a class="portal-card-cta" href="./beauty/index.html">見本を開く</a>
+                <div class="portal-sublinks">
+                  <a class="portal-sublink" href="./beauty/menu.html">メニュー</a>
+                  <a class="portal-sublink" href="./beauty/reserve.html">ご予約</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Nail -->
+          <article class="portal-card">
+            <div class="portal-card-media">
+              <img src="./nail/assets/svg/hero-nail.svg" alt="ネイルアトリエ 花影のメインビジュアル" loading="lazy">
+            </div>
+            <div class="portal-card-body">
+              <div class="portal-badges">
+                <span class="portal-badge portal-badge--rose">ネイルサロン</span>
+                <span class="portal-badge portal-badge--cobalt">nail</span>
+              </div>
+              <h2 class="portal-card-title">ネイルアトリエ 花影（HANAKAGE）</h2>
+              <p class="portal-card-desc">
+                季節の花と木漏れ日をテーマにした完全予約制ネイルアトリエ見本。繊細なデザイン表現を保ちつつ、価格表とギャラリー操作を上質に統一しています。
+              </p>
+              <div class="portal-card-actions">
+                <a class="portal-card-cta" href="./nail/index.html">見本を開く</a>
+                <div class="portal-sublinks">
+                  <a class="portal-sublink" href="./nail/menu.html">メニュー</a>
+                  <a class="portal-sublink" href="./nail/gallery.html">ギャラリー</a>
+                  <a class="portal-sublink" href="./nail/reserve.html">ご予約</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Dance -->
+          <article class="portal-card">
+            <div class="portal-card-media">
+              <img src="./dance/assets/svg/hero-dance.svg" alt="DANCE STUDIO AOLAのメインビジュアル" loading="lazy">
+            </div>
+            <div class="portal-card-body">
+              <div class="portal-badges">
+                <span class="portal-badge portal-badge--cobalt">ダンス教室・スクール</span>
+                <span class="portal-badge portal-badge--warm">dance</span>
+              </div>
+              <h2 class="portal-card-title">DANCE STUDIO AOLA</h2>
+              <p class="portal-card-desc">
+                子どもから大人まで通えるK-POP＆ジャズダンス教室見本。過度な点滅や鼓動を抑え、洗練された光の動きと明快なスケジュール導線に刷新しました。
+              </p>
+              <div class="portal-card-actions">
+                <a class="portal-card-cta" href="./dance/index.html">見本を開く</a>
+                <div class="portal-sublinks">
+                  <a class="portal-sublink" href="./dance/lessons.html">レッスン</a>
+                  <a class="portal-sublink" href="./dance/schedule.html">時間割</a>
+                  <a class="portal-sublink" href="./dance/trial.html">体験申込</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portal-note-band" aria-label="格上げの共通方針">
+      <div class="portal-container">
+        <div class="portal-note-grid">
+          <div class="portal-note-item">
+            <h3>整理された配色と面</h3>
+            <p>暖かいオフホワイトと白・リネンの面で余白を整え、操作できる要素だけに鮮やかなブルーを配し、決定ボタンは黒のピル型で統一しています。</p>
+          </div>
+          <div class="portal-note-item">
+            <h3>光学ガラスと自然な動き</h3>
+            <p>すりガラスとドック型レンズ、磁気ボタン、桁ごとに転がる料金表示、背景の偏光リビールを外部ライブラリなしで組み込んでいます。</p>
+          </div>
+          <div class="portal-note-item">
+            <h3>手になじむ操作設計</h3>
+            <p>スマートフォンでも迷わず押せる十分なタップ領域と大きなラベル、すりガラスの下部バーで、どの業種も同じ安心感で操作できます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portal-footer">
+    <div class="portal-container portal-footer-inner">
+      <p>Studio AKASHI 業種別見本サイト — 格上げ見本（判定用プレビュー）</p>
+      <p>各見本の文章・店名・自作ビジュアルは原本のまま保持しています。</p>
+    </div>
+  </footer>
+
+  <script src="./assets/remodel.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-labelledby="kpop-title">
+  <title id="kpop-title">K-POPダンスクラスを表すスポットライトとシンクロダンスのイラスト</title>
+  <defs>
+    <linearGradient id="kp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#19283e"/>
+      <stop offset="1" stop-color="#2c1e30"/>
+    </linearGradient>
+    <linearGradient id="kp-stripe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0b443"/>
+      <stop offset="1" stop-color="#d94635"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="440" fill="url(#kp-bg)"/>
+  <!-- Diagonal Stage Beams -->
+  <polygon points="0,0 190,0 380,440 160,440" fill="#d94635" opacity="0.16"/>
+  <polygon points="340,0 520,0 370,440 220,440" fill="#f0b443" opacity="0.14"/>
+  <!-- Sync Formation Dancers (3 silhouettes) -->
+  <!-- Left Back Dancer -->
+  <g transform="translate(155 230) scale(0.74)" opacity="0.58">
+    <circle cx="0" cy="-108" r="24" fill="#f0b443"/>
+    <path d="M-24 -76 L26 -76 L34 38 L-28 38 Z" fill="#6ec4cc"/>
+    <path d="M-24 -70 L-88 -108 L-74 -128 L-14 -88 Z" fill="#f0b443"/>
+    <path d="M26 -70 L94 -34 L82 -14 L18 -46 Z" fill="#f0b443"/>
+    <path d="M-24 38 L-58 158 L-30 164 L4 52 Z" fill="#fcfaf5"/>
+    <path d="M12 38 L62 156 L36 164 L-6 52 Z" fill="#fcfaf5"/>
+  </g>
+  <!-- Right Back Dancer -->
+  <g transform="translate(445 230) scale(0.74)" opacity="0.58">
+    <circle cx="0" cy="-108" r="24" fill="#f0b443"/>
+    <path d="M-24 -76 L26 -76 L34 38 L-28 38 Z" fill="#6ec4cc"/>
+    <path d="M-24 -70 L-94 -34 L-82 -14 L-18 -46 Z" fill="#f0b443"/>
+    <path d="M26 -70 L88 -108 L74 -128 L14 -88 Z" fill="#f0b443"/>
+    <path d="M-24 38 L-62 156 L-36 164 L6 52 Z" fill="#fcfaf5"/>
+    <path d="M12 38 L58 158 L30 164 L-4 52 Z" fill="#fcfaf5"/>
+  </g>
+  <!-- Center Lead Dancer -->
+  <g transform="translate(300 228)">
+    <circle cx="0" cy="148" r="14" fill="none"/>
+    <ellipse cx="0" cy="176" rx="92" ry="14" fill="#0d1622" opacity="0.55"/>
+    <circle cx="0" cy="-118" r="28" fill="#f5c7a8"/>
+    <path d="M-28 -126 C-26 -156, 26 -158, 30 -122 Z" fill="#142438"/>
+    <path d="M-32 -84 L32 -84 L40 42 L-36 42 Z" fill="url(#kp-stripe)"/>
+    <!-- Sharp V-arms -->
+    <path d="M-30 -78 L-108 -134 L-92 -156 L-18 -96 Z" fill="#fcfaf5"/>
+    <path d="M30 -78 L112 -118 L126 -96 L38 -52 Z" fill="#fcfaf5"/>
+    <!-- Wide Stance Pants -->
+    <path d="M-34 42 L-76 168 L-42 174 L-4 56 Z" fill="#fcfaf5"/>
+    <path d="M8 42 L74 166 L40 174 L-4 56 Z" fill="#fcfaf5"/>
+    <rect x="-82" y="166" width="44" height="12" rx="6" fill="#d94635"/>
+    <rect x="38" y="166" width="44" height="12" rx="6" fill="#f0b443"/>
+  </g>
+  <!-- Kinetic Beat Wave -->
+  <path d="M32 396 Q150 352 300 392 T568 384" fill="none" stroke="#f0b443" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <text x="36" y="54" fill="#fcfaf5" opacity="0.82" font-family="Outfit, sans-serif" font-weight="700" font-size="22" letter-spacing="6">K-POP COVER &amp; GROOVE</text>
+</svg>
